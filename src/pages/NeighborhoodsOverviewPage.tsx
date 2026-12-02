@@ -8,6 +8,7 @@ import SectionHeading from "@/components/SectionHeading";
 import SectorLinks from "@/components/SectorLinks";
 import LinkedCardGrid from "@/components/LinkedCardGrid";
 import FAQSection from "@/components/FAQSection";
+import SectorPriceTable from "@/components/SectorPriceTable";
 import { Clock, Award, Shield, Home, MapPin, Coffee } from "lucide-react";
 import heroImg from "@/assets/hero-neighborhoods.webp";
 
@@ -60,6 +61,8 @@ const NeighborhoodsOverviewPage = () => (
       title="Les quartiers en Outaouais"
       sectors={sectors}
     />
+
+    <SectorPriceTable lang="fr" />
 
     <ContentBlock narrow>
       <SectionHeading overline="Choisir un secteur" title="Chaque quartier a son caractère" />
