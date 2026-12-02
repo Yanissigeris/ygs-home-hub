@@ -7,6 +7,7 @@ import SectorLinks from "@/components/SectorLinks";
 import LinkedCardGrid from "@/components/LinkedCardGrid";
 import FAQSection from "@/components/FAQSection";
 import SectorPriceTable from "@/components/SectorPriceTable";
+import SectorAdvice from "@/components/SectorAdvice";
 import GuideInlineCTA from "@/components/GuideInlineCTA";
 import StickyGuideBanner from "@/components/StickyGuideBanner";
 import { Clock, Award, Shield, MapPin, Home, Coffee } from "lucide-react";
@@ -46,6 +47,7 @@ const NeighborhoodsPageEn = () => (
     <HeroSection overline="Neighbourhoods · Gatineau and Outaouais" title="Neighbourhoods to consider in Outaouais" subtitle="Each Outaouais neighbourhood has its own personality: family-friendly, urban, nature or investment. Browse them to find the one that fits you." primaryCta={{ label: "Book a consultation", href: "/en/buyer-consultation/" }} secondaryCta={{ label: "Free Home Valuation", href: "/en/home-valuation/" }} trustLine="Local expertise. Full transparency." heroBgImage={heroImg} />
 <SectorLinks overline="Explore neighbourhoods" title="Some Outaouais neighbourhoods" sectors={sectors} />
     <SectorPriceTable lang="en" />
+    <SectorAdvice lang="en" />
     <ContentBlock narrow>
       <SectionHeading overline="Choosing a sector" title="Every neighbourhood has its character" />
       <p className="prose-body mt-5" style={{ lineHeight: 1.85 }}>

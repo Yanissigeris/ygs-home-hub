@@ -9,6 +9,7 @@ import SectorLinks from "@/components/SectorLinks";
 import LinkedCardGrid from "@/components/LinkedCardGrid";
 import FAQSection from "@/components/FAQSection";
 import SectorPriceTable from "@/components/SectorPriceTable";
+import SectorAdvice from "@/components/SectorAdvice";
 import { Clock, Award, Shield, Home, MapPin, Coffee } from "lucide-react";
 import heroImg from "@/assets/hero-neighborhoods.webp";
 
@@ -63,6 +64,8 @@ const NeighborhoodsOverviewPage = () => (
     />
 
     <SectorPriceTable lang="fr" />
+
+    <SectorAdvice lang="fr" />
 
     <ContentBlock narrow>
       <SectionHeading overline="Choisir un secteur" title="Chaque quartier a son caractère" />
