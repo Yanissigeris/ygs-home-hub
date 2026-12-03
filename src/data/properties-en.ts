@@ -17,6 +17,7 @@ import property18600312 from "@/assets/property-18600312.webp";
 import property23538045 from "@/assets/property-23538045.webp";
 import property27781728 from "@/assets/property-27781728.webp";
 import property26634717 from "@/assets/property-26634717.webp";
+import property18774256 from "@/assets/property-18774256.webp";
 import type { Property } from "./properties";
 
 export const propertiesEn: Property[] = [
@@ -77,6 +78,25 @@ export const propertiesEn: Property[] = [
       "https://www.remax-quebec.com/en/properties/house-for-sale-outaouais/10-rue-laviolette-cantley-cantley-28743871",
     mls: "28743871",
     status: "sold",
+  },
+  {
+    id: "18774256",
+    address: "53 Rue Marie-Louise-McGregor",
+    city: "Gatineau (Buckingham, Buckingham East)",
+    price: "$389,900",
+    type: "Bungalow",
+    bedrooms: "3",
+    bathrooms: "1",
+    area: "—",
+    lotSize: "396 m²",
+    yearBuilt: "2008",
+    description:
+      "Bungalow built in 2008 in a residential part of Buckingham East. All 3 bedrooms are on the main floor, like the laundry room. The wall-mounted heat pump and the generator stay with the house. If you drive electric, the charging station is included. Out back, the yard is private. Buckingham hospital and Highway 50 are close by.",
+    image: property18774256,
+    remaxUrl:
+      "https://www.remax-quebec.com/fr/proprietes/maison-a-vendre-outaouais/53-rue-marie-louise-mcgregor-gatineau-buckingham-buckingham-est-18774256",
+    mls: "18774256",
+    status: "active",
   },
   {
     id: "26634717",

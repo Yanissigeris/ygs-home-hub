@@ -10,6 +10,7 @@ import slugsJson from "./property-slugs.json";
 
 /** Nombre de photos de galerie par numéro Centris. */
 export const PHOTO_COUNTS: Record<string, number> = {
+  "18774256": 23,
   "26634717": 27,
   "27781728": 35,
   "23538045": 12,
