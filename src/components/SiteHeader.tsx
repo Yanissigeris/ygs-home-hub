@@ -336,7 +336,9 @@ const SiteHeader = () => {
     borderBottom: scrolled ? "1px solid rgba(217,222,234,0.15)" : "none",
     boxShadow: "none",
     paddingTop: "env(safe-area-inset-top, 0px)",
-    transition: "background-color 220ms ease, backdrop-filter 220ms ease, border-color 220ms ease",
+    // z-index waits 200ms before dropping back so a closing dropdown finishes its
+    // fade above the breadcrumb bar (see #site-header:has(...) in index.css).
+    transition: "background-color 220ms ease, backdrop-filter 220ms ease, border-color 220ms ease, z-index 0s linear 200ms",
     willChange: "background-color",
   };
 

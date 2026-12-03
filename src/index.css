@@ -1132,3 +1132,11 @@ html[data-cookie-bar="open"] [data-sticky-guide-banner] {
   transform: translateY(calc(100% + var(--cookie-bar-h, 0px))) !important;
   pointer-events: none;
 }
+
+/* An open menu (desktop dropdown or phone drawer) must sit above the breadcrumb
+   bar (z-index 51). The header only rises while a menu is open, so the bar keeps
+   its place above the header shade the rest of the time. */
+#site-header:has([aria-expanded="true"]) {
+  z-index: 52 !important;
+  transition-delay: 0s !important;
+}
