@@ -118,6 +118,12 @@
 /vendu-recemment                  /proprietes/    301
 /vendues-recemment-gatineau       /proprietes/    301
 
+# 301 — Inscriptions retirées du site (expirées) vers la liste des propriétés
+/proprietes/767-ch-du-fort         /proprietes/        301
+/proprietes/767-ch-du-fort/        /proprietes/        301
+/en/properties/767-ch-du-fort      /en/properties/     301
+/en/properties/767-ch-du-fort/     /en/properties/     301
+
 # 301 — URLs courtes devinées vers les pages canoniques
 /plex        /investir-plex-gatineau/       301
 /plex/       /investir-plex-gatineau/       301
