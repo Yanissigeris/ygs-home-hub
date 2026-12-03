@@ -25,7 +25,7 @@ const listings: Listing[] = [
     id: "18774256", mls: "18774256",
     address: "53 Rue Marie-Louise-McGregor", city: "Gatineau (Buckingham, Buckingham Est)",
     price_fr: "389 900 $", price_en: "$389,900",
-    type: "Maison de plain-pied / Bungalow", bedrooms: "3", bathrooms: "1", area: "— / —", year_built: "2008",
+    type: "Maison de plain-pied / Bungalow", bedrooms: "3", bathrooms: "1", area: "1 240 pi² / 1,240 sq ft", year_built: "2008",
     status: "active",
     remax_url: "https://www.remax-quebec.com/fr/proprietes/maison-a-vendre-outaouais/53-rue-marie-louise-mcgregor-gatineau-buckingham-buckingham-est-18774256",
     description_fr: "Maison de plain-pied construite en 2008 dans un secteur résidentiel de Buckingham Est.",

@@ -105,7 +105,7 @@ export const properties: Property[] = [
     type: "Maison de plain-pied",
     bedrooms: "3",
     bathrooms: "1",
-    area: "—",
+    area: "1 240 pi²",
     lotSize: "396 m²",
     yearBuilt: "2008",
     description:

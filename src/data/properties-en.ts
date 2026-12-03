@@ -87,7 +87,7 @@ export const propertiesEn: Property[] = [
     type: "Bungalow",
     bedrooms: "3",
     bathrooms: "1",
-    area: "—",
+    area: "1,240 sq ft",
     lotSize: "396 m²",
     yearBuilt: "2008",
     description:
