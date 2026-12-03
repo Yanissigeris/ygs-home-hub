@@ -1,4 +1,264 @@
 {
+ "18774256": {
+  "fr": {
+   "levels": [
+    {
+     "level": "Rez-de-chaussée",
+     "rooms": [
+      {
+       "name": "Hall d'entrée/Vestibule",
+       "dim": "7'6\" × 7'2\"",
+       "floor": "Céramique",
+       "note": ""
+      },
+      {
+       "name": "Salon",
+       "dim": "16'2\" × 10'7\"",
+       "floor": "Plancher de bois d'ingénierie",
+       "note": ""
+      },
+      {
+       "name": "Salle familiale",
+       "dim": "15'1\" × 7'1\"",
+       "floor": "Céramique",
+       "note": ""
+      },
+      {
+       "name": "Cuisine",
+       "dim": "9'3\" × 8'5\"",
+       "floor": "Céramique",
+       "note": ""
+      },
+      {
+       "name": "Chambre à coucher principale",
+       "dim": "13'1\" × 11'",
+       "floor": "Plancher flottant",
+       "note": ""
+      },
+      {
+       "name": "Salle de bains",
+       "dim": "9'2\" × 6'9\"",
+       "floor": "Céramique",
+       "note": ""
+      },
+      {
+       "name": "Salle de lavage",
+       "dim": "9'1\" × 7'2\"",
+       "floor": "Céramique",
+       "note": ""
+      },
+      {
+       "name": "Chambre à coucher",
+       "dim": "13'2\" × 9'3\"",
+       "floor": "Plancher flottant",
+       "note": ""
+      },
+      {
+       "name": "Chambre à coucher",
+       "dim": "9'3\" × 9'1\"",
+       "floor": "Plancher flottant",
+       "note": ""
+      }
+     ]
+    }
+   ],
+   "facts": [
+    [
+     "Chauffage",
+     "Plinthes électriques"
+    ],
+    [
+     "Climatisation",
+     "Échangeur d'air, thermopompe murale"
+    ],
+    [
+     "Stationnement",
+     "2 (allée)"
+    ],
+    [
+     "Dimensions du terrain",
+     "36' 1\" × 118' 1\""
+    ],
+    [
+     "Eau et égout",
+     "Municipaux"
+    ],
+    [
+     "Évaluation municipale (2026)",
+     "303 000 $"
+    ]
+   ],
+   "near": [],
+   "assessment": {
+    "year": "2026",
+    "rows": [
+     [
+      "Évaluation du terrain",
+      "80 100 $"
+     ],
+     [
+      "Évaluation du bâtiment",
+      "222 900 $"
+     ],
+     [
+      "Total",
+      "303 000 $"
+     ]
+    ],
+    "total": 303000
+   },
+   "taxes": {
+    "rows": [
+     [
+      "Municipale (2026)",
+      "2 994 $"
+     ],
+     [
+      "Scolaire (2026)",
+      "219 $"
+     ],
+     [
+      "Total",
+      "3 213 $"
+     ]
+    ],
+    "total": 3213
+   },
+   "expenses": null,
+   "inclusions": "luminaires, remise, patio amovible, génératrice, souffleuse à neige, balançoire extérieure, parasol, borne de recharge électrique, pôles et rideaux, stores, thermopompe, lave-vaisselle.",
+   "exclusions": "",
+   "openHouses": []
+  },
+  "en": {
+   "levels": [
+    {
+     "level": "Ground floor",
+     "rooms": [
+      {
+       "name": "Hall",
+       "dim": "7'6\" × 7'2\"",
+       "floor": "Ceramic",
+       "note": ""
+      },
+      {
+       "name": "Living room",
+       "dim": "16'2\" × 10'7\"",
+       "floor": "Engineered hardwood flooring",
+       "note": ""
+      },
+      {
+       "name": "Family room",
+       "dim": "15'1\" × 7'1\"",
+       "floor": "Ceramic",
+       "note": ""
+      },
+      {
+       "name": "Kitchen",
+       "dim": "9'3\" × 8'5\"",
+       "floor": "Ceramic",
+       "note": ""
+      },
+      {
+       "name": "Primary bedroom",
+       "dim": "13'1\" × 11'",
+       "floor": "Laminate floor",
+       "note": ""
+      },
+      {
+       "name": "Bathroom",
+       "dim": "9'2\" × 6'9\"",
+       "floor": "Ceramic",
+       "note": ""
+      },
+      {
+       "name": "Laundry room",
+       "dim": "9'1\" × 7'2\"",
+       "floor": "Ceramic",
+       "note": ""
+      },
+      {
+       "name": "Bedroom",
+       "dim": "13'2\" × 9'3\"",
+       "floor": "Laminate floor",
+       "note": ""
+      },
+      {
+       "name": "Bedroom",
+       "dim": "9'3\" × 9'1\"",
+       "floor": "Laminate floor",
+       "note": ""
+      }
+     ]
+    }
+   ],
+   "facts": [
+    [
+     "Heating",
+     "Electric baseboards"
+    ],
+    [
+     "Cooling",
+     "Air exchange system, wall-mounted heat pump"
+    ],
+    [
+     "Parking",
+     "2 (driveway)"
+    ],
+    [
+     "Lot size",
+     "36' 1\" × 118' 1\""
+    ],
+    [
+     "Water and sewer",
+     "Municipal"
+    ],
+    [
+     "Municipal assessment (2026)",
+     "$303,000"
+    ]
+   ],
+   "near": [],
+   "assessment": {
+    "year": "2026",
+    "rows": [
+     [
+      "Lot assessment",
+      "$ 80,100"
+     ],
+     [
+      "Building assessment",
+      "$ 222,900"
+     ],
+     [
+      "Total",
+      "$ 303,000"
+     ]
+    ],
+    "total": 303000
+   },
+   "taxes": {
+    "rows": [
+     [
+      "Municipal (2026)",
+      "$ 2,994"
+     ],
+     [
+      "School (2026)",
+      "$ 219"
+     ],
+     [
+      "Total",
+      "$ 3,213"
+     ]
+    ],
+    "total": 3213
+   },
+   "expenses": null,
+   "inclusions": "Light fixtures, shed, removable patio, generator, snowblower, outdoor swing, patio umbrella, electric vehicle charging station, curtain rods and curtains, blinds, heat pump, dishwasher.",
+   "exclusions": "",
+   "openHouses": []
+  }
+ },
  "27781728": {
   "fr": {
    "levels": [],

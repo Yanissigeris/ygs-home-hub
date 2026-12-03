@@ -10,7 +10,7 @@ Commandes (depuis la racine du dépôt) :
       (properties.ts, properties-en.ts, property-images.ts, property-pages.ts,
       property-slugs.json, seo-routes.json, list_properties.ts). Refuse si
       l'ULS existe déjà ou si un champ clé manque.
-  python3 scripts/property-details/listing.py details
+  python3 scripts/property-details/listing.py details [ULS ...]
       Régénère src/data/property-details.json pour toutes les propriétés
       actives de src/data/properties.ts (télécharge les fiches manquantes).
   python3 scripts/property-details/listing.py audit
@@ -202,7 +202,7 @@ def facts_kv(uls, lang):
     return {k: v for k, v in d["building"] + d["land"] + d["features"]}
 
 
-def build_entry(uls):
+def build_entry(uls, sans_superficie=False):
     fr, en = summary(uls, "fr"), summary(uls, "en")
     if fr.get("notListing"):
         fail(f"{uls} n'est pas une inscription en vigueur sur RE/MAX.")
@@ -234,14 +234,19 @@ def build_entry(uls):
     lot_fr = kfr.get("Superficie du terrain", "")
     lot_en = ken.get("Lot area", "").replace("ft²", "sq ft")
     year = kfr.get("Année de construction", "")
-    if not is_land and not (bedrooms and area_fr):
-        fail("chambres ou superficie habitable manquantes sur la fiche RE/MAX.")
+    if not is_land and not bedrooms:
+        fail("chambres manquantes sur la fiche RE/MAX.")
+    if not is_land and not area_fr and not sans_superficie:
+        fail("superficie habitable manquante sur la fiche RE/MAX. Si elle n'est vraiment pas"
+             " inscrite dans Centris et que Yanis accepte « — », relancer avec --sans-superficie.")
     n_photos = len(os.listdir(os.path.join(ROOT, "public", "photos-proprietes", uls))) // 2 if os.path.isdir(os.path.join(ROOT, "public", "photos-proprietes", uls)) else 0
     if not n_photos or n_photos != fr.get("photos"):
         fail(f"photos : {n_photos} converties pour {fr.get('photos')} annoncées. Relancer fetch.")
     if not os.path.exists(os.path.join(ROOT, "src", "assets", f"property-{uls}.webp")):
         fail("photo de carte absente. Relancer fetch.")
     sector = subs[0] if subs else city
+    # RE/MAX garde « Est/Ouest » dans le titre anglais ; le site écrit East/West (ex. 236 Church).
+    subs_en = [re.sub(r"\bEst$", "East", re.sub(r"\bOuest$", "West", x)) for x in (subs_en or [])]
     return {
         "uls": uls, "slug": slugify(address), "address": address,
         "city_fr": f"{city} ({', '.join(subs)})" if subs else city,
@@ -394,8 +399,10 @@ def cmd_add(argv):
     ap.add_argument("--desc-fr", required=True)
     ap.add_argument("--desc-en", required=True)
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--sans-superficie", action="store_true",
+                    help="accepte une fiche sans superficie habitable (affichée « — »), avec l'accord de Yanis")
     a = ap.parse_args(argv)
-    e = build_entry(a.uls)
+    e = build_entry(a.uls, a.sans_superficie)
     print(json.dumps(e, ensure_ascii=False, indent=1))
     if a.dry_run:
         return
@@ -437,8 +444,15 @@ def cmd_fetch(ids):
                           "fr": summary(u, "fr"), "en": summary(u, "en")}, ensure_ascii=False, indent=1))
 
 
-def cmd_details():
-    ids = [i for i, st, _, _ in site_listings() if st == "active"]
+def cmd_details(only=None):
+    """Sans argument : régénère toutes les actives. Avec des ULS : ne régénère que celles-là et
+    garde telles quelles les autres entrées du JSON (ex. fiches montées depuis Centris/Realtor.ca)."""
+    active = [i for i, st, _, _ in site_listings() if st == "active"]
+    if only:
+        unknown = [u for u in only if u not in active]
+        if unknown:
+            fail("pas des propriétés actives de properties.ts : " + ", ".join(unknown))
+    ids = list(only) if only else active
     for u in ids:
         fetch_html(u, force=True)
     import build_details
@@ -450,8 +464,13 @@ def cmd_details():
     tmp = os.path.join(CACHE, "property-details.tmp.json")
     data = build_details.run(ids, HTML, tmp)
     validate_details(data)
-    os.replace(tmp, os.path.join(ROOT, "src", "data", "property-details.json"))
-    print("property-details.json :", len(ids), "propriétés actives :", ", ".join(ids))
+    out = os.path.join(ROOT, "src", "data", "property-details.json")
+    if only:
+        merged = json.load(open(out, encoding="utf-8"))
+        merged = {**{u: data[u] for u in ids if u not in merged}, **{u: data.get(u, v) for u, v in merged.items()}}
+        json.dump(merged, open(tmp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    os.replace(tmp, out)
+    print("property-details.json :", ", ".join(ids), "régénérée(s)" if only else "(toutes les actives)")
 
 
 def cmd_audit():
@@ -482,7 +501,7 @@ if __name__ == "__main__":
     elif c == "add":
         cmd_add(sys.argv[2:])
     elif c == "details":
-        cmd_details()
+        cmd_details(sys.argv[2:] or None)
     elif c == "audit":
         cmd_audit()
     else:

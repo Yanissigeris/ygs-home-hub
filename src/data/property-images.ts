@@ -24,6 +24,7 @@ import p12304022 from "@/assets/property-12304022.webp?w=400;440;560;640;760;900
 import p23538045 from "@/assets/property-23538045.webp?w=400;440;560;640;760;900&format=avif;webp&as=picture";
 import p27781728 from "@/assets/property-27781728.webp?w=400;440;560;640;760;900&format=avif;webp&as=picture";
 import p26634717 from "@/assets/property-26634717.webp?w=400;440;560;640;760;900&format=avif;webp&as=picture";
+import p18774256 from "@/assets/property-18774256.webp?w=400;440;560;640;760;900&format=avif;webp&as=picture";
 
 interface PictureImport {
   sources: { avif?: string; webp?: string };
@@ -43,6 +44,7 @@ const toSet = (p: PictureImport): PropertyImageSet => ({
 });
 
 export const propertyImages: Record<string, PropertyImageSet> = {
+  "18774256": toSet(p18774256 as PictureImport),
   "26634717": toSet(p26634717 as PictureImport),
   "27781728": toSet(p27781728 as PictureImport),
   "23538045": toSet(p23538045 as PictureImport),
