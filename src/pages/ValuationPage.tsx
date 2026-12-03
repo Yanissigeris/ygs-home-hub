@@ -92,12 +92,6 @@ const ValuationPage = () => {
 
             {/* ── LEFT: Value proposition ── */}
             <div className="pt-1 md:pt-6 lg:pt-10">
-              {/* Eyebrow */}
-              <p className="mb-3 md:mb-5 flex items-center gap-3 text-[0.875rem] font-medium text-primary-foreground/75" style={{ fontFamily: "var(--sans)" }}>
-                <span>Évaluation gratuite</span>
-                <span className="inline-block h-[3px] w-[3px] rounded-full bg-primary-foreground/50" />
-                <span>Gatineau</span>
-              </p>
 
               {/* Headline */}
               <h1 className="text-primary-foreground max-w-[520px]">
@@ -115,9 +109,6 @@ const ValuationPage = () => {
 
               {/* Ce que le vendeur reçoit, avant le formulaire (tablette et ordinateur) */}
               <ValuationHeroPreview lang="fr" className="hidden sm:block mt-6 md:mt-9" />
-              <p className="hidden sm:block mt-5 text-[0.8125rem] text-primary-foreground/80">
-                Plus de 300 transactions depuis 2017 <span aria-hidden="true" className="mx-2 text-primary-foreground/40">·</span> Hall of Fame RE/MAX 2024
-              </p>
             </div>
 
             {/* ── RIGHT: Form card ── */}

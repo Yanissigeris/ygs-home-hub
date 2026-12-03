@@ -4,7 +4,7 @@ import RelatedPages from "@/components/RelatedPages";
 import BenefitsList from "@/components/BenefitsList";
 import FunnelNextStep from "@/components/FunnelNextStep";
 import ValuationForm from "@/components/ValuationForm";
-import { Clock, Shield, CheckCircle2, BadgeCheck } from "lucide-react";
+import { Clock, CheckCircle2, BadgeCheck } from "lucide-react";
 import yanisPhoto from "@/assets/yanis-hero-cutout.webp";
 import heroImg from "@/assets/hero-valuation-aylmer.webp";
 import { heroBgStyle } from "@/lib/hero-backgrounds";
@@ -18,7 +18,6 @@ const benefits = [
 ];
 
 const trustBullets = [
-  { icon: Shield, text: "Free and no commitment" },
   { icon: Clock, text: "Personalized response" },
   { icon: CheckCircle2, text: "Based on recent Aylmer sales" },
 ];
