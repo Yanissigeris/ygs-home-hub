@@ -118,6 +118,8 @@ const RealtorCommissionPageEn = () => (
       background="alt"
     />
 
+    <FAQSection items={faq} />
+
     <CTASection
       dark
       title="Want clarity on costs?"
@@ -128,8 +130,6 @@ const RealtorCommissionPageEn = () => (
       ]}
       trustLine="Clarity and transparency, from the first call."
     />
-
-    <FAQSection items={faq} />
   </>
 );
 

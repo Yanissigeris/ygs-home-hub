@@ -117,7 +117,7 @@ const FAQSection = React.forwardRef<HTMLElement, FAQSectionProps>(
                   <AccordionTrigger className="text-left font-body text-[0.9375rem] font-medium text-foreground hover:no-underline gap-3">
                     {item.q}
                   </AccordionTrigger>
-                  <AccordionContent className="text-[0.875rem] leading-[1.65] text-muted-foreground">
+                  <AccordionContent className="text-[0.9375rem] leading-[1.65] text-muted-foreground">
                     {item.a}
                   </AccordionContent>
                 </AccordionItem>

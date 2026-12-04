@@ -161,13 +161,13 @@ const AylmerPage = () => (
         <div className="lg:col-span-2">
           <div className="rounded-lg border border-border bg-background p-6 space-y-5">
             <h3 className="font-serif text-lg font-semibold text-foreground">Combien vaut une propriété ici?</h3>
-            <p className="text-[0.88rem] text-muted-foreground leading-relaxed">
+            <p className="text-[0.9375rem] text-muted-foreground leading-relaxed">
               Les prix varient selon le secteur précis, le type de propriété, l'état, et les ventes récentes dans votre rue. La seule façon d'obtenir un chiffre fiable, c'est une analyse comparative basée sur les vrais comparables actuels.
             </p>
             <Button className="w-full" size="lg" asChild>
               <Link to="/evaluation-maison-aylmer/">Évaluation gratuite →</Link>
             </Button>
-            <p className="text-[0.72rem] text-muted-foreground italic text-center">
+            <p className="text-[0.75rem] text-muted-foreground italic text-center">
               Gratuit · Sans engagement · Réponse personnalisée
             </p>
           </div>
@@ -279,7 +279,7 @@ const AylmerPage = () => (
               </span>
               <div>
                 <p className="font-semibold text-foreground text-[0.9375rem]">{s.title}</p>
-                <p className="text-sm text-muted-foreground mt-0.5">{s.text}</p>
+                <p className="text-[0.9375rem] text-muted-foreground mt-0.5">{s.text}</p>
               </div>
             </div>
           ))}
@@ -309,18 +309,6 @@ const AylmerPage = () => (
     {/* ═══ SECTION 6 — FAQ ═══ */}
     <FAQSection title="Questions fréquentes sur Aylmer" items={faq} updated={{ date: "2026-11-04", source: "Chiffres de marché : APCIQ, 3e trimestre 2026" }} />
 
-    {/* ═══ SECTION 7 — CTA FINAL ═══ */}
-    <CTASection
-      dark
-      title="Prêt à passer à l'étape suivante?"
-      text="Pour vendre votre maison à Aylmer ou acheter dans le secteur, je suis votre courtier local."
-      buttons={[
-        { label: "Évaluation gratuite →", href: "/evaluation-maison-aylmer/" },
-        { label: "Parler à Yanis", href: "/contact-yanis/", variant: "outline" },
-      ]}
-      trustLine="« Je vous donne les chiffres et les options, vous décidez. »"
-    />
-
     {/* ═══ RELATED ═══ */}
     <RelatedPages
       overline="Explorer d'autres secteurs"
@@ -339,6 +327,17 @@ const AylmerPage = () => (
       headline="Guide acheteur gratuit : acheter à Aylmer"
       text="Processus, budget et conseils pour acheter dans le secteur, dans un guide envoyé par courriel."
       ctaLabel="Recevoir le guide acheteur"
+    />
+
+    <CTASection
+      dark
+      title="Prêt à passer à l'étape suivante?"
+      text="Pour vendre votre maison à Aylmer ou acheter dans le secteur, je suis votre courtier local."
+      buttons={[
+        { label: "Évaluation gratuite →", href: "/evaluation-maison-aylmer/" },
+        { label: "Parler à Yanis", href: "/contact-yanis/", variant: "outline" },
+      ]}
+      trustLine="« Je vous donne les chiffres et les options, vous décidez. »"
     />
 
     <StickyGuideBanner guideType="buyer_guide" label="Guide acheteur gratuit, recevez-le par courriel" />

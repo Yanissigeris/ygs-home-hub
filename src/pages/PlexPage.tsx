@@ -145,17 +145,6 @@ const PlexPage = () => (
       columns={2}
     />
 
-    <CTASection
-      dark
-      title="Recevez une lecture claire de votre situation"
-      text="Que vous pensiez vendre ou acheter, on regarde vos chiffres ensemble pour y voir plus clair."
-      buttons={[
-        { label: "Analyse plex gratuite", href: "/analyse-plex-gatineau/" },
-        { label: "Évaluation gratuite", href: "/evaluation-gratuite-gatineau/", variant: "outline" },
-      ]}
-      trustLine="Je vous donne les chiffres et les options, vous décidez."
-    />
-
     <FAQSection items={faq} />
 
     <RelatedPages
@@ -174,6 +163,17 @@ const PlexPage = () => (
       overline={marketBlockCopy.fr.overline}
       title={marketBlockCopy.fr.title}
       pages={marketArticlePages("fr", "investor")}
+    />
+
+    <CTASection
+      dark
+      title="Recevez une lecture claire de votre situation"
+      text="Que vous pensiez vendre ou acheter, on regarde vos chiffres ensemble pour y voir plus clair."
+      buttons={[
+        { label: "Analyse plex gratuite", href: "/analyse-plex-gatineau/" },
+        { label: "Évaluation gratuite", href: "/evaluation-gratuite-gatineau/", variant: "outline" },
+      ]}
+      trustLine="Je vous donne les chiffres et les options, vous décidez."
     />
   </>
 );

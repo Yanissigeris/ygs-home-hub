@@ -59,7 +59,7 @@ const HomeFAQTeaser = React.forwardRef<HTMLElement, FAQTeaserProps>(
             {/* Left sidebar — sticky on desktop, normal block on mobile */}
             <div className="lg:sticky lg:top-[100px] lg:self-start mb-6 lg:mb-0">
               <h2>{title}</h2>
-              <p className="mt-4" style={{ fontSize: ".88rem", fontWeight: 400, color: "var(--muted)", lineHeight: 1.7 }}>
+              <p className="mt-4" style={{ fontSize: ".9375rem", fontWeight: 400, color: "var(--muted)", lineHeight: 1.7 }}>
                 Voici les réponses aux questions que j'entends le plus souvent.
               </p>
               <Link
@@ -102,7 +102,7 @@ const HomeFAQTeaser = React.forwardRef<HTMLElement, FAQTeaserProps>(
                       style={{ gridTemplateRows: isOpen ? "1fr" : "0fr", opacity: isOpen ? 1 : 0 }}
                     >
                       <div className="min-h-0 overflow-hidden">
-                        <div style={{ padding: "0 clamp(1.25rem, 2vw, 1.5rem) clamp(1.25rem, 2vw, 1.5rem)", fontSize: ".85rem", fontWeight: 400, color: "var(--muted)", lineHeight: 1.8 }}>
+                        <div style={{ padding: "0 clamp(1.25rem, 2vw, 1.5rem) clamp(1.25rem, 2vw, 1.5rem)", fontSize: ".9375rem", fontWeight: 400, color: "var(--muted)", lineHeight: 1.8 }}>
                           {item.a}
                         </div>
                       </div>
