@@ -36,7 +36,7 @@ const GuideInlineCTA = ({ guideType, headline, text, ctaLabel, lang = "fr" }: Gu
                   {headline}
                 </h3>
                 <p className="mt-2 text-[0.8125rem] text-primary-foreground/70 leading-relaxed max-w-md">{text}</p>
-                <div className="mt-2 flex gap-4 text-[0.7rem] text-[rgba(247,244,238,0.75)]">
+                <div className="mt-2 flex gap-4 text-[0.75rem] text-[rgba(247,244,238,0.75)]">
                   <span className="flex items-center gap-1"><BadgeCheck size={11} /> {d.free}</span>
                   <span className="flex items-center gap-1"><Lock size={11} /> {d.noCommitment}</span>
                 </div>

@@ -230,7 +230,7 @@ const PontiacPage = () => {
         text="Courtier en Outaouais depuis 2017, Pontiac compris, je connais les secteurs, les comparables et les réalités pratiques : puits, fosses, zonage, accès. Si vous avez un projet ici, je suis votre courtier local."
         buttons={[
           { label: "Évaluation gratuite →", href: "/evaluation-gratuite-gatineau/" },
-          { label: "Me contacter →", href: "/contact-yanis/", variant: "outline" },
+          { label: "Parler à Yanis", href: "/contact-yanis/", variant: "outline" },
         ]}
         trustLine="« Je vous donne les chiffres et les options, vous décidez. »"
       />

@@ -242,7 +242,7 @@ const PontiacPageEn = () => {
         text="A broker in the Outaouais since 2017, Pontiac included, I know the areas, the comparables and the practical realities: wells, septic systems, zoning, access. If you have a project here, I am your local broker."
         buttons={[
           { label: "Free Home Valuation →", href: "/en/home-valuation/" },
-          { label: "Contact me →", href: "/en/contact/", variant: "outline" },
+          { label: "Talk to Yanis", href: "/en/contact/", variant: "outline" },
         ]}
         trustLine="« I give you the numbers and options, you decide. »"
       />

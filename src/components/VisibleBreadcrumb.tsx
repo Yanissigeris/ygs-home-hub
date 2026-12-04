@@ -79,7 +79,7 @@ const VisibleBreadcrumb = () => {
                   className="flex items-center gap-1 no-underline transition-colors"
                   style={{
                     color: "var(--muted, #5E6A85)",
-                    fontSize: "0.72rem",
+                    fontSize: "0.75rem",
                     fontWeight: 500,
                   }}
                   onMouseEnter={(e) => (e.currentTarget.style.color = "var(--gold, #4A73FF)")}
@@ -107,7 +107,7 @@ const VisibleBreadcrumb = () => {
             aria-current="page"
             style={{
               color: "var(--ink, #000E35)",
-              fontSize: "0.72rem",
+              fontSize: "0.75rem",
               fontWeight: 600,
               maxWidth: "200px",
               overflow: "hidden",
@@ -132,7 +132,7 @@ const VisibleBreadcrumb = () => {
                 minHeight: 44,
                 paddingRight: 16,
                 color: "var(--muted, #5E6A85)",
-                fontSize: "0.72rem",
+                fontSize: "0.75rem",
                 fontWeight: 500,
               }}
             >

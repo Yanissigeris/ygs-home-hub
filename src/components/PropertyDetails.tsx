@@ -167,14 +167,14 @@ export const StatBand = ({ property, lang }: { property: Property; lang: Lang })
     .slice(0, 4);
   if (!items.length) return null;
   return (
-    <ul className="grid grid-cols-2 gap-px overflow-hidden rounded-[20px] bg-[rgba(0,14,53,.08)] sm:grid-cols-4">
+    <ul className="grid grid-cols-2 gap-px overflow-hidden rounded-[20px] bg-[rgba(0,14,53,.08)] min-[840px]:grid-cols-4 lg:grid-cols-2 xl:grid-cols-4">
       {items.map(({ icon: Icon, value, label }) => (
-        <li key={label} className="flex items-center gap-3 bg-white px-4 py-5 sm:px-5">
+        <li key={label} className="flex items-center gap-3 bg-white px-4 py-5">
           <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full" style={{ background: "var(--cream)" }}>
             <Icon size={20} strokeWidth={1.75} aria-hidden="true" style={{ color: INK }} />
           </span>
           <span className="min-w-0">
-            <span className="block text-[18px] font-semibold leading-tight tabular-nums" style={{ color: INK }}>{value}</span>
+            <span className="block text-[16px] font-semibold leading-tight tabular-nums min-[430px]:text-[18px]" style={{ color: INK }}>{value}</span>
             <span className="block text-[13px]" style={{ color: MUTED }}>{label}</span>
           </span>
         </li>

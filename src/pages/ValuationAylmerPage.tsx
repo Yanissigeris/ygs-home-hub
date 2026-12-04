@@ -4,8 +4,7 @@ import RelatedPages from "@/components/RelatedPages";
 import BenefitsList from "@/components/BenefitsList";
 import FunnelNextStep from "@/components/FunnelNextStep";
 import ValuationForm from "@/components/ValuationForm";
-import { Clock, CheckCircle2, BadgeCheck } from "lucide-react";
-import yanisPhoto from "@/assets/yanis-hero-cutout.webp";
+import { Clock, CheckCircle2 } from "lucide-react";
 import heroImg from "@/assets/hero-valuation-aylmer.webp";
 import { heroBgStyle } from "@/lib/hero-backgrounds";
 
@@ -88,18 +87,7 @@ const ValuationAylmerPage = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-background">
-        <div className="section-container max-w-[44rem]">
-          <div className="flex items-center gap-4 mb-6">
-            <img src={yanisPhoto} alt="Yanis Gauthier" width={56} height={56} className="h-14 w-14 rounded-full object-cover" loading="lazy" decoding="async" />
-            <div>
-              <p className="font-semibold text-[0.9375rem]">Yanis Gauthier-Sigeris</p>
-              <p className="text-[0.8125rem] text-muted-foreground flex items-center gap-1"><BadgeCheck size={13} className="text-[var(--ink-soft)]" /> Courtier immobilier · Aylmer et Outaouais</p>
-            </div>
-          </div>
-          <BenefitsList title="Ce que vous recevez" items={benefits} />
-        </div>
-      </section>
+      <BenefitsList title="Ce que vous recevez" items={benefits} background="default" />
 
       <RelatedPages
         overline="À voir aussi"
