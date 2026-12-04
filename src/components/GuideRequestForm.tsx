@@ -240,7 +240,7 @@ const GuideRequestForm = ({
                   {errors.email ? (
                     <ErrorLine id="guide-courriel-err" msg={errors.email.message} />
                   ) : (
-                    <p id="guide-courriel-help" className="mt-1 text-[0.7rem] text-muted-foreground/80">{t.emailHint}</p>
+                    <p id="guide-courriel-help" className="mt-1 text-[0.75rem] text-muted-foreground/80">{t.emailHint}</p>
                   )}
                 </div>
 
@@ -268,7 +268,7 @@ const GuideRequestForm = ({
                   {errors.phone ? (
                     <ErrorLine id="guide-tel-err" msg={errors.phone.message} />
                   ) : (
-                    <p id="guide-tel-help" className="mt-1 text-[0.7rem] text-muted-foreground/80">{t.phoneHint}</p>
+                    <p id="guide-tel-help" className="mt-1 text-[0.75rem] text-muted-foreground/80">{t.phoneHint}</p>
                   )}
                 </div>
 

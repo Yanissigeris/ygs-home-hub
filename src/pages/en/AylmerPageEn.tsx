@@ -311,7 +311,7 @@ const AylmerPageEn = () => (
       text="To sell your home in Aylmer or buy in the area, I'm your local broker."
       buttons={[
         { label: "Free Home Valuation →", href: "/en/home-valuation-aylmer/" },
-        { label: "Contact me →", href: "/en/contact/", variant: "outline" },
+        { label: "Talk to Yanis", href: "/en/contact/", variant: "outline" },
       ]}
       trustLine={'"I give you the numbers and the options, you decide."'}
     />

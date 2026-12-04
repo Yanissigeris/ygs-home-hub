@@ -316,7 +316,7 @@ const AylmerPage = () => (
       text="Pour vendre votre maison à Aylmer ou acheter dans le secteur, je suis votre courtier local."
       buttons={[
         { label: "Évaluation gratuite →", href: "/evaluation-maison-aylmer/" },
-        { label: "Me contacter →", href: "/contact-yanis/", variant: "outline" },
+        { label: "Parler à Yanis", href: "/contact-yanis/", variant: "outline" },
       ]}
       trustLine="« Je vous donne les chiffres et les options, vous décidez. »"
     />

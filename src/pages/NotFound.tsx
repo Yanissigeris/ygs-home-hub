@@ -46,13 +46,13 @@ const NotFound = () => {
         { icon: IconHome, title: "Sell", desc: "Free valuation", to: "/en/sell" },
         { icon: IconKey, title: "Buy", desc: "Find my home", to: "/en/buy" },
         { icon: IconChart, title: "Invest", desc: "Plex & returns", to: "/en/plex" },
-        { icon: IconPhone, title: "Contact me", desc: "819-210-3044", to: "/en/contact" },
+        { icon: IconPhone, title: "Talk to Yanis", desc: "819-210-3044", to: "/en/contact" },
       ]
     : [
         { icon: IconHome, title: "Vendre", desc: "Évaluation gratuite", to: "/vendre-ma-maison-gatineau" },
         { icon: IconKey, title: "Acheter", desc: "Trouver ma maison", to: "/acheter-a-gatineau" },
         { icon: IconChart, title: "Investir", desc: "Plex & rendement", to: "/investir-plex-gatineau" },
-        { icon: IconPhone, title: "Me contacter", desc: "819-210-3044", to: "/contact-yanis" },
+        { icon: IconPhone, title: "Parler à Yanis", desc: "819-210-3044", to: "/contact-yanis" },
       ];
 
 

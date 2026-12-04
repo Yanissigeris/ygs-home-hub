@@ -94,7 +94,7 @@ const PropertyCard = ({ property }: PropertyCardProps) => {
         <div className="shift-card__head">
         {/* Status label */}
         <p
-          className={isRent ? "inline-block self-start bg-[var(--ink)] text-[#F7F4EE] px-2 py-0.5 rounded-sm" : undefined}
+          className={isRent ? "block w-fit bg-[var(--ink)] text-[#F7F4EE] px-2 py-0.5 rounded-sm" : "block py-0.5"}
           style={{
             fontFamily: "var(--sans)",
             fontSize: "12.5px",
@@ -162,7 +162,7 @@ const PropertyCard = ({ property }: PropertyCardProps) => {
               {property.powderRooms} {t.powder}
             </>
           )}
-          {property.area && (
+          {property.area && property.area.trim() !== "—" && (
             <>
               <span style={{ margin: "0 .5em", opacity: 0.4 }}>|</span>
               {property.area}

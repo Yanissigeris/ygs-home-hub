@@ -13,7 +13,7 @@ const t = {
     title: "Estimez vos coûts avant de vous lancer",
     subtitle: "Simulez vos paiements hypothécaires et votre taxe de bienvenue en quelques clics.",
     cta: "Besoin d'aide avec vos chiffres? Contactez-moi pour une estimation personnalisée.",
-    ctaLabel: "Me contacter",
+    ctaLabel: "Parler à Yanis",
     ctaHref: "/contact-yanis/",
   },
   en: {
@@ -21,7 +21,7 @@ const t = {
     title: "Estimate your costs before making your move",
     subtitle: "Estimate your mortgage payments and welcome tax before making your move.",
     cta: "Need help understanding your numbers? Contact me for a personalized estimate.",
-    ctaLabel: "Contact me",
+    ctaLabel: "Talk to Yanis",
     ctaHref: "/en/contact/",
   },
 };
