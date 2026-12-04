@@ -35,7 +35,7 @@ const ProfileSection = ({
   imagePosition = "left",
 }: ProfileSectionProps) => (
   <section className={background === "alt" ? "section-padding bg-[var(--cream)]" : "section-padding bg-background"}>
-    <div className={`section-container grid gap-12 lg:gap-16 ${imagePosition === "left" ? "lg:grid-cols-[38%_62%]" : "lg:grid-cols-[62%_38%]"} lg:items-start`}>
+    <div className={`section-container grid gap-12 lg:gap-16 ${imagePosition === "left" ? "lg:grid-cols-[minmax(0,38fr)_minmax(0,62fr)]" : "lg:grid-cols-[minmax(0,62fr)_minmax(0,38fr)]"} lg:items-start`}>
       <div
         className={imagePosition === "right" ? "order-2" : ""}
       >

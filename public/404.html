@@ -6,59 +6,103 @@
   <title>Page non trouvée | YGS Immobilier</title>
   <meta name="description" content="La page que vous cherchez n'existe pas ou a été déplacée. Retournez à l'accueil de YGS Immobilier, courtier immobilier à Gatineau et Outaouais." />
   <meta name="robots" content="noindex, follow" />
+  <link rel="icon" href="/favicon.ico" />
   <style>
-    * { box-sizing: border-box; }
-    body { 
-      font-family: 'DM Sans', system-ui, -apple-system, sans-serif; 
-      max-width: 640px; 
-      margin: 0 auto; 
-      padding: 60px 24px; 
-      color: #000E35; 
-      line-height: 1.6; 
-      background: #F7F4EE;
-      min-height: 100vh;
-    }
-    h1 { 
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 2.5rem; 
-      font-weight: 500;
-      margin-bottom: 1rem; 
-      color: #000E35;
-    }
-    p { font-size: 1.1rem; margin-bottom: 1rem; color: #444; }
-    a { color: #3366FF; text-decoration: none; font-weight: 500; }
-    a:hover { text-decoration: underline; }
-    .actions { margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 12px; }
-    .actions a { 
-      display: inline-block; 
-      padding: 12px 24px; 
-      background: #000E35; 
-      color: #F7F4EE; 
-      border-radius: 4px; 
-    }
-    .actions a:hover { background: #0F2229; text-decoration: none; }
-    .lang-en { 
-      margin-top: 3rem; 
-      padding-top: 2rem; 
-      border-top: 1px solid #E5DFD2; 
-      color: #666; 
-      font-size: 0.95rem; 
-    }
+    @font-face{font-family:'DM Sans';font-style:normal;font-weight:100 1000;font-display:swap;src:url('/fonts/dmsans-latin.woff2') format('woff2')}
+    @font-face{font-family:'Inter Tight';font-style:normal;font-weight:500 700;font-display:swap;src:url('/fonts/intertight-latin.woff2') format('woff2')}
+    *{box-sizing:border-box}
+    html,body{margin:0}
+    body{font-family:'DM Sans',system-ui,-apple-system,sans-serif;color:#000E35;background:#F7F4EE;line-height:1.6;min-height:100vh;display:flex;flex-direction:column}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:100%;max-width:1240px;margin:0 auto;padding:0 2rem}
+    header{background:#000E35;color:#F7F4EE}
+    header .wrap{display:flex;align-items:center;gap:1.5rem;min-height:70px}
+    .brand{display:flex;align-items:center;gap:.75rem;margin-right:auto}
+    .brand img{width:40px;height:40px;display:block}
+    .brand b{display:block;font-family:'Inter Tight',system-ui,sans-serif;font-weight:600;font-size:1.0625rem;letter-spacing:-.01em;line-height:1.2}
+    .brand small{display:block;font-size:.75rem;opacity:.8;line-height:1.3}
+    nav{display:flex;gap:1.5rem;font-size:.875rem;font-weight:600}
+    nav a:hover,.links a:hover,footer a:hover{text-decoration:underline;text-underline-offset:4px}
+    a:focus-visible{outline:2px solid #3366FF;outline-offset:3px;border-radius:4px}
+    main{flex:1;display:flex;align-items:center}
+    main .wrap{padding-top:4.5rem;padding-bottom:5rem}
+    h1{font-family:'Inter Tight',system-ui,sans-serif;font-weight:600;font-size:clamp(2.25rem,5vw,3.5rem);letter-spacing:-.03em;line-height:1.05;margin:0 0 1.25rem}
+    p{font-size:1.0625rem;margin:0 0 2rem;max-width:34rem;color:#2A3350}
+    .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 1.75rem;border-radius:999px;background:#3366FF;color:#fff;font-weight:600;font-size:.9375rem}
+    .btn:hover{background:#0043FF}
+    .links{margin-top:1.75rem;display:flex;flex-wrap:wrap;gap:.5rem 2rem;font-weight:600;font-size:.9375rem;color:#0043FF}
+    .other{margin-top:3.5rem;font-size:.875rem;color:#4A5475}
+    .other a{color:#0043FF;font-weight:600}
+    footer{background:#000E35;color:rgba(247,244,238,.8);font-size:.8125rem}
+    footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-between;padding-top:1.5rem;padding-bottom:1.5rem}
+    [hidden]{display:none!important}
+    @media (max-width:767px){.wrap{padding:0 1.25rem}nav{display:none}main .wrap{padding-top:3rem;padding-bottom:3.5rem}}
   </style>
 </head>
 <body>
-  <main>
-    <h1>Page non trouvée</h1>
-    <p>La page que vous cherchez n'existe pas ou a été déplacée.</p>
-    <p>Vous pouvez retourner à l'accueil ou explorer les sections principales :</p>
-    <div class="actions">
-      <a href="/">Retour à l'accueil</a>
-      <a href="/blogue/">Articles de blogue</a>
-      <a href="/contact-yanis/">Me contacter</a>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="/" data-fr-href="/" data-en-href="/en/">
+        <img src="/ygs-logo-blanc.png" alt="YGS" width="40" height="40" />
+        <span><b>Yanis Gauthier-Sigeris</b><small data-fr>Courtier immobilier</small><small data-en hidden>Real estate broker</small></span>
+      </a>
+      <nav data-fr aria-label="Navigation principale">
+        <a href="/proprietes/">Propriétés</a>
+        <a href="/vendre-ma-maison-gatineau/">Vendre</a>
+        <a href="/acheter-a-gatineau/">Acheter</a>
+        <a href="/contact-yanis/">À propos</a>
+      </nav>
+      <nav data-en hidden aria-label="Main navigation">
+        <a href="/en/properties/">Properties</a>
+        <a href="/en/sell/">Sell</a>
+        <a href="/en/buy/">Buy</a>
+        <a href="/en/contact/">About</a>
+      </nav>
     </div>
-    <div class="lang-en">
-      <p><strong>Page not found.</strong> The page you're looking for doesn't exist. <a href="/en/">Return to the English homepage</a>.</p>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <div data-fr>
+        <h1>Page non trouvée</h1>
+        <p>La page que vous cherchez n'existe pas ou a été déplacée.</p>
+        <a class="btn" href="/">Retour à l'accueil</a>
+        <div class="links">
+          <a href="/proprietes/">Voir les propriétés</a>
+          <a href="/blogue/">Articles de blogue</a>
+          <a href="/contact-yanis/">Parler à Yanis</a>
+        </div>
+        <p class="other"><strong>Page not found.</strong> The page you're looking for doesn't exist. <a href="/en/">Return to the English homepage</a>.</p>
+      </div>
+      <div data-en hidden lang="en-CA">
+        <h1>Page not found</h1>
+        <p>The page you're looking for doesn't exist or has moved.</p>
+        <a class="btn" href="/en/">Back to the homepage</a>
+        <div class="links">
+          <a href="/en/properties/">View properties</a>
+          <a href="/en/blog/">Blog articles</a>
+          <a href="/en/contact/">Talk to Yanis</a>
+        </div>
+        <p class="other"><strong>Page non trouvée.</strong> La page que vous cherchez n'existe pas. <a href="/">Retour à l'accueil en français</a>.</p>
+      </div>
     </div>
   </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Yanis Gauthier-Sigeris, courtier immobilier · RE/MAX Direct Inc., agence immobilière</span>
+      <a href="tel:+18192103044">819-210-3044</a>
+    </div>
+  </footer>
+
+  <script>
+    if (location.pathname.indexOf('/en/') === 0 || location.pathname === '/en') {
+      document.documentElement.lang = 'en-CA';
+      document.title = 'Page not found | YGS Immobilier';
+      document.querySelectorAll('[data-fr]').forEach(function (e) { e.hidden = true; });
+      document.querySelectorAll('[data-en]').forEach(function (e) { e.hidden = false; });
+      var b = document.querySelector('.brand'); if (b) b.href = b.getAttribute('data-en-href');
+    }
+  </script>
 </body>
 </html>
