@@ -45,7 +45,7 @@ const CTASection = React.forwardRef<HTMLElement, CTASectionProps>(
         {/* overline retiré (cohérence accueil) */}
         <h2 className="mx-auto max-w-lg" style={{ color: dark ? "var(--white)" : "var(--ink)", fontSize: "clamp(1.625rem, 6.6vw, 2.9rem)" }}>{title}</h2>
         {text && (
-          <p className="mx-auto mt-4 max-w-md" style={{ fontSize: ".92rem", lineHeight: 1.6, color: dark ? "rgba(255,255,255,.65)" : "hsl(var(--muted-foreground))" }}>
+          <p className="mx-auto mt-4 max-w-md" style={{ fontSize: ".9375rem", lineHeight: 1.6, color: dark ? "rgba(255,255,255,.65)" : "hsl(var(--muted-foreground))" }}>
             {text}
           </p>
         )}

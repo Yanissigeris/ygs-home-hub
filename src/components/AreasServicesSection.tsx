@@ -110,7 +110,7 @@ const AreasServicesSection = ({ lang = "fr" }: AreasServicesSectionProps) => {
         <div className="mb-6 sm:mb-8 max-w-[44rem]">
           
           <h2 style={{ color: "var(--cream-deep)" }}>{cfg.title}</h2>
-          <p className="mt-3" style={{ fontSize: ".88rem", color: "rgba(245,241,234,0.7)", lineHeight: 1.7 }}>{cfg.subtitle}</p>
+          <p className="mt-3" style={{ fontSize: ".9375rem", color: "rgba(245,241,234,0.7)", lineHeight: 1.7 }}>{cfg.subtitle}</p>
         </div>
 
         {/* Desktop: 2-column bordered table */}

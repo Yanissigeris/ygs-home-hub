@@ -158,13 +158,13 @@ const AylmerPageEn = () => (
         <div className="lg:col-span-2">
           <div className="rounded-lg border border-border bg-background p-6 space-y-5">
             <h3 className="font-serif text-lg font-semibold text-foreground">What is a property worth here?</h3>
-            <p className="text-[0.88rem] text-muted-foreground leading-relaxed">
+            <p className="text-[0.9375rem] text-muted-foreground leading-relaxed">
               Prices vary based on the exact location, property type, condition, and recent sales on your street. The only way to get a reliable number is a comparative analysis based on current real comparables.
             </p>
             <Button className="w-full" size="lg" asChild>
               <Link to="/en/home-valuation-aylmer/">Free Home Valuation →</Link>
             </Button>
-            <p className="text-[0.72rem] text-muted-foreground italic text-center">
+            <p className="text-[0.75rem] text-muted-foreground italic text-center">
               Free · No obligation · Personalized response
             </p>
           </div>
@@ -274,7 +274,7 @@ const AylmerPageEn = () => (
               </span>
               <div>
                 <p className="font-semibold text-foreground text-[0.9375rem]">{s.title}</p>
-                <p className="text-sm text-muted-foreground mt-0.5">{s.text}</p>
+                <p className="text-[0.9375rem] text-muted-foreground mt-0.5">{s.text}</p>
               </div>
             </div>
           ))}
