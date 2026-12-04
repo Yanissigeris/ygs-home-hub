@@ -104,6 +104,8 @@ const CommentChoisirCourtierPage = () => (
       background="alt"
     />
 
+    <FAQSection items={faq} />
+
     <CTASection
       dark
       title="Vous voulez rencontrer un courtier local?"
@@ -114,8 +116,6 @@ const CommentChoisirCourtierPage = () => (
       ]}
       trustLine="Plus de 9 ans en Outaouais · Transparent dès le départ."
     />
-
-    <FAQSection items={faq} />
   </>
 );
 

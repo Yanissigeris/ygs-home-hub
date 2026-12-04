@@ -58,8 +58,9 @@ const RelocationPageEn = () => (
     <ReviewSection overline="Relocation testimonials" title="They settled in Gatineau" reviews={getReviewsByCategory("relocation").slice(0, 2)} columns={2} />
     <FunnelNextStep overline="Next step" title="Where to start?" subtitle="Choose the option that fits your situation." steps={nextSteps} background="alt" />
     <GuideInlineCTA lang="en" guideType="relocation_guide" headline="Free Relocation Guide" text="What you need to know to settle in Gatineau: neighbourhoods, prices, process and schools." ctaLabel="Get the guide" />
-    <CTASection dark title="Let's talk about your relocation" text="We clarify your budget and the areas to target during a first call, no commitment." buttons={[{ label: "Talk to Yanis", href: "/en/contact/" }, { label: "Relocation Guide", href: "/en/relocation-guide/", variant: "outline" }]} trustLine="I give you the numbers and the options. You decide." />
     <FAQSection items={faq} />
+
+    <CTASection dark title="Let's talk about your relocation" text="We clarify your budget and the areas to target during a first call, no commitment." buttons={[{ label: "Talk to Yanis", href: "/en/contact/" }, { label: "Relocation Guide", href: "/en/relocation-guide/", variant: "outline" }]} trustLine="I give you the numbers and the options. You decide." />
     <StickyGuideBanner lang="en" guideType="relocation_guide" label="Free Relocation Guide, get it by email" />
   </>
 );

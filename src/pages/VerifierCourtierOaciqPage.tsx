@@ -121,6 +121,8 @@ const VerifierCourtierOaciqPage = () => (
       background="alt"
     />
 
+    <FAQSection items={faq} />
+
     <CTASection
       dark
       title="Vous voulez un courtier transparent et en règle?"
@@ -131,8 +133,6 @@ const VerifierCourtierOaciqPage = () => (
       ]}
       trustLine="Permis OACIQ valide · Club Platine · Hall of Fame RE/MAX"
     />
-
-    <FAQSection items={faq} />
   </>
 );
 

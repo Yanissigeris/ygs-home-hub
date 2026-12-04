@@ -118,6 +118,8 @@ const FraisCourtagePage = () => (
       background="alt"
     />
 
+    <FAQSection items={faq} />
+
     <CTASection
       dark
       title="Envie d'y voir clair?"
@@ -128,8 +130,6 @@ const FraisCourtagePage = () => (
       ]}
       trustLine="Clarté et transparence, dès le premier appel."
     />
-
-    <FAQSection items={faq} />
   </>
 );
 

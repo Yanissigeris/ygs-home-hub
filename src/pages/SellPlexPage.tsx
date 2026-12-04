@@ -79,6 +79,8 @@ const SellPlexPage = () => (
       ctaLabel="Recevoir le guide investisseur"
     />
 
+    <FAQSection items={faq} />
+
     <CTASection
       dark
       title="Prêt à faire le point sur vos options?"
@@ -89,8 +91,6 @@ const SellPlexPage = () => (
       ]}
       trustLine="Je vous donne les chiffres et les options, vous décidez."
     />
-
-    <FAQSection items={faq} />
 
     <StickyGuideBanner guideType="investor_guide" label="Guide investisseur gratuit, recevez-le par courriel" />
   </>

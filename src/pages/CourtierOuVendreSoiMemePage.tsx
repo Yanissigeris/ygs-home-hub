@@ -110,6 +110,8 @@ const CourtierOuVendreSoiMemePage = () => (
       background="alt"
     />
 
+    <FAQSection items={faq} />
+
     <CTASection
       dark
       title="Vous hésitez encore?"
@@ -120,8 +122,6 @@ const CourtierOuVendreSoiMemePage = () => (
       ]}
       trustLine="Des chiffres clairs, à votre rythme."
     />
-
-    <FAQSection items={faq} />
   </>
 );
 

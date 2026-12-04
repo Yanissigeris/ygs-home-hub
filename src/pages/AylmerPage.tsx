@@ -309,18 +309,6 @@ const AylmerPage = () => (
     {/* ═══ SECTION 6 — FAQ ═══ */}
     <FAQSection title="Questions fréquentes sur Aylmer" items={faq} updated={{ date: "2026-11-04", source: "Chiffres de marché : APCIQ, 3e trimestre 2026" }} />
 
-    {/* ═══ SECTION 7 — CTA FINAL ═══ */}
-    <CTASection
-      dark
-      title="Prêt à passer à l'étape suivante?"
-      text="Pour vendre votre maison à Aylmer ou acheter dans le secteur, je suis votre courtier local."
-      buttons={[
-        { label: "Évaluation gratuite →", href: "/evaluation-maison-aylmer/" },
-        { label: "Parler à Yanis", href: "/contact-yanis/", variant: "outline" },
-      ]}
-      trustLine="« Je vous donne les chiffres et les options, vous décidez. »"
-    />
-
     {/* ═══ RELATED ═══ */}
     <RelatedPages
       overline="Explorer d'autres secteurs"
@@ -339,6 +327,17 @@ const AylmerPage = () => (
       headline="Guide acheteur gratuit : acheter à Aylmer"
       text="Processus, budget et conseils pour acheter dans le secteur, dans un guide envoyé par courriel."
       ctaLabel="Recevoir le guide acheteur"
+    />
+
+    <CTASection
+      dark
+      title="Prêt à passer à l'étape suivante?"
+      text="Pour vendre votre maison à Aylmer ou acheter dans le secteur, je suis votre courtier local."
+      buttons={[
+        { label: "Évaluation gratuite →", href: "/evaluation-maison-aylmer/" },
+        { label: "Parler à Yanis", href: "/contact-yanis/", variant: "outline" },
+      ]}
+      trustLine="« Je vous donne les chiffres et les options, vous décidez. »"
     />
 
     <StickyGuideBanner guideType="buyer_guide" label="Guide acheteur gratuit, recevez-le par courriel" />

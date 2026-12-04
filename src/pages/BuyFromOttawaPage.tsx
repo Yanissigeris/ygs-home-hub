@@ -93,6 +93,8 @@ const BuyFromOttawaPage = () => (
       ctaLabel="Recevoir le guide acheteur"
     />
 
+    <FAQSection items={faq} />
+
     <CTASection
       dark
       title="Prêt à regarder Gatineau de plus près?"
@@ -103,8 +105,6 @@ const BuyFromOttawaPage = () => (
       ]}
       trustLine="Je vous donne les chiffres et les options, vous décidez."
     />
-
-    <FAQSection items={faq} />
 
     <StickyGuideBanner guideType="buyer_guide" label="Guide acheteur gratuit, recevez-le par courriel" />
   </>

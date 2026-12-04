@@ -95,6 +95,8 @@ const SellAylmerPage = () => (
       steps={nextSteps}
     />
 
+    <FAQSection items={faq} />
+
     <CTASection
       dark
       title="Vous pensez vendre à Aylmer?"
@@ -105,8 +107,6 @@ const SellAylmerPage = () => (
       ]}
       trustLine="Gratuit et sans engagement."
     />
-
-    <FAQSection items={faq} />
   </>
 );
 

@@ -304,18 +304,6 @@ const AylmerPageEn = () => (
     {/* ═══ SECTION 6 — FAQ ═══ */}
     <FAQSection title="Frequently asked questions about Aylmer" items={faq} updated={{ date: "2026-11-04", source: "Market figures: QPAREB, Q3 2026" }} />
 
-    {/* ═══ SECTION 7 — FINAL CTA ═══ */}
-    <CTASection
-      dark
-      title="Ready to take the next step?"
-      text="To sell your home in Aylmer or buy in the area, I'm your local broker."
-      buttons={[
-        { label: "Free Home Valuation →", href: "/en/home-valuation-aylmer/" },
-        { label: "Talk to Yanis", href: "/en/contact/", variant: "outline" },
-      ]}
-      trustLine={'"I give you the numbers and the options, you decide."'}
-    />
-
     {/* ═══ RELATED ═══ */}
     <RelatedPages
       overline="Explore other areas"
@@ -335,6 +323,17 @@ const AylmerPageEn = () => (
       headline="Free Buyer Guide: buying in Aylmer"
       text="Process, budget and tips for buying in the area, in a guide sent to your email."
       ctaLabel="Get the Buyer Guide"
+    />
+
+    <CTASection
+      dark
+      title="Ready to take the next step?"
+      text="To sell your home in Aylmer or buy in the area, I'm your local broker."
+      buttons={[
+        { label: "Free Home Valuation →", href: "/en/home-valuation-aylmer/" },
+        { label: "Talk to Yanis", href: "/en/contact/", variant: "outline" },
+      ]}
+      trustLine={'"I give you the numbers and the options, you decide."'}
     />
 
     <StickyGuideBanner lang="en" guideType="buyer_guide" label="Free Buyer Guide, get it by email" />

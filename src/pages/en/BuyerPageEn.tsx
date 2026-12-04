@@ -74,8 +74,9 @@ const BuyerPageEn = () => (
     <CalculatorsSection />
     <ReviewSection overline="Buyer testimonials" title="What my buyer clients say" reviews={getReviewsByCategory("buyer").slice(0, 2)} columns={2} quote background="white" />
     <FunnelNextStep overline="Next step" title="Where to start?" subtitle="Choose the step that fits your situation." steps={nextSteps} />
-    <CTASection dark title="Let's talk about your buying project" text="Budget and neighbourhoods: we sort it all out before the first showings." buttons={[{ label: "Book my consultation", href: "/en/buyer-consultation/" }, { label: "Compare neighbourhoods", href: "/en/neighborhoods/", variant: "outline" }]} trustLine="I give you the numbers and the options. You decide." />
     <FAQSection items={faq} />
+
+    <CTASection dark title="Let's talk about your buying project" text="Budget and neighbourhoods: we sort it all out before the first showings." buttons={[{ label: "Book my consultation", href: "/en/buyer-consultation/" }, { label: "Compare neighbourhoods", href: "/en/neighborhoods/", variant: "outline" }]} trustLine="I give you the numbers and the options. You decide." />
   </>
 );
 

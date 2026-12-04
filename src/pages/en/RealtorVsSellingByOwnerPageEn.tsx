@@ -110,6 +110,8 @@ const RealtorVsSellingByOwnerPageEn = () => (
       background="alt"
     />
 
+    <FAQSection items={faq} />
+
     <CTASection
       dark
       title="Still deciding?"
@@ -120,8 +122,6 @@ const RealtorVsSellingByOwnerPageEn = () => (
       ]}
       trustLine="Transparent guidance, at your pace."
     />
-
-    <FAQSection items={faq} />
   </>
 );
 

@@ -78,6 +78,8 @@ const MilitarySellerPageEn = () => (
       ctaLabel="Get the Seller Guide"
     />
 
+    <FAQSection items={faq} />
+
     <CTASection
       dark
       title="Posting coming up?"
@@ -88,8 +90,6 @@ const MilitarySellerPageEn = () => (
       ]}
       trustLine="I give you the numbers and the options. You decide."
     />
-
-    <FAQSection items={faq} />
 
     <StickyGuideBanner lang="en" guideType="seller_guide" label="Free Seller Guide, get it by email" />
   </>

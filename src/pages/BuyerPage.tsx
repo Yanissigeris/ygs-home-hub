@@ -140,17 +140,6 @@ const BuyerPage = () => (
       steps={nextSteps}
     />
 
-    <CTASection
-      dark
-      title="Parlons de votre projet d'achat"
-      text="Budget et secteurs : on clarifie tout ça avant les premières visites."
-      buttons={[
-        { label: "Réserver ma consultation", href: "/consultation-acheteur/" },
-        { label: "Comparer les quartiers", href: "/quartiers-a-considerer-a-gatineau/", variant: "outline" },
-      ]}
-      trustLine="Je vous donne les chiffres et les options, vous décidez."
-    />
-
     <FAQSection items={faq} />
 
     <RelatedPages
@@ -163,6 +152,17 @@ const BuyerPage = () => (
         { title: "Quartiers à considérer", text: "Aylmer, Hull, le Plateau, Buckingham : trouvez le secteur qui vous convient.", href: "/quartiers-a-considerer-a-gatineau/" },
       ]}
       background="alt"
+    />
+
+    <CTASection
+      dark
+      title="Parlons de votre projet d'achat"
+      text="Budget et secteurs : on clarifie tout ça avant les premières visites."
+      buttons={[
+        { label: "Réserver ma consultation", href: "/consultation-acheteur/" },
+        { label: "Comparer les quartiers", href: "/quartiers-a-considerer-a-gatineau/", variant: "outline" },
+      ]}
+      trustLine="Je vous donne les chiffres et les options, vous décidez."
     />
   </>
 );

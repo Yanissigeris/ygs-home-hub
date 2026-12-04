@@ -95,6 +95,8 @@ const SellHullPage = () => (
       steps={nextSteps}
     />
 
+    <FAQSection items={faq} />
+
     <CTASection
       dark
       title="Vous pensez vendre à Hull?"
@@ -105,8 +107,6 @@ const SellHullPage = () => (
       ]}
       trustLine="Gratuit et sans engagement."
     />
-
-    <FAQSection items={faq} />
   </>
 );
 

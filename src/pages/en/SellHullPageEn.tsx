@@ -86,6 +86,8 @@ const SellHullPageEn = () => (
 
     <FunnelNextStep overline="Next step" title="Where should you start when selling in Hull?" subtitle="Every situation is different. Choose the step that fits." steps={nextSteps} />
 
+    <FAQSection items={faq} />
+
     <CTASection
       dark
       title="Thinking of selling in Hull?"
@@ -96,8 +98,6 @@ const SellHullPageEn = () => (
       ]}
       trustLine="Free, no commitment."
     />
-
-    <FAQSection items={faq} />
   </>
 );
 

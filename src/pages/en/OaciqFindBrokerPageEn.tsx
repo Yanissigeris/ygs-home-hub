@@ -95,6 +95,8 @@ const OaciqFindBrokerPageEn = () => (
       background="alt"
     />
 
+    <FAQSection items={faq} />
+
     <CTASection
       dark
       title="Want a transparent broker in good standing?"
@@ -105,8 +107,6 @@ const OaciqFindBrokerPageEn = () => (
       ]}
       trustLine="Valid OACIQ licence · Platinum Club · RE/MAX Hall of Fame"
     />
-
-    <FAQSection items={faq} />
   </>
 );
 

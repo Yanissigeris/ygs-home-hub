@@ -78,6 +78,8 @@ const MilitaryBuyerPageEn = () => (
 
     <GuideInlineCTA lang="en" guideType="relocation_guide" headline="Free Military Relocation Guide" text="Everything you need to know about buying in Gatineau during a posting, in a clear guide sent by email." ctaLabel="Get the guide" />
 
+    <FAQSection items={faq} />
+
     <CTASection
       dark
       title="Ready to find your property in Gatineau?"
@@ -88,8 +90,6 @@ const MilitaryBuyerPageEn = () => (
       ]}
       trustLine="I give you the numbers and the options. You decide."
     />
-
-    <FAQSection items={faq} />
 
     <StickyGuideBanner lang="en" guideType="relocation_guide" label="Free Military Guide, get it by email" />
   </>

@@ -86,6 +86,8 @@ const SellAylmerPageEn = () => (
 
     <FunnelNextStep overline="Next step" title="Where should you start when selling in Aylmer?" subtitle="Every situation is different. Choose the step that fits." steps={nextSteps} />
 
+    <FAQSection items={faq} />
+
     <CTASection
       dark
       title="Thinking of selling in Aylmer?"
@@ -96,8 +98,6 @@ const SellAylmerPageEn = () => (
       ]}
       trustLine="Free, no commitment."
     />
-
-    <FAQSection items={faq} />
   </>
 );
 
