@@ -81,7 +81,7 @@ const PlexPageEn = () => (
     <FunnelNextStep overline="Next step" title="Where to start?" subtitle="Choose the option that fits your investor situation." steps={nextSteps} background="alt" />
     <GuideInlineCTA lang="en" guideType="investor_guide" headline="Investing in Gatineau? Get the complete guide." text="Returns, plex analysis, acquisition strategy and pitfalls to avoid: a guide to investing in Gatineau, sent by email." ctaLabel="Get the Investor Guide" />
     <StickyGuideBanner lang="en" guideType="investor_guide" label="Free Investor Guide, get it by email" />
-    <ReviewSection quote overline="Investor testimonials" title="Informed decisions, real results" reviews={getReviewsByCategory("plex").slice(0, 2)} columns={2} />
+    <ReviewSection overline="Investor testimonials" title="Informed decisions, real results" reviews={getReviewsByCategory("plex").slice(0, 2)} columns={2} />
     {/* Internal links to the latest market articles (SEO: they had a single inlink from the blog index) */}
     <RelatedPages overline={marketBlockCopy.en.overline} title={marketBlockCopy.en.title} pages={marketArticlePages("en", "investor")} />
     <FAQSection items={faq} />

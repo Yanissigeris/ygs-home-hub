@@ -210,7 +210,6 @@ const ContactPage = () => {
       </FormSection>
 
       <ReviewSection
-        quote
         overline="Témoignages"
         title="Ce que disent mes clients"
         reviews={getReviewsById(["s1", "b2", "r1"])}

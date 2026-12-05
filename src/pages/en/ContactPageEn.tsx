@@ -125,7 +125,7 @@ const ContactPageEn = () => {
           </form>
         )}
       </FormSection>
-      <ReviewSection quote overline="Testimonials" title="What our clients say" reviews={getReviewsById(["s1", "b2", "r1"])} columns={3} background="alt" />
+      <ReviewSection overline="Testimonials" title="What our clients say" reviews={getReviewsById(["s1", "b2", "r1"])} columns={3} background="alt" />
 
       <ContentBlock narrow>
         <SectionHeading overline="What to expect" title="What happens after you reach out" />
