@@ -24,22 +24,14 @@ const TestimonialsPageEn = () => (
   <>
     <PageMeta title="Client Testimonials | YGS" description="Read what sellers, buyers, relocating families and investors say about working with Yanis Gauthier-Sigeris, real estate broker in Gatineau." ogImage="https://yanisgauthier.com/og/og-testimonials.jpg" />
     <HeroSection compact overline="Testimonials" title="What our clients say" subtitle="Sellers, buyers, relocators and investors share their experience with Yanis." primaryCta={{ label: "Talk to Yanis", href: "/en/contact" }} secondaryCta={{ label: "Free Home Valuation", href: "/en/home-valuation" }} heroBgImage={heroImg} />
-    {/* Google Reviews badge */}
-    <section className="section-padding pb-0" style={{ background: "#fff" }}>
-      <div className="section-container flex flex-col items-start sm:flex-row sm:justify-between sm:items-end gap-4">
-        <div>
-          <h2>Our clients on Google</h2>
-        </div>
-        <GoogleReviewBadge />
-      </div>
-    </section>
     {visibleCategories.map((cat, idx) => {
       const catReviews = getReviewsByCategory(cat.key);
       return (
         <section key={cat.key} className={`section-padding ${idx % 2 === 1 ? "bg-[var(--cream)]" : "bg-white"}`}>
           <div className="section-container">
-            <div className="mb-10">
+            <div className="mb-10 flex flex-col items-start gap-4 sm:flex-row sm:items-end sm:justify-between">
               <h2>{cat.title}</h2>
+              {idx === 0 && <GoogleReviewBadge />}
             </div>
             <div className={`grid gap-6 ${catReviews.length >= 3 ? "sm:grid-cols-2 lg:grid-cols-3" : "sm:grid-cols-2"}`}>
               {catReviews.map((r, i) => <ReviewCard key={r.id} review={r} variant="full" index={i} />)}
