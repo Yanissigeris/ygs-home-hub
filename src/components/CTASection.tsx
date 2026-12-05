@@ -63,17 +63,17 @@ const CTASection = React.forwardRef<HTMLElement, CTASectionProps>(
                   dark
                     ? isOutline
                       ? { border: "1.5px solid rgba(255,255,255,.25)", color: "rgba(255,255,255,.85)", borderRadius: 999, padding: ".9rem 1.5rem", fontSize: ".84rem", fontWeight: 600, letterSpacing: ".025em", minHeight: 44, background: "transparent", transition: "all .2s ease" }
-                      : { border: "1.5px solid var(--gold2)", color: "var(--gold2)", borderRadius: 999, padding: ".9rem 1.5rem", fontSize: ".84rem", fontWeight: 600, letterSpacing: ".025em", minHeight: 44, background: "transparent", transition: "all .2s ease" }
+                      : { border: "1.5px solid var(--action)", color: "var(--on-action)", borderRadius: 999, padding: ".9rem 1.75rem", fontSize: ".875rem", fontWeight: 600, minHeight: 44, background: "var(--action)" }
                     : isOutline
                       ? { border: "1.5px solid var(--border)", color: "var(--ink)", borderRadius: 999, padding: ".9rem 1.5rem", fontSize: ".84rem", fontWeight: 600, letterSpacing: ".025em", minHeight: 44, background: "transparent", transition: "all .2s ease" }
-                      : { border: "1.5px solid var(--gold-dark)", color: "var(--gold-dark)", borderRadius: 999, padding: ".9rem 1.5rem", fontSize: ".84rem", fontWeight: 600, letterSpacing: ".025em", minHeight: 44, background: "transparent", transition: "all .2s ease" }
+                      : { border: "1.5px solid var(--action)", color: "var(--on-action)", borderRadius: 999, padding: ".9rem 1.75rem", fontSize: ".875rem", fontWeight: 600, minHeight: 44, background: "var(--action)" }
                 }
                 onMouseEnter={(e) => {
-                  if (!isOutline) { e.currentTarget.style.background = dark ? "var(--gold2)" : "var(--gold-dark)"; e.currentTarget.style.color = dark ? "var(--ink)" : "var(--white)"; }
+                  if (!isOutline) { e.currentTarget.style.background = "var(--action-hover)"; e.currentTarget.style.borderColor = "var(--action-hover)"; }
                   if (isOutline && dark) { e.currentTarget.style.borderColor = "rgba(255,255,255,.55)"; e.currentTarget.style.color = "var(--white)"; }
                 }}
                 onMouseLeave={(e) => {
-                  if (!isOutline) { e.currentTarget.style.background = "transparent"; e.currentTarget.style.color = dark ? "var(--gold2)" : "var(--gold-dark)"; }
+                  if (!isOutline) { e.currentTarget.style.background = "var(--action)"; e.currentTarget.style.borderColor = "var(--action)"; }
                   if (isOutline && dark) { e.currentTarget.style.borderColor = "rgba(255,255,255,.25)"; e.currentTarget.style.color = "rgba(255,255,255,.85)"; }
                 }}
                 onClick={() => trackCTAClick(btn.label, "cta-section")}

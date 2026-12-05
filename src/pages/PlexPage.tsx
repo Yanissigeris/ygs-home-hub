@@ -139,6 +139,7 @@ const PlexPage = () => (
     <StickyGuideBanner guideType="investor_guide" label="Guide investisseur gratuit, recevez-le par courriel" />
 
     <ReviewSection
+        quote
       overline="Témoignages investisseurs"
       title="Décisions éclairées, résultats concrets"
       reviews={getReviewsByCategory("plex").slice(0, 2)}

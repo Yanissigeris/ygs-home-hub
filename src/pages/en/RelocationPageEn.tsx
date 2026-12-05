@@ -55,7 +55,7 @@ const RelocationPageEn = () => (
     <ProcessSteps steps={steps} />
     <InlineCTA text="Also selling? Knowing the value of your current property can clarify your buying budget." buttonLabel="Free Home Valuation →" href="/en/home-valuation/" />
     <SectorLinks id="sectors" overline="A few areas" title="Neighbourhoods to consider" sectors={sectors} background="alt" />
-    <ReviewSection overline="Relocation testimonials" title="They settled in Gatineau" reviews={getReviewsByCategory("relocation").slice(0, 2)} columns={2} />
+    <ReviewSection quote overline="Relocation testimonials" title="They settled in Gatineau" reviews={getReviewsByCategory("relocation").slice(0, 2)} columns={2} />
     <FunnelNextStep overline="Next step" title="Where to start?" subtitle="Choose the option that fits your situation." steps={nextSteps} background="alt" />
     <GuideInlineCTA lang="en" guideType="relocation_guide" headline="Free Relocation Guide" text="What you need to know to settle in Gatineau: neighbourhoods, prices, process and schools." ctaLabel="Get the guide" />
     <FAQSection items={faq} />

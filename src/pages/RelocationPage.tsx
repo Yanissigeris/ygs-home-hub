@@ -99,6 +99,7 @@ const RelocationPage = () => (
     />
 
     <ReviewSection
+        quote
       overline="Témoignages relocalisation"
       title="Ils se sont installés à Gatineau"
       reviews={getReviewsByCategory("relocation").slice(0, 2)}
