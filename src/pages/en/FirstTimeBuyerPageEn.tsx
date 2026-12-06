@@ -66,9 +66,9 @@ const FirstTimeBuyerPageEn = () => (
 
     <GuideInlineCTA lang="en" guideType="buyer_guide" headline="Free Buyer Guide to get started right" text="Everything you need to know to buy your first property in Gatineau." ctaLabel="Get the Buyer Guide" />
 
-    <CTASection dark title="Ready to take the first step?" text="Book a free consultation. We clarify your budget and the next steps." buttons={[{ label: "Book a consultation", href: "/en/buyer-consultation/" }, { label: "Compare neighbourhoods", href: "/en/neighborhoods/", variant: "outline" }]} trustLine="I work at your pace. You decide when you're ready." />
-
     <FAQSection items={faq} />
+
+    <CTASection dark title="Ready to take the first step?" text="Book a free consultation. We clarify your budget and the next steps." buttons={[{ label: "Book a consultation", href: "/en/buyer-consultation/" }, { label: "Compare neighbourhoods", href: "/en/neighborhoods/", variant: "outline" }]} trustLine="I work at your pace. You decide when you're ready." />
 
     <StickyGuideBanner lang="en" guideType="buyer_guide" label="Free Buyer Guide, get it by email" />
   </>

@@ -37,7 +37,7 @@ const GuideOffersSection = ({ lang = "fr" }: GuideOffersSectionProps) => {
           {/* Header */}
           <div className="mb-8 sm:mb-12 max-w-[36rem]">
             <h2>{heading.title}</h2>
-            <p className="mt-3" style={{ fontSize: ".92rem", color: "hsl(var(--muted-foreground))", lineHeight: 1.7 }}>{heading.subtitle}</p>
+            <p className="mt-3" style={{ fontSize: ".9375rem", color: "hsl(var(--muted-foreground))", lineHeight: 1.7 }}>{heading.subtitle}</p>
           </div>
 
           {/* One set of guide covers: swipe row on phones, 4 columns on desktop.

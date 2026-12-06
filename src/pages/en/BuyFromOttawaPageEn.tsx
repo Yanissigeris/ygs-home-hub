@@ -87,6 +87,8 @@ const BuyFromOttawaPageEn = () => (
 
     <GuideInlineCTA lang="en" guideType="buyer_guide" headline="Free Buyer Guide: buying in Gatineau" text="Process, budget, neighbourhoods and tips, all in a guide sent by email." ctaLabel="Get the Buyer Guide" />
 
+    <FAQSection items={faq} />
+
     <CTASection
       dark
       title="Ready to take a closer look at Gatineau?"
@@ -97,8 +99,6 @@ const BuyFromOttawaPageEn = () => (
       ]}
       trustLine="I give you the numbers and the options. You decide."
     />
-
-    <FAQSection items={faq} />
 
     <StickyGuideBanner lang="en" guideType="buyer_guide" label="Free Buyer Guide, get it by email" />
   </>

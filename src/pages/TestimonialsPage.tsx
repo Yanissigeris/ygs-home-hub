@@ -33,15 +33,6 @@ const TestimonialsPage = () => (
       heroBgImage={heroImg}
     />
 
-    {/* Google Reviews badge */}
-    <section className="section-padding pb-0" style={{ background: "#fff" }}>
-      <div className="section-container flex flex-col items-start sm:flex-row sm:justify-between sm:items-end gap-4">
-        <div>
-          <h2>Nos clients sur Google</h2>
-        </div>
-        <GoogleReviewBadge />
-      </div>
-    </section>
 
     {visibleCategories.map((cat, idx) => {
       const catReviews = getReviewsByCategory(cat.key);
@@ -51,10 +42,9 @@ const TestimonialsPage = () => (
           className={`section-padding ${idx % 2 === 1 ? "bg-[var(--cream)]" : "bg-white"}`}
         >
           <div className="section-container">
-            <div
-              className="mb-10"
-            >
+            <div className="mb-10 flex flex-col items-start gap-4 sm:flex-row sm:items-end sm:justify-between">
               <h2>{cat.title}</h2>
+              {idx === 0 && <GoogleReviewBadge />}
             </div>
             <div className={`grid gap-6 ${catReviews.length >= 3 ? "sm:grid-cols-2 lg:grid-cols-3" : "sm:grid-cols-2"}`}>
               {catReviews.map((review, i) => (

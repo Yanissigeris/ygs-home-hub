@@ -1,3 +1,4 @@
+import CardGrid from "@/components/CardGrid";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { CheckCircle2, MountainSnow, Waves } from "lucide-react";
@@ -103,20 +104,11 @@ const CantleyPageEn = () => (
     </ContentBlock>
 
     {/* ═══ SECTION 2 — Activities ═══ */}
-    <section className="section-padding bg-white">
-      <div className="section-container">
-        <h2 className="mt-3">Life in Cantley, what sets this area apart</h2>
-        <div className="mt-10 grid gap-6 md:grid-cols-2">
-          {activities.map((c) => (
-            <div key={c.title} className="rounded-lg border border-border bg-background p-6 space-y-3">
-              <c.icon size={26} strokeWidth={1.5} aria-hidden="true" style={{ color: "var(--ink)" }} />
-              <h3 className="font-semibold text-foreground">{c.title}</h3>
-              <p className="text-[0.9375rem] text-muted-foreground leading-relaxed">{c.text}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
+    <CardGrid
+      title="Life in Cantley, what sets this area apart"
+      items={activities}
+      background="white"
+    />
 
     {/* ═══ SECTION 3 — Buying ═══ */}
     <ContentBlock background="alt">

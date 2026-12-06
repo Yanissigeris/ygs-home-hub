@@ -109,6 +109,8 @@ const HowMuchRealtorCostPageEn = () => (
       background="alt"
     />
 
+    <FAQSection items={faq} />
+
     <CTASection
       dark
       title="Want to understand your options?"
@@ -119,8 +121,6 @@ const HowMuchRealtorCostPageEn = () => (
       ]}
       trustLine="Clear answers, no commitment."
     />
-
-    <FAQSection items={faq} />
   </>
 );
 

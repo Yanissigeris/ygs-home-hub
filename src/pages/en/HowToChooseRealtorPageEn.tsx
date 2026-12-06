@@ -88,6 +88,8 @@ const HowToChooseRealtorPageEn = () => (
       background="alt"
     />
 
+    <FAQSection items={faq} />
+
     <CTASection
       dark
       title="Want to meet a local broker?"
@@ -98,8 +100,6 @@ const HowToChooseRealtorPageEn = () => (
       ]}
       trustLine="Over 9 years in the Outaouais · Transparent from the start."
     />
-
-    <FAQSection items={faq} />
   </>
 );
 

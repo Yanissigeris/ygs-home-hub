@@ -76,6 +76,8 @@ const MilitaryRelocationPage = () => (
       ctaLabel="Recevoir le guide"
     />
 
+    <FAQSection items={faq} />
+
     <CTASection
       dark
       title="Planifions votre relocalisation"
@@ -86,8 +88,6 @@ const MilitaryRelocationPage = () => (
       ]}
       trustLine="Je vous donne les chiffres et les options, vous décidez."
     />
-
-    <FAQSection items={faq} />
 
     <StickyGuideBanner guideType="relocation_guide" label="Guide relocalisation gratuit, recevez-le par courriel" />
   </>

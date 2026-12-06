@@ -1,3 +1,4 @@
+import CardGrid from "@/components/CardGrid";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Bath, CheckCircle2, MountainSnow, Trees } from "lucide-react";
@@ -120,20 +121,11 @@ const ChelseaPageEn = () => (
     </ContentBlock>
 
     {/* ═══ SECTION 2 — Highlights ═══ */}
-    <section className="section-padding bg-white">
-      <div className="section-container">
-        <h2 className="mt-3">What you'll find in Chelsea</h2>
-        <div className="mt-10 grid gap-6 md:grid-cols-3">
-          {atouts.map((c) => (
-            <div key={c.title} className="rounded-lg border border-border bg-background p-6 space-y-3">
-              <c.icon size={26} strokeWidth={1.5} aria-hidden="true" style={{ color: "var(--ink)" }} />
-              <h3 className="font-semibold text-foreground">{c.title}</h3>
-              <p className="text-[0.9375rem] text-muted-foreground leading-relaxed">{c.text}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
+    <CardGrid
+      title="What you'll find in Chelsea"
+      items={atouts}
+      background="white"
+    />
 
     {/* ═══ SECTION 3 — Buying in Chelsea ═══ */}
     <ContentBlock background="alt">

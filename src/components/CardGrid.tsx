@@ -11,11 +11,15 @@ interface CardItem {
   text: string;
   /** Boxes layout only: the whole box becomes a link to this page. */
   href?: string;
+  /** Boxes layout only: short label shown under the text. */
+  tag?: string;
 }
 
 interface CardGridProps {
   overline?: string;
   title: string;
+  /** Optional paragraph under the heading (boxes and select layouts). */
+  intro?: string;
   items: CardItem[];
   columns?: 2 | 3;
   background?: "default" | "alt" | "white";
@@ -47,6 +51,7 @@ const layoutFor = (n: number): string[] => {
 
 const CardGrid = ({
   title,
+  intro,
   items,
   background = "default",
   variant = "icon-top",
@@ -99,6 +104,7 @@ const CardGrid = ({
       <section className={`section-padding ${bg}`}>
         <div className="section-container">
           <h2 className="max-w-[36rem]">{title}</h2>
+          {intro && <p className="prose-body mt-4 max-w-2xl">{intro}</p>}
           <div ref={selectRef} className="relative mt-8 lg:mt-16 lg:grid lg:grid-cols-12 lg:gap-x-10">
             {items.map((item, i) => {
               const active = open === i;
@@ -226,6 +232,7 @@ const CardGrid = ({
             {String(active + 1).padStart(2, "0")} <span className="text-[rgba(0,14,53,0.64)]">/ {String(items.length).padStart(2, "0")}</span>
           </p>
         </div>
+        {intro && <p className="prose-body mt-4 max-w-2xl">{intro}</p>}
         <div
           ref={trackRef}
           onScroll={onScroll}
@@ -271,6 +278,11 @@ const CardGrid = ({
                 >
                   {item.text}
                 </p>
+                {item.tag && (
+                  <span className={`mt-4 inline-block text-[0.8125rem] font-medium ${lead ? "text-[rgba(247,244,238,0.78)]" : "text-[var(--ink-soft)]"}`}>
+                    {item.tag}
+                  </span>
+                )}
                 {item.href && (
                   <ArrowRight
                     size={20}

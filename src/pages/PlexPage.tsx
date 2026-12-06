@@ -145,18 +145,7 @@ const PlexPage = () => (
       columns={2}
     />
 
-    <CTASection
-      dark
-      title="Recevez une lecture claire de votre situation"
-      text="Que vous pensiez vendre ou acheter, on regarde vos chiffres ensemble pour y voir plus clair."
-      buttons={[
-        { label: "Analyse plex gratuite", href: "/analyse-plex-gatineau/" },
-        { label: "Évaluation gratuite", href: "/evaluation-gratuite-gatineau/", variant: "outline" },
-      ]}
-      trustLine="Je vous donne les chiffres et les options, vous décidez."
-    />
-
-    <FAQSection items={faq} />
+    <FAQSection items={faq} background="alt" />
 
     <RelatedPages
       overline="À lire aussi"
@@ -167,13 +156,25 @@ const PlexPage = () => (
         { title: "Quartiers à considérer", text: "Comparer les secteurs de Gatineau et de l'Outaouais.", href: "/quartiers-a-considerer-a-gatineau/" },
         { title: "Rapport du marché", text: "Données actuelles du marché immobilier en Outaouais.", href: "/rapport-marche-gatineau/" },
       ]}
-      background="alt"
+      background="white"
     />
     {/* Internal links to the latest market articles (SEO: they had a single inlink from the blog index) */}
     <RelatedPages
       overline={marketBlockCopy.fr.overline}
       title={marketBlockCopy.fr.title}
       pages={marketArticlePages("fr", "investor")}
+      background="alt"
+    />
+
+    <CTASection
+      dark
+      title="Recevez une lecture claire de votre situation"
+      text="Que vous pensiez vendre ou acheter, on regarde vos chiffres ensemble pour y voir plus clair."
+      buttons={[
+        { label: "Analyse plex gratuite", href: "/analyse-plex-gatineau/" },
+        { label: "Évaluation gratuite", href: "/evaluation-gratuite-gatineau/", variant: "outline" },
+      ]}
+      trustLine="Je vous donne les chiffres et les options, vous décidez."
     />
   </>
 );

@@ -68,6 +68,8 @@ const WhenToSellPage = () => (
       ctaLabel="Recevoir le guide vendeur"
     />
 
+    <FAQSection items={faq} />
+
     <CTASection
       dark
       title="Vous hésitez sur le moment de vendre?"
@@ -78,8 +80,6 @@ const WhenToSellPage = () => (
       ]}
       trustLine="Je vous donne les chiffres et les options, vous décidez."
     />
-
-    <FAQSection items={faq} />
 
     <StickyGuideBanner guideType="seller_guide" label="Guide vendeur gratuit, recevez-le par courriel" />
   </>

@@ -109,6 +109,8 @@ const CombienCouteCourtierPage = () => (
       background="alt"
     />
 
+    <FAQSection items={faq} />
+
     <CTASection
       dark
       title="Vous voulez comprendre vos options?"
@@ -119,8 +121,6 @@ const CombienCouteCourtierPage = () => (
       ]}
       trustLine="Réponses claires, sans engagement."
     />
-
-    <FAQSection items={faq} />
   </>
 );
 

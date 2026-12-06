@@ -79,6 +79,8 @@ const FirstTimeBuyerPage = () => (
       ctaLabel="Recevoir le guide acheteur"
     />
 
+    <FAQSection items={faq} />
+
     <CTASection
       dark
       title="Prêt à faire le premier pas?"
@@ -89,8 +91,6 @@ const FirstTimeBuyerPage = () => (
       ]}
       trustLine="On avance à votre rythme."
     />
-
-    <FAQSection items={faq} />
 
     <StickyGuideBanner guideType="buyer_guide" label="Guide acheteur gratuit, recevez-le par courriel" />
   </>

@@ -1,3 +1,4 @@
+import CardGrid from "@/components/CardGrid";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { CheckCircle2 } from "lucide-react";
@@ -117,19 +118,11 @@ const BuckinghamPageEn = () => (
     </ContentBlock>
 
     {/* ═══ SECTION 2 — Sub-sectors ═══ */}
-    <section className="section-padding bg-white">
-      <div className="section-container">
-        <h2 className="mt-3">Buckingham vs Masson-Angers</h2>
-        <div className="mt-10 grid gap-6 md:grid-cols-3">
-          {subSectors.map((s) => (
-            <div key={s.title} className="rounded-lg border border-border bg-background p-6 space-y-3 hover:-translate-y-0.5 transition-transform">
-              <h3 className="font-semibold text-foreground">{s.title}</h3>
-              <p className="text-[0.9375rem] text-muted-foreground leading-relaxed">{s.text}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
+    <CardGrid
+      title="Buckingham vs Masson-Angers"
+      items={subSectors}
+      background="white"
+    />
 
     {/* ═══ SECTION 3 — Distance ═══ */}
     <ContentBlock background="alt">

@@ -83,6 +83,8 @@ const MilitaryBuyerPage = () => (
       ctaLabel="Recevoir le guide"
     />
 
+    <FAQSection items={faq} />
+
     <CTASection
       dark
       title="Prêt à trouver votre propriété à Gatineau?"
@@ -93,8 +95,6 @@ const MilitaryBuyerPage = () => (
       ]}
       trustLine="Je vous donne les chiffres et les options, vous décidez."
     />
-
-    <FAQSection items={faq} />
 
     <StickyGuideBanner guideType="relocation_guide" label="Guide militaire gratuit, recevez-le par courriel" />
   </>

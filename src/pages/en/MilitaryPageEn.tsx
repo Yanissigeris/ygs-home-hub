@@ -54,8 +54,9 @@ const MilitaryPageEn = () => (
     <FunnelNextStep overline="Your situation" title="How can I help?" subtitle="Choose the service that fits your reality." steps={militaryPaths} />
     <ContentBlock narrow><SectionHeading overline="Why YGS" title="A broker who understands your reality" /><p className="prose-body mt-5">Postings don't follow the normal real estate calendar. You need a broker who adapts to your timeline and to the pressure of a military move.</p><p className="prose-body mt-4">Since 2017 in Gatineau, I've supported military families in all kinds of situations. My role is to simplify the process so you can focus on your mission.</p><Button className="mt-8" size="lg" asChild><Link to="/en/contact/">Talk to Yanis</Link></Button></ContentBlock>
     <GuideInlineCTA lang="en" guideType="relocation_guide" headline="Free Military Relocation Guide" text="What you need to know about buying or selling during a posting to Gatineau, in a clear guide sent to your email." ctaLabel="Get the guide" />
-    <CTASection dark title="Ready to plan your relocation?" text="Let's talk about your posting and your timeline. I adapt to you." buttons={[{ label: "Talk to Yanis", href: "/en/contact/" }, { label: "Military Guide", href: "/en/military-guide/", variant: "outline" }]} trustLine="I give you the numbers and the options. You decide." />
     <FAQSection items={faq} />
+
+    <CTASection dark title="Ready to plan your relocation?" text="Let's talk about your posting and your timeline. I adapt to you." buttons={[{ label: "Talk to Yanis", href: "/en/contact/" }, { label: "Military Guide", href: "/en/military-guide/", variant: "outline" }]} trustLine="I give you the numbers and the options. You decide." />
     <StickyGuideBanner lang="en" guideType="relocation_guide" label="Free Military Relocation Guide, get it by email" />
   </>
 );

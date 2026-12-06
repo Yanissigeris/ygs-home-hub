@@ -78,6 +78,8 @@ const MilitarySellerPage = () => (
       ctaLabel="Recevoir le guide vendeur"
     />
 
+    <FAQSection items={faq} />
+
     <CTASection
       dark
       title="Vous avez une mutation qui approche?"
@@ -88,8 +90,6 @@ const MilitarySellerPage = () => (
       ]}
       trustLine="Je vous donne les chiffres et les options, vous décidez."
     />
-
-    <FAQSection items={faq} />
 
     <StickyGuideBanner guideType="seller_guide" label="Guide vendeur gratuit, recevez-le par courriel" />
   </>

@@ -120,17 +120,6 @@ const RelocationPage = () => (
       ctaLabel="Recevoir le guide"
     />
 
-    <CTASection
-      dark
-      title="Parlons de votre projet de relocalisation"
-      text="On clarifie votre budget et les secteurs à cibler lors d'un premier appel, sans engagement."
-      buttons={[
-        { label: "Parler à Yanis", href: "/contact-yanis/" },
-        { label: "Guide relocalisation", href: "/guide-relocalisation-gatineau/", variant: "outline" },
-      ]}
-      trustLine="Je vous donne les chiffres et les options, vous décidez."
-    />
-
     <FAQSection items={faq} />
 
     <RelatedPages
@@ -143,6 +132,17 @@ const RelocationPage = () => (
         { title: "Quartiers à considérer", text: "Trouvez le secteur qui vous convient à Gatineau.", href: "/quartiers-a-considerer-a-gatineau/" },
       ]}
       background="alt"
+    />
+
+    <CTASection
+      dark
+      title="Parlons de votre projet de relocalisation"
+      text="On clarifie votre budget et les secteurs à cibler lors d'un premier appel, sans engagement."
+      buttons={[
+        { label: "Parler à Yanis", href: "/contact-yanis/" },
+        { label: "Guide relocalisation", href: "/guide-relocalisation-gatineau/", variant: "outline" },
+      ]}
+      trustLine="Je vous donne les chiffres et les options, vous décidez."
     />
 
     <StickyGuideBanner guideType="relocation_guide" label="Guide relocalisation gratuit, recevez-le par courriel" />
