@@ -4,6 +4,7 @@ import { CheckCircle2, Leaf, School, ShoppingBag } from "lucide-react";
 import PageMeta from "@/components/PageMeta";
 import NeighborhoodJsonLd from "@/components/NeighborhoodJsonLd";
 import HeroSection from "@/components/HeroSection";
+import CardGrid from "@/components/CardGrid";
 import CTASection from "@/components/CTASection";
 import FAQSection from "@/components/FAQSection";
 import RelatedPages from "@/components/RelatedPages";
@@ -200,23 +201,12 @@ const AylmerPage = () => (
     </section>
 
     {/* ═══ SECTION 2 — SOUS-SECTEURS ═══ */}
-    <section className="section-padding bg-[var(--cream)]">
-      <div className="section-container">
-        <h2 className="mt-3">Choisir le bon quartier à Aylmer</h2>
-        <p className="prose-body mt-4 max-w-2xl">
-          Aylmer n'est pas homogène. Chaque sous-secteur a sa personnalité, son profil d'acheteur et ses prix. Voici ce qu'il faut savoir avant de chercher.
-        </p>
-        <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {subSectors.map((s) => (
-            <div key={s.title} className="rounded-lg border border-border bg-background p-6 space-y-3 hover:-translate-y-0.5 transition-transform">
-              <h3 className="font-semibold text-foreground">{s.title}</h3>
-              <p className="text-[0.9375rem] text-muted-foreground leading-relaxed">{s.text}</p>
-              <span className="inline-block text-xs font-medium text-[var(--ink-soft)]">{s.tag}</span>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
+    <CardGrid
+      title="Choisir le bon quartier à Aylmer"
+      intro="Aylmer n'est pas homogène. Chaque sous-secteur a sa personnalité, son profil d'acheteur et ses prix. Voici ce qu'il faut savoir avant de chercher."
+      items={subSectors}
+      background="alt"
+    />
 
     {/* ═══ SECTION 3 — ACHETER À AYLMER ═══ */}
     <section className="section-padding bg-white">
@@ -288,23 +278,13 @@ const AylmerPage = () => (
     </section>
 
     {/* ═══ SECTION 5 — VIE À AYLMER ═══ */}
-    <section className="section-padding bg-white">
-      <div className="section-container">
-        <h2 className="mt-3">La vie quotidienne à Aylmer</h2>
-        <p className="prose-body mt-4 max-w-2xl">
-          Ce que les chiffres ne disent pas sur Aylmer : la vie de tous les jours.
-        </p>
-        <div className="mt-10 grid gap-6 md:grid-cols-3">
-          {lifestyleCards.map((c) => (
-            <div key={c.title} className="rounded-lg border border-border bg-background p-6 space-y-3">
-              <c.icon size={26} strokeWidth={1.5} aria-hidden="true" style={{ color: "var(--ink)" }} />
-              <h3 className="font-semibold text-foreground">{c.title}</h3>
-              <p className="text-[0.9375rem] text-muted-foreground leading-relaxed">{c.text}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
+    <CardGrid
+      title="La vie quotidienne à Aylmer"
+      intro="Ce que les chiffres ne disent pas sur Aylmer : la vie de tous les jours."
+      items={lifestyleCards}
+      background="white"
+      layout="select"
+    />
 
     {/* ═══ SECTION 6 — FAQ ═══ */}
     <FAQSection title="Questions fréquentes sur Aylmer" items={faq} updated={{ date: "2026-11-04", source: "Chiffres de marché : APCIQ, 3e trimestre 2026" }} />
