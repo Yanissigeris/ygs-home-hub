@@ -70,7 +70,7 @@ const MarketReportPage = () => (
       pages={marketArticlePages("fr", "market")}
     />
 
-    <GuideInlineCTA
+    <GuideInlineCTA tone="light"
       guideType="seller_guide"
       headline="Guide vendeur gratuit : vendez au bon prix"
       text="Prix, préparation et stratégie, tout dans un guide envoyé par courriel."

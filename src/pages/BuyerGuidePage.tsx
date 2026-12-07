@@ -109,7 +109,7 @@ const BuyerGuidePage = () => (
       background="alt"
     />
 
-        <GuideInlineCTA
+        <GuideInlineCTA tone="light"
       guideType="buyer_guide"
       headline="Guide acheteur gratuit"
       text="Le processus et le budget pour acheter à Gatineau, dans un guide envoyé par courriel."

@@ -126,7 +126,7 @@ const SellerGuidePage = () => (
       background="alt"
     />
 
-    <GuideInlineCTA
+    <GuideInlineCTA tone="light"
       guideType="seller_guide"
       headline="Guide vendeur gratuit"
       text="Le prix et la préparation, expliqués dans un guide envoyé par courriel."

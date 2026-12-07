@@ -71,7 +71,7 @@ const LivingHullPage = () => (
       background="alt"
     />
 
-    <GuideInlineCTA
+    <GuideInlineCTA tone="light"
       guideType="investor_guide"
       headline="Guide investisseur gratuit : plex à Hull"
       text="Rendement, fiscalité et stratégie, tout dans un guide envoyé par courriel."

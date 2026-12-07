@@ -204,7 +204,7 @@ const HullPageEn = () => (
       background="alt"
     />
 
-    <GuideInlineCTA
+    <GuideInlineCTA tone="light"
       lang="en"
       guideType="investor_guide"
       headline="Free Investor Guide: plex in Hull"

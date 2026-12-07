@@ -141,7 +141,7 @@ const GatineauCentrePage = () => (
       background="alt"
     />
 
-    <GuideInlineCTA
+    <GuideInlineCTA tone="light"
       guideType="buyer_guide"
       headline="Guide acheteur gratuit : acheter à Gatineau"
       text="Processus, budget et conseils pour acheter dans le secteur, dans un guide envoyé par courriel."

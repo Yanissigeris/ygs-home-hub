@@ -214,7 +214,7 @@ const PontiacPageEn = () => {
       <FAQSection title="Frequently asked questions about Pontiac, Outaouais" items={faq} updated={{ date: "2026-11-04", source: "Market figures: QPAREB, Q3 2026" }} />
 
       {/* Guide CTA */}
-      <GuideInlineCTA
+      <GuideInlineCTA tone="light"
         guideType="buyer_guide"
         headline="Free buyer's guide, buying in the Pontiac"
         text="Process, budget and tips for buying in the area."

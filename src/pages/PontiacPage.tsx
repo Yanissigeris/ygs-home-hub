@@ -202,7 +202,7 @@ const PontiacPage = () => {
       <FAQSection title="Questions fréquentes sur Pontiac, Outaouais" items={faq} updated={{ date: "2026-11-04", source: "Chiffres de marché : APCIQ, 3e trimestre 2026" }} />
 
       {/* Guide CTA */}
-      <GuideInlineCTA
+      <GuideInlineCTA tone="light"
         guideType="buyer_guide"
         headline="Guide acheteur gratuit : acheter dans le Pontiac"
         text="Processus, budget et conseils pour acheter dans le secteur."

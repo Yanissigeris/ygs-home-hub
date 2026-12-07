@@ -45,7 +45,7 @@ const LivingPlateauPageEn = () => (
     <InlineCTA text="Own a property in the Plateau? Find out how much it's worth." buttonLabel="Free Home Valuation →" href="/en/home-valuation/" />
     <FAQSection title="Questions about living in the Plateau" items={faq} />
     <RelatedPages overline="Also worth reading" title="Also read" pages={related} background="alt" />
-    <GuideInlineCTA lang="en" guideType="buyer_guide" headline="Free Buyer Guide: settling in the Plateau" text="Everything to buy in the Plateau, process, budget and tips sent to your email." ctaLabel="Get the Buyer Guide" />
+    <GuideInlineCTA tone="light" lang="en" guideType="buyer_guide" headline="Free Buyer Guide: settling in the Plateau" text="Everything to buy in the Plateau, process, budget and tips sent to your email." ctaLabel="Get the Buyer Guide" />
     <CTASection dark title="Ready to discover the Plateau?" text="Let's talk about your criteria. I'll show you the options in the area that fit your needs." buttons={[{ label: "Book a consultation", href: "/en/buyer-consultation/" }, { label: "See the neighbourhood", href: "/en/plateau/", variant: "outline" }]} trustLine="I give you the options, you decide with full clarity." />
     <StickyGuideBanner lang="en" guideType="buyer_guide" label="Free Buyer Guide, get it by email" />
   </>
