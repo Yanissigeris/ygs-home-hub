@@ -69,8 +69,11 @@ const NotFound = () => {
         className="pointer-events-none fixed inset-x-0 top-0 z-[5]"
         style={{ height: 96, background: "#000E35" }}
       />
+      <a href="#main-content" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[9999] focus:rounded focus:bg-primary focus:text-primary-foreground focus:px-4 focus:py-2 focus:outline-none focus:ring-2 focus:ring-ring/20">
+        {isEn ? "Skip to content" : "Aller au contenu"}
+      </a>
       <SiteHeader />
-      <main className="flex-1 flex items-center justify-center pt-[96px]" style={{ background: "var(--cream)" }}>
+      <main id="main-content" className="flex-1 flex items-center justify-center pt-[96px]" style={{ background: "var(--cream)" }}>
         <div className="mx-auto max-w-[560px] px-5 py-16 text-center sm:py-20">
           {/* Ghost 404 */}
           <div

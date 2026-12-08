@@ -181,17 +181,17 @@ const ContactPage = () => {
             <div className="grid gap-5 sm:grid-cols-2">
               <div>
                 <Label htmlFor="nom">Nom</Label>
-                <Input id="nom" name="nom" className="mt-1.5" required />
+                <Input id="nom" name="nom" className="mt-1.5" required autoComplete="name" />
               </div>
               <div>
                 <Label htmlFor="courriel">Courriel</Label>
-                <Input id="courriel" name="courriel" type="email" className="mt-1.5" required aria-describedby="courriel-help" />
+                <Input id="courriel" name="courriel" type="email" className="mt-1.5" required autoComplete="email" aria-describedby="courriel-help" />
                 <p id="courriel-help" className="mt-1 text-[0.75rem] text-muted-foreground/80">Format : vous@exemple.com</p>
               </div>
             </div>
             <div>
               <Label htmlFor="tel">Téléphone</Label>
-              <Input id="tel" name="tel" type="tel" className="mt-1.5" aria-describedby="tel-help" />
+              <Input id="tel" name="tel" type="tel" className="mt-1.5" autoComplete="tel" aria-describedby="tel-help" />
               <p id="tel-help" className="mt-1 text-[0.75rem] text-muted-foreground/80">Optionnel, format : 819-000-0000</p>
             </div>
             <div>

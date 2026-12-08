@@ -294,7 +294,9 @@ const CookieConsent = () => {
             /* Pas d'ombre propre : quand la barre d'action se pose dessus, les deux forment un seul panneau */
             boxShadow: "none",
             transform: visible ? "translateY(0)" : "translateY(100%)",
-            transition: "transform .35s cubic-bezier(.22,.61,.36,1)",
+            /* Fermé : retiré de l'ordre de tabulation et des lecteurs d'écran */
+            visibility: visible ? "visible" : "hidden",
+            transition: `transform .35s cubic-bezier(.22,.61,.36,1), visibility 0s linear ${visible ? "0s" : ".35s"}`,
           }}
         >
           <span style={{ flex: 1, lineHeight: 1.3, fontSize: "12px" }}>
@@ -365,7 +367,9 @@ const CookieConsent = () => {
             borderTop: "1px solid rgba(255,255,255,.12)",
             boxShadow: "0 -4px 30px rgba(0,0,0,.2)",
             transform: visible ? "translateY(0)" : "translateY(100%)",
-            transition: "transform .4s cubic-bezier(.22,.61,.36,1)",
+            /* Fermé : retiré de l'ordre de tabulation et des lecteurs d'écran */
+            visibility: visible ? "visible" : "hidden",
+            transition: `transform .4s cubic-bezier(.22,.61,.36,1), visibility 0s linear ${visible ? "0s" : ".4s"}`,
             paddingBottom: "calc(1.25rem + env(safe-area-inset-bottom, 0px))",
           }}
           role="dialog"
