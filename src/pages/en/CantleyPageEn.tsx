@@ -163,7 +163,7 @@ const CantleyPageEn = () => (
       background="alt"
     />
 
-    <GuideInlineCTA
+    <GuideInlineCTA tone="light"
       lang="en"
       guideType="buyer_guide"
       headline="Free Buyer Guide: buying in Cantley"

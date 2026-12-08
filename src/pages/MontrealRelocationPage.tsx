@@ -66,7 +66,7 @@ const MontrealRelocationPage = () =>
     </p>
     </ContentBlock>
 
-    <GuideInlineCTA
+    <GuideInlineCTA tone="light"
     guideType="relocation_guide"
     headline="Guide relocalisation gratuit"
     text="Ce qu'il faut savoir pour s'installer à Gatineau depuis Montréal : secteurs, prix, processus et écoles."

@@ -72,7 +72,7 @@ const LivingPlateauPage = () => (
       background="alt"
     />
 
-    <GuideInlineCTA
+    <GuideInlineCTA tone="light"
       guideType="buyer_guide"
       headline="Guide acheteur gratuit : s'installer dans le Plateau"
       text="Tout pour acheter dans le Plateau, processus, budget et conseils envoyés par courriel."

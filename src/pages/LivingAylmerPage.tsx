@@ -71,7 +71,7 @@ const LivingAylmerPage = () => (
       background="alt"
     />
 
-    <GuideInlineCTA
+    <GuideInlineCTA tone="light"
       guideType="buyer_guide"
       headline="Guide acheteur gratuit : s'installer à Aylmer"
       text="Tout pour acheter à Aylmer, processus, budget et conseils dans un guide envoyé par courriel."

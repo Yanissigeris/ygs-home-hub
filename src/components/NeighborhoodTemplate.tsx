@@ -221,7 +221,7 @@ const NeighborhoodTemplate = (p: NeighborhoodProps) => {
         background="alt"
       />
 
-      <GuideInlineCTA
+      <GuideInlineCTA tone="light"
         guideType={p.guide.type}
         headline={p.guide.headline}
         text={p.guide.text}
