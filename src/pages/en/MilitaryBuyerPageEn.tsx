@@ -88,7 +88,6 @@ const MilitaryBuyerPageEn = () => (
         { label: "Talk to Yanis", href: "/en/contact/" },
         { label: "Free Home Valuation", href: "/en/home-valuation/", variant: "outline" },
       ]}
-      trustLine="I give you the numbers and the options. You decide."
     />
 
     <StickyGuideBanner lang="en" guideType="relocation_guide" label="Free Military Guide, get it by email" />

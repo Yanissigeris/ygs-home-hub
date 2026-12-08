@@ -244,7 +244,6 @@ const PontiacPageEn = () => {
           { label: "Free Home Valuation →", href: "/en/home-valuation/" },
           { label: "Talk to Yanis", href: "/en/contact/", variant: "outline" },
         ]}
-        trustLine="« I give you the numbers and options, you decide. »"
       />
 
       <StickyGuideBanner guideType="buyer_guide" label="Free buyer's guide, get it by email" lang="en" />

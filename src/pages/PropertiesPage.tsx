@@ -154,7 +154,6 @@ const PropertiesPage = () => {
         { label: "Réserver une consultation", href: "/consultation-acheteur/" },
         { label: "Explorer les secteurs", href: "/quartiers-a-considerer-a-gatineau/", variant: "outline" },
       ]}
-      trustLine="Je vous donne les chiffres et les options, vous décidez."
     />
   </>
   );

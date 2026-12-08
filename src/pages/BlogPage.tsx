@@ -148,7 +148,6 @@ const BlogPage = () => {
           { label: "Évaluation gratuite", href: "/evaluation-gratuite-gatineau" },
           { label: "Parler à Yanis", href: "/contact-yanis", variant: "outline" },
         ]}
-        trustLine="On avance à votre rythme."
       />
     </>
   );

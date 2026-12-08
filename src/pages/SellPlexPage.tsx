@@ -89,7 +89,6 @@ const SellPlexPage = () => (
         { label: "Évaluation gratuite", href: "/evaluation-gratuite-gatineau/" },
         { label: "Analyse plex gratuite", href: "/analyse-plex-gatineau/", variant: "outline" },
       ]}
-      trustLine="Je vous donne les chiffres et les options, vous décidez."
     />
 
     <StickyGuideBanner guideType="investor_guide" label="Guide investisseur gratuit, recevez-le par courriel" />

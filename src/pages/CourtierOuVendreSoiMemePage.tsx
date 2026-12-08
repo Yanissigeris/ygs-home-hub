@@ -120,7 +120,6 @@ const CourtierOuVendreSoiMemePage = () => (
         { label: "Évaluation gratuite", href: "/evaluation-gratuite-gatineau/" },
         { label: "Parler à Yanis", href: "/contact-yanis/", variant: "outline" },
       ]}
-      trustLine="Des chiffres clairs, à votre rythme."
     />
   </>
 );

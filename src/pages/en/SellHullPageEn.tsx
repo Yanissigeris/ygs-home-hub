@@ -96,7 +96,6 @@ const SellHullPageEn = () => (
         { label: "Free Home Valuation", href: "/en/home-valuation-hull/" },
         { label: "Talk to Yanis", href: "/en/contact/", variant: "outline" },
       ]}
-      trustLine="Free, no commitment."
     />
   </>
 );

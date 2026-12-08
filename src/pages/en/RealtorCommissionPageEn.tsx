@@ -128,7 +128,6 @@ const RealtorCommissionPageEn = () => (
         { label: "Free Home Valuation", href: "/en/home-valuation/" },
         { label: "Talk to Yanis", href: "/en/contact/", variant: "outline" },
       ]}
-      trustLine="Clarity and transparency, from the first call."
     />
   </>
 );

@@ -52,7 +52,7 @@ const MilitaryRelocationPageEn = () => (
     <GuideInlineCTA lang="en" guideType="relocation_guide" headline="Free Military Relocation Guide" text="What you need to know about buying or selling during a posting to Gatineau, in a guide sent to your email." ctaLabel="Get the guide" />
     <FAQSection items={faq} />
 
-    <CTASection dark title="Let's plan your relocation" text="Tell me about your posting and we'll build a plan together." buttons={[{ label: "Talk to Yanis", href: "/en/contact" }, { label: "Free Home Valuation", href: "/en/home-valuation", variant: "outline" }]} trustLine="I give you the numbers and the options. You decide." />
+    <CTASection dark title="Let's plan your relocation" text="Tell me about your posting and we'll build a plan together." buttons={[{ label: "Talk to Yanis", href: "/en/contact" }, { label: "Free Home Valuation", href: "/en/home-valuation", variant: "outline" }]} />
     <StickyGuideBanner lang="en" guideType="relocation_guide" label="Free Relocation Guide, get it by email" />
   </>
 );

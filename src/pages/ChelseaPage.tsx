@@ -180,7 +180,6 @@ const ChelseaPage = () => (
         { label: "Évaluation gratuite →", href: "/evaluation-gratuite-gatineau/" },
         { label: "Réserver une consultation →", href: "/consultation-acheteur/", variant: "outline" },
       ]}
-      trustLine="« Je vous donne les chiffres et les options, vous décidez. »"
     />
 
     <StickyGuideBanner guideType="buyer_guide" label="Guide acheteur gratuit, recevez-le par courriel" />

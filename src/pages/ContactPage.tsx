@@ -251,7 +251,6 @@ const ContactPage = () => {
           { label: "Évaluation gratuite", href: "/evaluation-gratuite-gatineau" },
           { label: "Voir les services", href: "/vendre-ma-maison-gatineau", variant: "outline" },
         ]}
-        trustLine="Je vous donne les chiffres et les options, vous décidez."
       />
     </>
   );

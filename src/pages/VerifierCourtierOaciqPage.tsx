@@ -131,7 +131,6 @@ const VerifierCourtierOaciqPage = () => (
         { label: "Parler à Yanis", href: "/contact-yanis/" },
         { label: "Évaluation gratuite", href: "/evaluation-gratuite-gatineau/", variant: "outline" },
       ]}
-      trustLine="Permis OACIQ valide · Club Platine · Hall of Fame RE/MAX"
     />
   </>
 );

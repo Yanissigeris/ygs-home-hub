@@ -162,7 +162,6 @@ const BuyerPage = () => (
         { label: "Réserver ma consultation", href: "/consultation-acheteur/" },
         { label: "Comparer les quartiers", href: "/quartiers-a-considerer-a-gatineau/", variant: "outline" },
       ]}
-      trustLine="Je vous donne les chiffres et les options, vous décidez."
     />
   </>
 );

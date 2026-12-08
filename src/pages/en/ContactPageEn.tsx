@@ -152,7 +152,7 @@ const ContactPageEn = () => {
         ]}
       />
 
-      <CTASection dark overline="First step" title="Start with the right first step" text="Valuation, buyer consultation or plex analysis, we start where you are." buttons={[{ label: "Free Home Valuation", href: "/en/home-valuation" }, { label: "See services", href: "/en/sell", variant: "outline" }]} trustLine="I give you the numbers and the options, you decide with full clarity." />
+      <CTASection dark overline="First step" title="Start with the right first step" text="Valuation, buyer consultation or plex analysis, we start where you are." buttons={[{ label: "Free Home Valuation", href: "/en/home-valuation" }, { label: "See services", href: "/en/sell", variant: "outline" }]} />
     </>
   );
 };

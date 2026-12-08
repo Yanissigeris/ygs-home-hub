@@ -142,7 +142,6 @@ const RelocationPage = () => (
         { label: "Parler à Yanis", href: "/contact-yanis/" },
         { label: "Guide relocalisation", href: "/guide-relocalisation-gatineau/", variant: "outline" },
       ]}
-      trustLine="Je vous donne les chiffres et les options, vous décidez."
     />
 
     <StickyGuideBanner guideType="relocation_guide" label="Guide relocalisation gratuit, recevez-le par courriel" />

@@ -69,7 +69,7 @@ const RelocationGuidePageEn = () => (
 
     <RelatedPages overline="Also worth reading" title="Related pages" pages={related} background="alt" />
 
-    <CTASection dark title="Let's plan your move" text="Book a free call. We'll clarify your options and next steps." buttons={[{ label: "Talk to Yanis", href: "/en/contact/" }, { label: "See neighbourhoods", href: "/en/neighborhoods/", variant: "outline" }]} trustLine="I give you the numbers and the options. You decide." />
+    <CTASection dark title="Let's plan your move" text="Book a free call. We'll clarify your options and next steps." buttons={[{ label: "Talk to Yanis", href: "/en/contact/" }, { label: "See neighbourhoods", href: "/en/neighborhoods/", variant: "outline" }]} />
   </>
 );
 export default RelocationGuidePageEn;

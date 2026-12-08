@@ -47,7 +47,7 @@ const MontrealRelocationPageEn = () => (
       <p className="prose-body mt-5">The transition from Montreal to Gatineau is simpler than you think: same province, same notarial process. My role is to show you the neighbourhoods that match your criteria and support you through every step.</p>
     </ContentBlock>
     <GuideInlineCTA tone="light" lang="en" guideType="relocation_guide" headline="Free Relocation Guide" text="What you need to know to settle in Gatineau from Montreal: neighbourhoods, prices, process and schools." ctaLabel="Get the guide" />
-    <CTASection dark title="Let's talk about your move to Gatineau" text="Book a free call. We'll look at neighbourhoods and options together." buttons={[{ label: "Talk to Yanis", href: "/en/contact/" }, { label: "See neighbourhoods", href: "/en/neighborhoods/", variant: "outline" }]} trustLine="I give you the numbers and the options. You decide." />
+    <CTASection dark title="Let's talk about your move to Gatineau" text="Book a free call. We'll look at neighbourhoods and options together." buttons={[{ label: "Talk to Yanis", href: "/en/contact/" }, { label: "See neighbourhoods", href: "/en/neighborhoods/", variant: "outline" }]} />
     <StickyGuideBanner lang="en" guideType="relocation_guide" label="Free Relocation Guide, get it by email" />
   </>
 );

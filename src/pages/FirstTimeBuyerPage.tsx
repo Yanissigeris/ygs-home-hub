@@ -89,7 +89,6 @@ const FirstTimeBuyerPage = () => (
         { label: "Réserver une consultation", href: "/consultation-acheteur/" },
         { label: "Comparer les quartiers", href: "/quartiers-a-considerer-a-gatineau/", variant: "outline" },
       ]}
-      trustLine="On avance à votre rythme."
     />
 
     <StickyGuideBanner guideType="buyer_guide" label="Guide acheteur gratuit, recevez-le par courriel" />

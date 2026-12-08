@@ -234,7 +234,6 @@ const NeighborhoodTemplate = (p: NeighborhoodProps) => {
         title={p.cta.title}
         text={p.cta.text}
         buttons={p.cta.buttons}
-        trustLine={p.cta.trustLine}
       />
 
       <StickyGuideBanner guideType={p.guide.type} label={p.guide.stickyLabel} lang={lang} />

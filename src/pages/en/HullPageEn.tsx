@@ -221,7 +221,6 @@ const HullPageEn = () => (
         { label: "Free Home Valuation →", href: "/en/home-valuation-hull/" },
         { label: "Analyze a plex →", href: "/en/plex/", variant: "outline" },
       ]}
-      trustLine="I give you the numbers and the options, you decide."
     />
 
     <StickyGuideBanner lang="en" guideType="investor_guide" label="Free Investor Guide, get it by email" />

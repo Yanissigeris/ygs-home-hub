@@ -92,7 +92,6 @@ const PlateauAylmerPageEn = () => (
         { label: "Free Home Valuation", href: "/en/home-valuation/" },
         { label: "Talk to Yanis", href: "/en/contact/", variant: "outline" },
       ]}
-      trustLine="I give you the numbers and the options, you decide."
     />
 
     <StickyGuideBanner lang="en" guideType="buyer_guide" label="Free Buyer Guide, get it by email" />

@@ -188,7 +188,6 @@ const HullPage = () => (
         { label: "Évaluation gratuite →", href: "/evaluation-maison-hull/" },
         { label: "Analyser un plex →", href: "/investir-plex-gatineau/", variant: "outline" },
       ]}
-      trustLine="« Je vous donne les chiffres et les options, vous décidez. »"
     />
 
     <StickyGuideBanner guideType="investor_guide" label="Guide investisseur gratuit, recevez-le par courriel" />

@@ -80,8 +80,7 @@ const MontrealRelocationPage = () =>
     buttons={[
     { label: "Parler à Yanis", href: "/contact-yanis/" },
     { label: "Voir Plateau / Aylmer", href: "/plateau-aylmer/", variant: "outline" }]
-    }
-    trustLine="Je vous donne les chiffres et les options, vous décidez." />
+    } />
   
   
     <StickyGuideBanner guideType="relocation_guide" label="Guide relocalisation gratuit, recevez-le par courriel" />

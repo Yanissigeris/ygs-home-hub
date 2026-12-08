@@ -96,7 +96,6 @@ const SellAylmerPageEn = () => (
         { label: "Free Home Valuation", href: "/en/home-valuation-aylmer/" },
         { label: "Talk to Yanis", href: "/en/contact/", variant: "outline" },
       ]}
-      trustLine="Free, no commitment."
     />
   </>
 );

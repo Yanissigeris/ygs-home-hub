@@ -148,7 +148,6 @@ const BlogPageEn = () => {
           { label: "Free Home Valuation", href: "/en/home-valuation" },
           { label: "Book a Consultation", href: "/en/contact", variant: "outline" },
         ]}
-        trustLine="I work at your pace."
       />
     </>
   );

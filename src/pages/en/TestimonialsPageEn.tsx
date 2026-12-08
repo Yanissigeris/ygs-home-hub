@@ -48,7 +48,7 @@ const TestimonialsPageEn = () => (
         </a>
       </div>
     </section>
-    <CTASection dark overline="Next step" title="Ready for a similar experience?" text="Whatever your project, we start with a simple, honest conversation." buttons={[{ label: "Talk to Yanis", href: "/en/contact" }, { label: "Free Home Valuation", href: "/en/home-valuation", variant: "outline" }]} trustLine="I give you the numbers and the options, you decide with full clarity." />
+    <CTASection dark overline="Next step" title="Ready for a similar experience?" text="Whatever your project, we start with a simple, honest conversation." buttons={[{ label: "Talk to Yanis", href: "/en/contact" }, { label: "Free Home Valuation", href: "/en/home-valuation", variant: "outline" }]} />
   </>
 );
 export default TestimonialsPageEn;

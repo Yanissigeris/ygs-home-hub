@@ -88,7 +88,7 @@ const BuyerGuidePageEn = () => (
 
     <GuideInlineCTA tone="light" lang="en" guideType="buyer_guide" headline="Free Buyer Guide" text="The process and the budget for buying in Gatineau, in a guide sent to your email." ctaLabel="Get the Buyer Guide" />
 
-    <CTASection dark title="Ready to start your search?" text="Book a free consultation, let's clarify your criteria and options." buttons={[{ label: "Book a consultation", href: "/en/buyer-consultation/" }, { label: "See neighbourhoods", href: "/en/neighborhoods/", variant: "outline" }]} trustLine="I give you the numbers and the options. You decide." />
+    <CTASection dark title="Ready to start your search?" text="Book a free consultation, let's clarify your criteria and options." buttons={[{ label: "Book a consultation", href: "/en/buyer-consultation/" }, { label: "See neighbourhoods", href: "/en/neighborhoods/", variant: "outline" }]} />
     <StickyGuideBanner lang="en" guideType="buyer_guide" label="Free Buyer Guide, get it by email" />
   </>
 );

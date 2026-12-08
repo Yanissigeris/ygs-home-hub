@@ -5,10 +5,15 @@ import { Link } from "react-router-dom";
 import { trackCTAClick, trackContactTap } from "@/lib/analytics";
 import { useLanguage } from "@/contexts/LanguageContext";
 
-const TrustQuote = ({ text }: { text: string }) => {
+// Signature de marque : une seule version par langue, portée par le composant.
+const SIGNATURE = {
+  fr: "Je vous donne les chiffres et les options, vous décidez.",
+  en: "I give you the numbers and the options. You decide.",
+};
+
+const TrustQuote = () => {
   const lang = useLanguage();
-  const clean = text.replace(/^[\s"“« ]+|[\s"”» ]+$/g, "");
-  if (clean.includes(" · ")) return <>{clean}</>;
+  const clean = lang === "en" ? SIGNATURE.en : SIGNATURE.fr;
   return lang === "en" ? <>“{clean}”</> : <>{"« "}{clean}{" »"}</>;
 };
 
@@ -17,12 +22,11 @@ interface CTASectionProps {
   title: string;
   text?: string;
   buttons: { label: string; href: string; variant?: "default" | "outline" | "accent" }[];
-  trustLine?: string;
   dark?: boolean;
 }
 
 const CTASection = React.forwardRef<HTMLElement, CTASectionProps>(
-  ({ overline, title, text, buttons, trustLine, dark }, ref) => (
+  ({ overline, title, text, buttons, dark }, ref) => (
     <section
       ref={ref}
       data-page-cta=""
@@ -101,10 +105,10 @@ const CTASection = React.forwardRef<HTMLElement, CTASectionProps>(
           </div>
         )}
 
-        {trustLine && (
+        {(
           <div className="mt-8 sm:mt-12 pt-8 sm:pt-10" style={{ borderTop: dark ? "1px solid rgba(255,255,255,.07)" : "1px solid var(--border)" }}>
             <p style={{ fontFamily: "var(--serif)", fontSize: "clamp(1rem, 3vw, 1.15rem)", fontWeight: 500, color: dark ? "rgba(255,255,255,.55)" : "hsl(var(--muted-foreground))" }}>
-              <TrustQuote text={trustLine} />
+              <TrustQuote />
             </p>
           </div>
         )}

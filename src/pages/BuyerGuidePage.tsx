@@ -124,7 +124,6 @@ const BuyerGuidePage = () => (
         { label: "Réserver une consultation", href: "/consultation-acheteur/" },
         { label: "Voir les quartiers", href: "/quartiers-a-considerer-a-gatineau/", variant: "outline" },
       ]}
-      trustLine="Je vous donne les chiffres et les options, vous décidez."
     />
   
     <StickyGuideBanner guideType="buyer_guide" label="Guide acheteur gratuit, recevez-le par courriel" />

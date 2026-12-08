@@ -103,7 +103,6 @@ const BuyFromOttawaPage = () => (
         { label: "Réserver une consultation", href: "/consultation-acheteur/" },
         { label: "Voir Plateau et Aylmer", href: "/plateau-aylmer/", variant: "outline" },
       ]}
-      trustLine="Je vous donne les chiffres et les options, vous décidez."
     />
 
     <StickyGuideBanner guideType="buyer_guide" label="Guide acheteur gratuit, recevez-le par courriel" />

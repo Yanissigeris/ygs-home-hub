@@ -317,7 +317,6 @@ const AylmerPage = () => (
         { label: "Évaluation gratuite →", href: "/evaluation-maison-aylmer/" },
         { label: "Parler à Yanis", href: "/contact-yanis/", variant: "outline" },
       ]}
-      trustLine="« Je vous donne les chiffres et les options, vous décidez. »"
     />
 
     <StickyGuideBanner guideType="buyer_guide" label="Guide acheteur gratuit, recevez-le par courriel" />
