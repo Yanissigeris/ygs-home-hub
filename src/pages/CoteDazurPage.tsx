@@ -1,6 +1,7 @@
 import NeighborhoodTemplate from "@/components/NeighborhoodTemplate";
 import { Users, Home, MapPin, Coffee } from "lucide-react";
 import heroImg from "@/assets/hero-cote-dazur.webp";
+import lifestyleImg from "@/assets/hero-cote-dazur.webp?w=1400&format=webp&quality=82&as=url";
 
 const CoteDazurPage = () => (
   <NeighborhoodTemplate
@@ -11,7 +12,7 @@ const CoteDazurPage = () => (
     jsonLd={{ name: "Côte-d'Azur", description: "Courtier immobilier dans le quartier Côte-d'Azur à Gatineau. Quartier familial mature, propriétés de moyenne à haute gamme.", lat: 45.4855, lng: -75.7290, url: "/cote-dazur-gatineau/" }}
     hero={{ overline: "Guide de quartier · Côte-d'Azur", title: "Vivre, acheter ou vendre à Côte-d'Azur", subtitle: "Quartier familial mature du secteur Gatineau, autour du parc Saint-Exupéry. Des rues bordées de grands arbres et des propriétés spacieuses.", image: heroImg }}
     trustSpecialty="Spécialiste Côte-d'Azur et environs"
-    lifestyle={{ image: heroImg, imageAlt: "Quartier Côte-d'Azur, Gatineau", title: "Pourquoi Côte-d'Azur est apprécié", subtitle: "Côte-d'Azur est un quartier de choix pour les gens de Gatineau. Les familles l'apprécient pour sa verdure et ses grands arbres matures. On y trouve des propriétés de moyenne à haute gamme, souvent très spacieuses." }}
+    lifestyle={{ image: lifestyleImg, imageAlt: "Quartier Côte-d'Azur, Gatineau", title: "Pourquoi Côte-d'Azur est apprécié", subtitle: "Côte-d'Azur est un quartier de choix pour les gens de Gatineau. Les familles l'apprécient pour sa verdure et ses grands arbres matures. On y trouve des propriétés de moyenne à haute gamme, souvent très spacieuses." }}
     reasons={[
       "Quartier résidentiel établi avec arbres matures et rues paisibles",
       "Propriétés de moyenne à haute gamme, souvent très spacieuses",

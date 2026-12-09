@@ -1,6 +1,7 @@
 import NeighborhoodTemplate from "@/components/NeighborhoodTemplate";
 import { Users, Home, TrendingUp, MapPin } from "lucide-react";
 import heroImg from "@/assets/hero-masson-angers-gen.webp";
+import lifestyleImg from "@/assets/hero-masson-angers-gen.webp?w=1400&format=webp&quality=82&as=url";
 
 const MassonAngersPageEn = () => (
   <NeighborhoodTemplate
@@ -11,7 +12,7 @@ const MassonAngersPageEn = () => (
     jsonLd={{ name: "Masson-Angers", description: "Real estate broker in Masson-Angers. Growing family area with new homes.", lat: 45.5328, lng: -75.4170, url: "/en/masson-angers/" }}
     hero={{ overline: "Neighbourhood Guide · Masson-Angers", title: "Buy, Sell or Live in Masson-Angers", subtitle: "Family-friendly area in east Gatineau, with new construction and some of the lowest entry prices in the city. About 36 km from downtown Ottawa and 28 to 33 km from Les Promenades Gatineau by road, depending on the route.", image: heroImg }}
     trustSpecialty="Masson-Angers specialist"
-    lifestyle={{ image: heroImg, imageAlt: "Masson-Angers residential area", title: "Why buyers choose Masson-Angers", subtitle: "The area has two distinct sub-sectors, Masson and Angers, with both new construction and resale homes. On price, the Buckingham/Masson-Angers sector has the lowest single-family median in the city, at $395,000 (QPAREB, Q3 2026), with a longer commute to downtown Ottawa as the trade-off." }}
+    lifestyle={{ image: lifestyleImg, imageAlt: "Masson-Angers residential area", title: "Why buyers choose Masson-Angers", subtitle: "The area has two distinct sub-sectors, Masson and Angers, with both new construction and resale homes. On price, the Buckingham/Masson-Angers sector has the lowest single-family median in the city, at $395,000 (QPAREB, Q3 2026), with a longer commute to downtown Ottawa as the trade-off." }}
     reasons={[
       "Median single-family price of $395,000 in Q3 2026 in the Buckingham/Masson-Angers sector, the lowest of the four sectors of the city of Gatineau (QPAREB)",
       "Ottawa's single-family benchmark price was $705,100 in September 2026 (Ottawa Real Estate Board, MLS® HPI), for comparison",

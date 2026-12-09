@@ -12,7 +12,7 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { Lock, Send, Loader2, Star } from "lucide-react";
 import { cn } from "@/lib/utils";
-import yanisPhoto from "@/assets/yanis-hero-cutout.webp";
+import yanisPhoto from "@/assets/yanis-hero-cutout.webp?w=168&format=webp&quality=82&as=url";
 
 // Défini hors du formulaire : un composant créé dans le rendu serait remonté
 // à chaque frappe, et son animation d'entrée rejouerait sans arrêt.

@@ -13,7 +13,7 @@ import InlineCTA from "@/components/InlineCTA";
 import SectorLinks from "@/components/SectorLinks";
 import FAQSection from "@/components/FAQSection";
 import RelatedPages from "@/components/RelatedPages";
-import yanisPortrait from "@/assets/yanis-portrait-nobg.webp";
+import yanisPortrait from "@/assets/yanis-portrait-nobg-sm.webp";
 
 export interface NeighborhoodProps {
   seoTitle: string;

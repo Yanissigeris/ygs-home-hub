@@ -30,7 +30,7 @@ import {
 } from "@/components/ui/select";
 import { MapPin, Phone, Mail, Award, Clock, Heart, Home, TrendingUp, Users } from "lucide-react";
 import yanisPhoto from "@/assets/yanis-photo.webp";
-import logoYgsVertical from "@/assets/logo-ygs-vertical-blue.webp";
+import logoYgsVertical from "@/assets/logo-ygs-vertical-blue.webp?w=300&format=webp&as=url";
 
 const services = [
   { icon: Home, title: "Vente résidentielle", text: "Stratégie, positionnement prix et mise en marché", href: "/vendre-ma-maison-gatineau/" },
