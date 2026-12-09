@@ -27,10 +27,10 @@ const PrivacyPolicyPage = () => (
         <h1 className="font-serif" style={{ fontSize: "clamp(1.8rem, 4vw, 2.6rem)", fontWeight: 600, color: "var(--ink)", marginBottom: ".5rem" }}>
           Politique de confidentialité
         </h1>
-        <p style={{ fontSize: ".85rem", color: "hsl(var(--muted-foreground))" }} className="mb-4">Dernière mise à jour : Novembre 2026</p>
+        <p style={{ fontSize: "0.875rem", color: "hsl(var(--muted-foreground))" }} className="mb-4">Dernière mise à jour : Novembre 2026</p>
         <div style={{ width: 48, height: 2, background: "var(--ink)", marginBottom: "2.5rem" }} />
 
-        <div style={{ fontSize: ".95rem", lineHeight: 1.9, color: "var(--ink)" }} className="space-y-0">
+        <div style={{ fontSize: "0.9375rem", lineHeight: 1.9, color: "var(--ink)" }} className="space-y-0">
           <Section title="1. Responsable du traitement">
             <p><strong>Yanis Gauthier-Sigeris</strong><br />YANIS GAUTHIER-SIGERIS INC.<br />Courtier immobilier résidentiel<br />819-210-3044<br />yanis@martywaite.com</p>
           </Section>

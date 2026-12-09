@@ -65,7 +65,7 @@ const HomeFAQTeaser = React.forwardRef<HTMLElement, FAQTeaserProps>(
               <Link
                 to={linkHref}
                 className="mt-6 inline-flex items-center justify-center transition-[color,background-color] duration-200 w-full lg:w-auto"
-                style={{ background: "transparent", color: "var(--gold-dark)", border: "1.5px solid var(--gold-dark)", borderRadius: 999, fontSize: ".82rem", fontWeight: 600, padding: ".65rem 1.4rem", minHeight: 44, transition: "all .2s ease" }}
+                style={{ background: "transparent", color: "var(--gold-dark)", border: "1.5px solid var(--gold-dark)", borderRadius: 999, fontSize: "0.8125rem", fontWeight: 600, padding: ".65rem 1.4rem", minHeight: 44, transition: "all .2s ease" }}
                 onMouseEnter={(e) => { e.currentTarget.style.background = "var(--gold-dark)"; e.currentTarget.style.color = "var(--white)"; }}
                 onMouseLeave={(e) => { e.currentTarget.style.background = "transparent"; e.currentTarget.style.color = "var(--gold-dark)"; }}
               >
@@ -85,7 +85,7 @@ const HomeFAQTeaser = React.forwardRef<HTMLElement, FAQTeaserProps>(
                     <button
                       onClick={() => setOpenIndex(isOpen ? -1 : i)}
                       className="flex w-full items-center justify-between text-left transition-colors"
-                      style={{ padding: "clamp(1.1rem, 2vw, 1.4rem) clamp(1.25rem, 2vw, 1.5rem)", fontSize: ".88rem", fontWeight: 600, color: "var(--ink)", minHeight: 48 }}
+                      style={{ padding: "clamp(1.1rem, 2vw, 1.4rem) clamp(1.25rem, 2vw, 1.5rem)", fontSize: "0.875rem", fontWeight: 600, color: "var(--ink)", minHeight: 48 }}
                       aria-expanded={isOpen}
                     >
                       <span className="pr-4">{item.q}</span>

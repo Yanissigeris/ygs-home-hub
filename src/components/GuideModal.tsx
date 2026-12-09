@@ -199,7 +199,7 @@ const GuideModal = ({ open, onOpenChange, guideType, lang = "fr" }: GuideModalPr
               <Button type="submit" size="lg" variant="accent" className="w-full mt-1 font-semibold" disabled={submitting}>
                 <Send size={16} className="mr-1.5" />{submitting ? l.sending : config.submitLabel}
               </Button>
-              <div className="flex flex-wrap justify-center gap-x-5 gap-y-1.5 pt-1 text-[0.72rem] text-muted-foreground/80">
+              <div className="flex flex-wrap justify-center gap-x-5 gap-y-1.5 pt-1 text-[0.75rem] text-muted-foreground/80">
                 <span className="flex items-center gap-1.5"><BadgeCheck size={12} /> {l.free}</span>
                 <span className="flex items-center gap-1.5"><Lock size={12} /> {l.confidential}</span>
                 <span className="flex items-center gap-1.5"><Shield size={12} /> {l.noCommitment}</span>

@@ -59,7 +59,7 @@ const GoogleReviewBadge = ({ variant = "full" }: GoogleReviewBadgeProps) => {
         </span>
         <span className="flex items-center gap-1.5">
           <Stars label={starsLabel} />
-          <span className="text-[.88rem] font-semibold" style={{ color: "var(--ink)" }}>{lang === "en" ? "5.0" : "5,0"}</span>
+          <span className="text-[0.875rem] font-semibold" style={{ color: "var(--ink)" }}>{lang === "en" ? "5.0" : "5,0"}</span>
           
         </span>
       </div>

@@ -66,10 +66,10 @@ const CTASection = React.forwardRef<HTMLElement, CTASectionProps>(
                 style={
                   dark
                     ? isOutline
-                      ? { border: "1.5px solid rgba(255,255,255,.25)", color: "rgba(255,255,255,.85)", borderRadius: 999, padding: ".9rem 1.5rem", fontSize: ".84rem", fontWeight: 600, letterSpacing: ".025em", minHeight: 44, background: "transparent", transition: "all .2s ease" }
+                      ? { border: "1.5px solid rgba(255,255,255,.25)", color: "rgba(255,255,255,.85)", borderRadius: 999, padding: ".9rem 1.5rem", fontSize: "0.8125rem", fontWeight: 600, letterSpacing: ".025em", minHeight: 44, background: "transparent", transition: "all .2s ease" }
                       : { border: "1.5px solid var(--action)", color: "var(--on-action)", borderRadius: 999, padding: ".9rem 1.75rem", fontSize: ".875rem", fontWeight: 600, minHeight: 44, background: "var(--action)" }
                     : isOutline
-                      ? { border: "1.5px solid var(--border)", color: "var(--ink)", borderRadius: 999, padding: ".9rem 1.5rem", fontSize: ".84rem", fontWeight: 600, letterSpacing: ".025em", minHeight: 44, background: "transparent", transition: "all .2s ease" }
+                      ? { border: "1.5px solid var(--border)", color: "var(--ink)", borderRadius: 999, padding: ".9rem 1.5rem", fontSize: "0.8125rem", fontWeight: 600, letterSpacing: ".025em", minHeight: 44, background: "transparent", transition: "all .2s ease" }
                       : { border: "1.5px solid var(--action)", color: "var(--on-action)", borderRadius: 999, padding: ".9rem 1.75rem", fontSize: ".875rem", fontWeight: 600, minHeight: 44, background: "var(--action)" }
                 }
                 onMouseEnter={(e) => {
@@ -96,7 +96,7 @@ const CTASection = React.forwardRef<HTMLElement, CTASectionProps>(
             <a
               href="tel:+18192103044"
               className="inline-flex min-h-[44px] items-center gap-1.5 px-3"
-              style={{ color: "rgba(255,255,255,.75)", fontSize: ".84rem" }}
+              style={{ color: "rgba(255,255,255,.75)", fontSize: "0.8125rem" }}
               onClick={() => trackContactTap({ channel: "phone", location: "inline", destination: "+18192103044" })}
             >
               <Phone size={14} strokeWidth={1.75} aria-hidden="true" />

@@ -709,7 +709,7 @@ h1.hero-eyebrow {
   /* Conversion paragraph */
   [data-hero-dark] .relative.z-\[3\] p.mt-4,
   [data-hero-dark] .relative.z-\[3\] p.sm\:mt-6 {
-    font-size: 0.85rem !important;
+    font-size: 0.875rem !important;
     line-height: 1.4 !important;
   }
 
@@ -910,7 +910,7 @@ h1.hero-eyebrow {
   gap: 0.35rem;
   min-height: 44px;
   padding: 0 0.15rem;
-  font-size: 0.82rem;
+  font-size: 0.8125rem;
   font-weight: 600;
   letter-spacing: 0.04em;
   color: var(--gold-dark);

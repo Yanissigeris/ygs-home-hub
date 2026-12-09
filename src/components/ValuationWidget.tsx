@@ -197,7 +197,7 @@ const ValuationWidget = ({ lang: langProp }: Props) => {
     width: "100%",
     height: 48,
     padding: "0 1rem",
-    fontSize: ".95rem",
+    fontSize: "0.9375rem",
     fontFamily: "var(--sans)",
     border: `1.5px solid ${isError ? "#e53e3e" : "hsl(var(--border))"}`,
     borderRadius: 12,
@@ -225,7 +225,7 @@ const ValuationWidget = ({ lang: langProp }: Props) => {
           {/* Eyebrow */}
           <p
             style={{
-              fontSize: ".72rem",
+              fontSize: "0.75rem",
               fontWeight: 600,
               letterSpacing: ".18em",
               textTransform: "uppercase",
@@ -291,7 +291,7 @@ const ValuationWidget = ({ lang: langProp }: Props) => {
                         padding: ".6rem 1.4rem",
                         border: `1px solid ${active ? DARK : "hsl(var(--border))"}`,
                         borderRadius: 999,
-                        fontSize: ".85rem",
+                        fontSize: "0.875rem",
                         fontWeight: active ? 600 : 500,
                         color: active ? "var(--white)" : "var(--ink)",
                         background: active ? DARK : "var(--white)",
@@ -359,7 +359,7 @@ const ValuationWidget = ({ lang: langProp }: Props) => {
                     padding: "0 2rem",
                     background: DARK,
                     color: "var(--white)",
-                    fontSize: ".85rem",
+                    fontSize: "0.875rem",
                     fontWeight: 600,
                     letterSpacing: ".12em",
                     textTransform: "uppercase",
@@ -393,7 +393,7 @@ const ValuationWidget = ({ lang: langProp }: Props) => {
                   justifyContent: "center",
                   gap: ".75rem",
                   marginBottom: "1.25rem",
-                  fontSize: ".85rem",
+                  fontSize: "0.875rem",
                   color: "hsl(var(--muted-foreground))",
                 }}
               >
@@ -407,7 +407,7 @@ const ValuationWidget = ({ lang: langProp }: Props) => {
                     background: "none",
                     border: "none",
                     cursor: "pointer",
-                    fontSize: ".8rem",
+                    fontSize: "0.8125rem",
                     color: DARK,
                     padding: 0,
                     textDecoration: "underline",
@@ -456,7 +456,7 @@ const ValuationWidget = ({ lang: langProp }: Props) => {
                   border: "1.5px solid hsl(var(--border))",
                   borderRadius: 12,
                   padding: ".75rem 1rem",
-                  fontSize: ".95rem",
+                  fontSize: "0.9375rem",
                   fontFamily: "var(--sans)",
                   resize: "none",
                   color: "var(--ink)",
@@ -474,7 +474,7 @@ const ValuationWidget = ({ lang: langProp }: Props) => {
                   marginTop: "1rem",
                   background: DARK,
                   color: "var(--white)",
-                  fontSize: ".9rem",
+                  fontSize: "0.875rem",
                   fontWeight: 600,
                   letterSpacing: ".05em",
                   borderRadius: 999,
@@ -492,7 +492,7 @@ const ValuationWidget = ({ lang: langProp }: Props) => {
                 <p
                   role="alert"
                   style={{
-                    fontSize: ".85rem",
+                    fontSize: "0.875rem",
                     color: "#b42318",
                     textAlign: "center",
                     marginTop: ".75rem",
@@ -540,7 +540,7 @@ const ValuationWidget = ({ lang: langProp }: Props) => {
               </h3>
               <p
                 style={{
-                  fontSize: ".95rem",
+                  fontSize: "0.9375rem",
                   color: "hsl(var(--muted-foreground))",
                   lineHeight: 1.65,
                   maxWidth: 420,
@@ -549,7 +549,7 @@ const ValuationWidget = ({ lang: langProp }: Props) => {
               >
                 {outcome === "full" ? c.successText : c.savedText}
               </p>
-              <p style={{ fontSize: ".85rem", color: "hsl(var(--muted-foreground))" }}>
+              <p style={{ fontSize: "0.875rem", color: "hsl(var(--muted-foreground))" }}>
                 {c.urgentQ}{" "}
                 <a
                   href="tel:+18192103044"

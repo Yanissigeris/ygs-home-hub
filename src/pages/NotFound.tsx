@@ -113,7 +113,7 @@ const NotFound = () => {
           <p
             className="mx-auto mt-3 max-w-md"
             style={{
-              fontSize: ".95rem",
+              fontSize: "0.9375rem",
               fontWeight: 400,
               color: "hsl(var(--muted-foreground))",
               lineHeight: 1.75,
@@ -143,10 +143,10 @@ const NotFound = () => {
                 }}
               >
                 <l.icon width={22} height={22} style={{ color: "var(--ink-soft)" }} />
-                <div className="mt-1 text-[.9rem] font-semibold" style={{ color: "var(--ink)" }}>
+                <div className="mt-1 text-[0.875rem] font-semibold" style={{ color: "var(--ink)" }}>
                   {l.title}
                 </div>
-                <div className="text-[.8rem] font-normal" style={{ color: "hsl(var(--muted-foreground))" }}>
+                <div className="text-[0.8125rem] font-normal" style={{ color: "hsl(var(--muted-foreground))" }}>
                   {l.desc}
                 </div>
               </Link>
@@ -156,7 +156,7 @@ const NotFound = () => {
           {/* Back home button */}
           <Link
             to={isEn ? "/en" : "/"}
-            className="mt-6 inline-flex items-center justify-center rounded-full px-8 py-3 text-[.85rem] font-semibold text-white transition-colors"
+            className="mt-6 inline-flex items-center justify-center rounded-full px-8 py-3 text-[0.875rem] font-semibold text-white transition-colors"
             style={{ background: "var(--ink)" }}
           >
             {isEn ? "← Back to home" : "← Retour à l'accueil"}

@@ -65,7 +65,7 @@ const PropertyGallery = ({ photos, alt, lang }: PropertyGalleryProps) => {
         </div>
         {total > 1 && (
           <span
-            className="pointer-events-none absolute bottom-3 right-3 rounded-full px-3 py-1 text-[12.5px] font-semibold tabular-nums"
+            className="pointer-events-none absolute bottom-3 right-3 rounded-full px-3 py-1 text-[13px] font-semibold tabular-nums"
             style={{ background: "rgba(0,14,53,.72)", color: "#fff" }}
           >
             {mobileIndex + 1} / {total}

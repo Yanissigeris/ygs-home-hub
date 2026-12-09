@@ -95,7 +95,7 @@ const VisibleBreadcrumb = () => {
                 style={{
                   margin: "0 0.5rem",
                   color: "var(--border, #e5e0d8)",
-                  fontSize: "0.65rem",
+                  fontSize: "0.75rem",
                 }}
               >
                 ›
@@ -136,7 +136,7 @@ const VisibleBreadcrumb = () => {
                 fontWeight: 500,
               }}
             >
-              <span style={{ fontSize: "0.8rem" }}>‹</span>
+              <span style={{ fontSize: "0.8125rem" }}>‹</span>
               <span>{parentItem.name}</span>
             </Link>
           </div>

@@ -92,7 +92,7 @@ const ValuationCTA = ({ lang: langProp }: Props) => {
               background: "var(--action)",
               color: "var(--on-action)",
               fontFamily: "var(--sans)",
-              fontSize: ".95rem",
+              fontSize: "0.9375rem",
               fontWeight: 600,
               letterSpacing: ".02em",
               borderRadius: 999,
@@ -107,7 +107,7 @@ const ValuationCTA = ({ lang: langProp }: Props) => {
           <p
             style={{
               fontFamily: "var(--sans)",
-              fontSize: ".85rem",
+              fontSize: "0.875rem",
               color: "hsl(var(--muted-foreground))",
               marginTop: "1rem",
               marginBottom: 0,

@@ -22,7 +22,7 @@ const MobileNavGroup = ({ item, pathname, onNavigate }: { item: NavItem; pathnam
 
   if (!item.children && !item.columns) {
     return (
-      <Link to={item.href!} onClick={onNavigate} aria-current={isNavActive(pathname, item.href) ? "page" : undefined} className="block px-6 py-3.5 text-[.9rem] font-medium transition-colors" style={{ color: isNavActive(pathname, item.href) ? "var(--ink)" : "var(--muted)", borderBottom: "1px solid var(--border)", minHeight: 44 }}>
+      <Link to={item.href!} onClick={onNavigate} aria-current={isNavActive(pathname, item.href) ? "page" : undefined} className="block px-6 py-3.5 text-[0.875rem] font-medium transition-colors" style={{ color: isNavActive(pathname, item.href) ? "var(--ink)" : "var(--muted)", borderBottom: "1px solid var(--border)", minHeight: 44 }}>
         {item.label}
       </Link>
     );
@@ -34,7 +34,7 @@ const MobileNavGroup = ({ item, pathname, onNavigate }: { item: NavItem; pathnam
 
   return (
     <div style={{ borderBottom: "1px solid var(--border)" }}>
-      <button onClick={() => setExpanded((p) => !p)} className="flex w-full items-center justify-between px-6 py-3.5 text-[.9rem] font-medium transition-colors" style={{ color: "var(--muted)", minHeight: 44 }} aria-expanded={expanded}>
+      <button onClick={() => setExpanded((p) => !p)} className="flex w-full items-center justify-between px-6 py-3.5 text-[0.875rem] font-medium transition-colors" style={{ color: "var(--muted)", minHeight: 44 }} aria-expanded={expanded}>
         {item.label}
         <ChevronDownIcon size={14} className={`opacity-35 transition-transform duration-200 ${expanded ? "rotate-180" : ""}`} />
       </button>
@@ -48,7 +48,7 @@ const MobileNavGroup = ({ item, pathname, onNavigate }: { item: NavItem; pathnam
                 </div>
               )}
               {sec.links.map((child) => (
-                <Link key={child.href} to={child.href} onClick={onNavigate} className="block px-6 py-2.5 text-[.9rem] transition-colors" style={{ color: pathname === child.href ? "var(--ink)" : "var(--ink)", fontWeight: pathname === child.href ? 700 : 500, opacity: pathname === child.href ? 1 : 0.85, minHeight: 44 }}>
+                <Link key={child.href} to={child.href} onClick={onNavigate} className="block px-6 py-2.5 text-[0.875rem] transition-colors" style={{ color: pathname === child.href ? "var(--ink)" : "var(--ink)", fontWeight: pathname === child.href ? 700 : 500, opacity: pathname === child.href ? 1 : 0.85, minHeight: 44 }}>
                   {child.label}
                 </Link>
               ))}
@@ -128,7 +128,7 @@ const MobileNavDrawer = ({ open, nav, pathname, ariaLabel, ctaHref, ctaLabel, cl
               to={ctaHref}
               onClick={closeMenu}
               className="flex w-full items-center justify-center transition-[color,background-color] duration-200"
-              style={{ height: 48, background: "transparent", color: "var(--gold)", fontSize: ".94rem", fontWeight: 600, borderRadius: 999, border: "1.5px solid var(--gold)", transition: "all .2s ease" }}
+              style={{ height: 48, background: "transparent", color: "var(--gold)", fontSize: "0.9375rem", fontWeight: 600, borderRadius: 999, border: "1.5px solid var(--gold)", transition: "all .2s ease" }}
               onMouseEnter={(e) => { e.currentTarget.style.background = "var(--gold)"; e.currentTarget.style.color = "var(--white)"; }}
               onMouseLeave={(e) => { e.currentTarget.style.background = "transparent"; e.currentTarget.style.color = "var(--gold)"; }}
             >
@@ -140,7 +140,7 @@ const MobileNavDrawer = ({ open, nav, pathname, ariaLabel, ctaHref, ctaLabel, cl
                 trackContactTap({ channel: "phone", location: "mobile_menu", destination: "+18192103044" });
                 closeMenu();
               }}
-              className="mt-2 flex w-full items-center justify-center gap-2 text-[.9rem] font-medium"
+              className="mt-2 flex w-full items-center justify-center gap-2 text-[0.875rem] font-medium"
               style={{ minHeight: 44, color: "var(--ink)" }}
             >
               <Phone size={16} strokeWidth={1.75} aria-hidden="true" />

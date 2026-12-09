@@ -9,7 +9,7 @@ const TermsPageEn = () => (
     />
     <article className="section-padding bg-background">
       <div className="section-container prose prose-sm max-w-[44rem] mx-auto" style={{ color: "var(--ink)" }}>
-        <p className="text-[.78rem] mb-8" style={{ color: "hsl(var(--muted-foreground))" }}>Last updated: April 5, 2026</p>
+        <p className="text-[0.8125rem] mb-8" style={{ color: "hsl(var(--muted-foreground))" }}>Last updated: April 5, 2026</p>
         <h1 className="font-serif">Terms of Use</h1>
 
         <h2>1. Intellectual Property</h2>
