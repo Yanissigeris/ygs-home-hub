@@ -10,7 +10,7 @@ import InlineCTA from "@/components/InlineCTA";
 import GuideInlineCTA from "@/components/GuideInlineCTA";
 import StickyGuideBanner from "@/components/StickyGuideBanner";
 import { Home, Users, MapPin, Coffee } from "lucide-react";
-import heroImg from "@/assets/plateau-aylmer-lifestyle.webp";
+import heroImg from "@/assets/hero-vivre-aylmer-plage.webp";
 
 const highlights = [
   { icon: MapPin, title: "Gatineau Park", text: "Trails close by, for hiking in summer and cross-country skiing in winter." },
