@@ -1,7 +1,7 @@
 import NeighborhoodTemplate from "@/components/NeighborhoodTemplate";
 import { Users, Home, TrendingUp, MapPin } from "lucide-react";
-import heroImg from "@/assets/hero-masson-angers-gen.webp";
-import lifestyleImg from "@/assets/hero-masson-angers-gen.webp?w=1400&format=webp&quality=82&as=url";
+import heroImg from "@/assets/hero-masson-angers-lievre.webp";
+import lifestyleImg from "@/assets/hero-masson-angers-lievre.webp?w=1400&format=webp&quality=82&as=url";
 
 const MassonAngersPage = () => (
   <NeighborhoodTemplate
@@ -12,7 +12,7 @@ const MassonAngersPage = () => (
     jsonLd={{ name: "Masson-Angers", description: "Courtier immobilier à Masson-Angers. Secteur familial, constructions neuves et prix accessibles.", lat: 45.5328, lng: -75.4170, url: "/masson-angers/" }}
     hero={{ overline: "Guide de quartier · Masson-Angers", title: "Vivre, acheter ou vendre à Masson-Angers", subtitle: "Secteur familial à l'est de Gatineau, avec des constructions neuves et des prix d'entrée parmi les plus bas de la ville. À environ 36 km du centre-ville d'Ottawa et à une trentaine de kilomètres des Promenades Gatineau par la route.", image: heroImg }}
     trustSpecialty="Spécialiste Masson-Angers"
-    lifestyle={{ image: lifestyleImg, imageAlt: "Quartier résidentiel Masson-Angers", title: "Pourquoi choisir Masson-Angers", subtitle: "Le secteur compte deux sous-secteurs distincts, Masson et Angers, avec de la construction neuve et de la revente. Côté prix, le secteur Buckingham/Masson-Angers affiche le prix médian unifamilial le plus bas de la ville, à 395 000 $ (APCIQ, 3e trimestre 2026), en échange d'un trajet plus long vers le centre-ville d'Ottawa." }}
+    lifestyle={{ image: lifestyleImg, imageAlt: "Rivière du Lièvre à Masson", title: "Pourquoi choisir Masson-Angers", subtitle: "Le secteur compte deux sous-secteurs distincts, Masson et Angers, avec de la construction neuve et de la revente. Côté prix, le secteur Buckingham/Masson-Angers affiche le prix médian unifamilial le plus bas de la ville, à 395 000 $ (APCIQ, 3e trimestre 2026), en échange d'un trajet plus long vers le centre-ville d'Ottawa." }}
     reasons={[
       "Prix médian d'une unifamiliale de 395 000 $ au 3e trimestre 2026 dans le secteur Buckingham/Masson-Angers, le plus bas des quatre secteurs de la ville de Gatineau (APCIQ)",
       "Constructions neuves et reventes : je compare chacune avec des propriétés du même type",
