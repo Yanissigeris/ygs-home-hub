@@ -128,9 +128,9 @@ const MobileNavDrawer = ({ open, nav, pathname, ariaLabel, ctaHref, ctaLabel, cl
               to={ctaHref}
               onClick={closeMenu}
               className="flex w-full items-center justify-center transition-[color,background-color] duration-200"
-              style={{ height: 48, background: "transparent", color: "var(--gold)", fontSize: "0.9375rem", fontWeight: 600, borderRadius: 999, border: "1.5px solid var(--gold)", transition: "all .2s ease" }}
-              onMouseEnter={(e) => { e.currentTarget.style.background = "var(--gold)"; e.currentTarget.style.color = "var(--white)"; }}
-              onMouseLeave={(e) => { e.currentTarget.style.background = "transparent"; e.currentTarget.style.color = "var(--gold)"; }}
+              style={{ height: 48, background: "var(--action)", color: "var(--on-action)", fontSize: "0.9375rem", fontWeight: 600, borderRadius: 999, border: "1.5px solid var(--action)" }}
+              onMouseEnter={(e) => { e.currentTarget.style.background = "var(--action-hover)"; e.currentTarget.style.borderColor = "var(--action-hover)"; }}
+              onMouseLeave={(e) => { e.currentTarget.style.background = "var(--action)"; e.currentTarget.style.borderColor = "var(--action)"; }}
             >
               {ctaLabel}
             </Link>

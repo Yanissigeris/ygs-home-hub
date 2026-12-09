@@ -82,8 +82,8 @@ const MarketReportPage = () => (
       title="Recevez le prochain rapport marché"
       text="Contactez-moi pour être sur la liste, vous recevrez l'analyse dès sa publication."
       buttons={[
-        { label: "Évaluation gratuite", href: "/evaluation-gratuite-gatineau/" },
-        { label: "Parler à Yanis", href: "/contact-yanis/", variant: "outline" },
+        { label: "Parler à Yanis", href: "/contact-yanis/" },
+        { label: "Évaluation gratuite", href: "/evaluation-gratuite-gatineau/", variant: "outline" },
       ]}
     />
   
