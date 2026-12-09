@@ -671,6 +671,10 @@ h1.hero-eyebrow {
     box-shadow: 0 4px 16px rgba(51,102,255, 0.4) !important;
   }
 }
+.hero-cta-btn:focus-visible {
+  outline: 2px solid #fff !important;
+  outline-offset: 3px;
+}
 .hero-cta-btn:active {
   transform: scale(0.98);
   transition: transform 0.15s ease;
@@ -705,7 +709,7 @@ h1.hero-eyebrow {
   /* Conversion paragraph */
   [data-hero-dark] .relative.z-\[3\] p.mt-4,
   [data-hero-dark] .relative.z-\[3\] p.sm\:mt-6 {
-    font-size: 0.85rem !important;
+    font-size: 0.875rem !important;
     line-height: 1.4 !important;
   }
 
@@ -906,7 +910,7 @@ h1.hero-eyebrow {
   gap: 0.35rem;
   min-height: 44px;
   padding: 0 0.15rem;
-  font-size: 0.82rem;
+  font-size: 0.8125rem;
   font-weight: 600;
   letter-spacing: 0.04em;
   color: var(--gold-dark);

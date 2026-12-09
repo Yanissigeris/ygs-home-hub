@@ -13,7 +13,7 @@ import InlineCTA from "@/components/InlineCTA";
 import SectorLinks from "@/components/SectorLinks";
 import FAQSection from "@/components/FAQSection";
 import RelatedPages from "@/components/RelatedPages";
-import yanisPortrait from "@/assets/yanis-portrait-nobg.webp";
+import yanisPortrait from "@/assets/yanis-portrait-nobg-sm.webp";
 
 export interface NeighborhoodProps {
   seoTitle: string;
@@ -234,7 +234,6 @@ const NeighborhoodTemplate = (p: NeighborhoodProps) => {
         title={p.cta.title}
         text={p.cta.text}
         buttons={p.cta.buttons}
-        trustLine={p.cta.trustLine}
       />
 
       <StickyGuideBanner guideType={p.guide.type} label={p.guide.stickyLabel} lang={lang} />

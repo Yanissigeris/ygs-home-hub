@@ -1,6 +1,7 @@
 import NeighborhoodTemplate from "@/components/NeighborhoodTemplate";
 import { Users, Home, TreePine, Mountain } from "lucide-react";
 import heroImg from "@/assets/hero-val-des-monts-gen.webp";
+import lifestyleImg from "@/assets/hero-val-des-monts-gen.webp?w=1400&format=webp&quality=82&as=url";
 
 const ValDesMontsPage = () => (
   <NeighborhoodTemplate
@@ -11,7 +12,7 @@ const ValDesMontsPage = () => (
     jsonLd={{ name: "Val-des-Monts", description: "Courtier immobilier à Val-des-Monts. Lacs, chalets et propriétés de villégiature en Outaouais.", lat: 45.5000, lng: -75.6500, url: "/val-des-monts/" }}
     hero={{ overline: "Guide de quartier · Val-des-Monts", title: "Vivre, acheter ou vendre à Val-des-Monts", subtitle: "Lacs, terrains boisés et chalets, dans une municipalité de villégiature de l'Outaouais. 125 lacs selon la municipalité, et le village de Perkins à près de 30 km du centre-ville d'Ottawa par la route.", image: heroImg }}
     trustSpecialty="Spécialiste Val-des-Monts et environs"
-    lifestyle={{ image: heroImg, imageAlt: "Lac à Val-des-Monts", title: "Pourquoi choisir Val-des-Monts", subtitle: "Pour moi, Val-des-Monts, c'est l'endroit pour vivre près des services tout en se sentant à l'écart. Il y a plusieurs beaux lacs, et des chalets de toutes les gammes, du petit chalet simple au gros chalet haut de gamme. Autour des lacs, c'est une petite communauté, et les gens y tiennent. On y croise aussi plusieurs propriétaires venus de l'Ontario." }}
+    lifestyle={{ image: lifestyleImg, imageAlt: "Lac à Val-des-Monts", title: "Pourquoi choisir Val-des-Monts", subtitle: "Pour moi, Val-des-Monts, c'est l'endroit pour vivre près des services tout en se sentant à l'écart. Il y a plusieurs beaux lacs, et des chalets de toutes les gammes, du petit chalet simple au gros chalet haut de gamme. Autour des lacs, c'est une petite communauté, et les gens y tiennent. On y croise aussi plusieurs propriétaires venus de l'Ontario." }}
     reasons={[
       "125 lacs selon la municipalité, accès privé à un lac pour beaucoup de propriétés",
       "Prix médian d'une unifamiliale de 530 000 $ au 3e trimestre 2026 dans la périphérie de Gatineau, un territoire de l'APCIQ qui inclut Val-des-Monts",

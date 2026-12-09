@@ -105,7 +105,6 @@ const NeighborhoodsOverviewPage = () => (
         { label: "Réserver une consultation", href: "/consultation-acheteur/" },
         { label: "Évaluation gratuite", href: "/evaluation-gratuite-gatineau/", variant: "outline" },
       ]}
-      trustLine="Je vous donne les options, vous décidez."
     />
   
     <StickyGuideBanner guideType="buyer_guide" label="Guide acheteur gratuit, recevez-le par courriel" />

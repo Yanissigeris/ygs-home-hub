@@ -126,7 +126,7 @@ const AreasServicesSection = ({ lang = "fr" }: AreasServicesSectionProps) => {
             </div>
             {areas.slice(0, 6).map((a) => <TableRow key={a.href} name={a.name} detail={a.detail} href={a.href} />)}
             <Link to={cfg.allNeighborhoodsHref} className="flex items-center justify-between transition-colors" style={{ padding: "clamp(0.75rem, 1.2vw, 0.95rem) clamp(1.25rem, 2vw, 1.5rem)", background: "var(--gold3)", minHeight: 44 }} onMouseEnter={(e) => { e.currentTarget.style.background = "rgba(51,102,255,.18)"; }} onMouseLeave={(e) => { e.currentTarget.style.background = "var(--gold3)"; }}>
-              <span style={{ fontSize: ".82rem", fontWeight: 600, color: "var(--gold-bright)" }}>{cfg.allNeighborhoods} →</span>
+              <span style={{ fontSize: "0.8125rem", fontWeight: 600, color: "var(--gold-bright)" }}>{cfg.allNeighborhoods} →</span>
             </Link>
           </div>
           <div className="border-t lg:border-t-0 lg:border-l" style={{ borderColor: "rgba(255,255,255,0.04)" }}>
@@ -137,7 +137,7 @@ const AreasServicesSection = ({ lang = "fr" }: AreasServicesSectionProps) => {
             </div>
             {services.map((s) => <TableRow key={s.href} name={s.label} detail={s.detail} href={s.href} />)}
             <Link to={cfg.consultationHref} className="flex items-center justify-between transition-colors" style={{ padding: "clamp(0.75rem, 1.2vw, 0.95rem) clamp(1.25rem, 2vw, 1.5rem)", background: "var(--gold3)", minHeight: 44 }} onMouseEnter={(e) => { e.currentTarget.style.background = "rgba(51,102,255,.18)"; }} onMouseLeave={(e) => { e.currentTarget.style.background = "var(--gold3)"; }}>
-              <span style={{ fontSize: ".82rem", fontWeight: 600, color: "var(--gold-bright)" }}>{cfg.consultation} →</span>
+              <span style={{ fontSize: "0.8125rem", fontWeight: 600, color: "var(--gold-bright)" }}>{cfg.consultation} →</span>
             </Link>
           </div>
         </div>
@@ -151,7 +151,7 @@ const AreasServicesSection = ({ lang = "fr" }: AreasServicesSectionProps) => {
               className="flex-1 transition-colors"
               style={{
                 padding: ".75rem",
-                fontSize: ".8rem",
+                fontSize: "0.8125rem",
                 fontWeight: 600,
                 color: activeTab === "areas" ? "var(--cream-deep)" : "rgba(245,241,234,0.72)",
                 borderBottom: activeTab === "areas" ? "2px solid var(--cream-deep)" : "2px solid transparent",
@@ -166,7 +166,7 @@ const AreasServicesSection = ({ lang = "fr" }: AreasServicesSectionProps) => {
               className="flex-1 transition-colors"
               style={{
                 padding: ".75rem",
-                fontSize: ".8rem",
+                fontSize: "0.8125rem",
                 fontWeight: 600,
                 color: activeTab === "services" ? "var(--cream-deep)" : "rgba(245,241,234,0.72)",
                 borderBottom: activeTab === "services" ? "2px solid var(--cream-deep)" : "2px solid transparent",
@@ -184,7 +184,7 @@ const AreasServicesSection = ({ lang = "fr" }: AreasServicesSectionProps) => {
               <div>
                 {areas.map((a) => <TableRow key={a.href} name={a.name} detail={a.detail} href={a.href} />)}
                 <Link to={cfg.allNeighborhoodsHref} className="flex items-center justify-between transition-colors" style={{ padding: "1rem 1.25rem", background: "var(--gold3)", minHeight: 44 }}>
-                  <span style={{ fontSize: ".82rem", fontWeight: 600, color: "var(--gold-bright)" }}>{cfg.allNeighborhoods} →</span>
+                  <span style={{ fontSize: "0.8125rem", fontWeight: 600, color: "var(--gold-bright)" }}>{cfg.allNeighborhoods} →</span>
                 </Link>
               </div>
             )}

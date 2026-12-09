@@ -163,7 +163,7 @@ const DesktopNavItem = ({ item, pathname, transparent }: { item: NavItem; pathna
               >
                 <div
                   style={{
-                    fontSize: "12.5px",
+                    fontSize: "13px",
                     letterSpacing: "0",
                     fontWeight: 600,
                     color: "var(--ink-soft)",
@@ -405,7 +405,7 @@ const SiteHeader = () => {
               height: 40,
               background: "transparent",
               color: ctaTextColor,
-              fontSize: ".78rem",
+              fontSize: "0.8125rem",
               fontWeight: 600,
               letterSpacing: ".03em",
               borderRadius: 999,
@@ -439,7 +439,7 @@ const SiteHeader = () => {
           <Link
             to={ctaHref}
             className="hidden md:inline-flex items-center justify-center whitespace-nowrap transition-[color,background-color,border-color] duration-200"
-            style={{ height: 38, padding: "0 1.1rem", background: "transparent", color: ctaTextColor, fontSize: ".78rem", fontWeight: 600, borderRadius: 999, border: `1.5px solid ${ctaBorderColor}`, transition: "all .2s ease" }}
+            style={{ height: 38, padding: "0 1.1rem", background: "transparent", color: ctaTextColor, fontSize: "0.8125rem", fontWeight: 600, borderRadius: 999, border: `1.5px solid ${ctaBorderColor}`, transition: "all .2s ease" }}
             onMouseEnter={(e) => { e.currentTarget.style.background = ctaBorderColor; e.currentTarget.style.color = "var(--ink)"; }}
             onMouseLeave={(e) => { e.currentTarget.style.background = "transparent"; e.currentTarget.style.color = ctaTextColor; }}
             aria-label={lang === "en" ? "Free valuation of your home" : "Évaluation gratuite de votre propriété"}

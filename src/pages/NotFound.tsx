@@ -69,8 +69,11 @@ const NotFound = () => {
         className="pointer-events-none fixed inset-x-0 top-0 z-[5]"
         style={{ height: 96, background: "#000E35" }}
       />
+      <a href="#main-content" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[9999] focus:rounded focus:bg-primary focus:text-primary-foreground focus:px-4 focus:py-2 focus:outline-none focus:ring-2 focus:ring-ring/20">
+        {isEn ? "Skip to content" : "Aller au contenu"}
+      </a>
       <SiteHeader />
-      <main className="flex-1 flex items-center justify-center pt-[96px]" style={{ background: "var(--cream)" }}>
+      <main id="main-content" className="flex-1 flex items-center justify-center pt-[96px]" style={{ background: "var(--cream)" }}>
         <div className="mx-auto max-w-[560px] px-5 py-16 text-center sm:py-20">
           {/* Ghost 404 */}
           <div
@@ -110,7 +113,7 @@ const NotFound = () => {
           <p
             className="mx-auto mt-3 max-w-md"
             style={{
-              fontSize: ".95rem",
+              fontSize: "0.9375rem",
               fontWeight: 400,
               color: "hsl(var(--muted-foreground))",
               lineHeight: 1.75,
@@ -140,10 +143,10 @@ const NotFound = () => {
                 }}
               >
                 <l.icon width={22} height={22} style={{ color: "var(--ink-soft)" }} />
-                <div className="mt-1 text-[.9rem] font-semibold" style={{ color: "var(--ink)" }}>
+                <div className="mt-1 text-[0.875rem] font-semibold" style={{ color: "var(--ink)" }}>
                   {l.title}
                 </div>
-                <div className="text-[.8rem] font-normal" style={{ color: "hsl(var(--muted-foreground))" }}>
+                <div className="text-[0.8125rem] font-normal" style={{ color: "hsl(var(--muted-foreground))" }}>
                   {l.desc}
                 </div>
               </Link>
@@ -153,7 +156,7 @@ const NotFound = () => {
           {/* Back home button */}
           <Link
             to={isEn ? "/en" : "/"}
-            className="mt-6 inline-flex items-center justify-center rounded-full px-8 py-3 text-[.85rem] font-semibold text-white transition-colors"
+            className="mt-6 inline-flex items-center justify-center rounded-full px-8 py-3 text-[0.875rem] font-semibold text-white transition-colors"
             style={{ background: "var(--ink)" }}
           >
             {isEn ? "← Back to home" : "← Retour à l'accueil"}

@@ -129,7 +129,7 @@ const PontiacPage = () => {
       {/* SECTION 3 — Secteurs */}
       <ContentBlock background="alt">
         <h2 className="mb-3">Les communautés de la municipalité de Pontiac</h2>
-        <p className="text-[0.9rem] text-muted-foreground mb-8">La municipalité de Pontiac regroupe plusieurs communautés distinctes, chacune avec son caractère propre. Voici les principales que je dessers.</p>
+        <p className="text-[0.875rem] text-muted-foreground mb-8">La municipalité de Pontiac regroupe plusieurs communautés distinctes, chacune avec son caractère propre. Voici les principales que je dessers.</p>
         <div className="grid sm:grid-cols-3 gap-6">
           {[
             { name: "Luskville", text: "À environ 21 km du Vieux-Aylmer par la route, Luskville convient aux acheteurs qui veulent rester à distance raisonnable des services urbains. Luskville s'adosse aux collines du parc de la Gatineau, avec des propriétés souvent sur de grands terrains boisés. Le sentier des chutes de Luskville part du village même.", tag: "Proximité Gatineau · Nature · Sentiers" },
@@ -187,7 +187,7 @@ const PontiacPage = () => {
             ].map((p) => (
               <div key={p} className="flex items-start gap-3">
                 <CheckCircle2 size={16} className="shrink-0 text-[var(--ink-soft)] mt-0.5" />
-                <span className="text-[0.9rem] text-muted-foreground">{p}</span>
+                <span className="text-[0.875rem] text-muted-foreground">{p}</span>
               </div>
             ))}
           </div>
@@ -232,7 +232,6 @@ const PontiacPage = () => {
           { label: "Évaluation gratuite →", href: "/evaluation-gratuite-gatineau/" },
           { label: "Parler à Yanis", href: "/contact-yanis/", variant: "outline" },
         ]}
-        trustLine="« Je vous donne les chiffres et les options, vous décidez. »"
       />
 
       <StickyGuideBanner guideType="buyer_guide" label="Guide acheteur gratuit, recevez-le par courriel" />

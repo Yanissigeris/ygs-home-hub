@@ -1,6 +1,7 @@
 import NeighborhoodTemplate from "@/components/NeighborhoodTemplate";
 import { Users, Home, TrendingUp, MapPin } from "lucide-react";
 import heroImg from "@/assets/hero-plateau.webp";
+import lifestyleImg from "@/assets/hero-plateau.webp?w=1400&format=webp&quality=82&as=url";
 
 // Title and meta description are published from src/data/seo-routes.json (route "/en/plateau").
 // seoTitle / metaDesc below are fallbacks only and are kept identical in intent.
@@ -13,7 +14,7 @@ const PlateauPageEn = () => (
     jsonLd={{ name: "Plateau", description: "Yanis Gauthier-Sigeris, RE/MAX broker with 300+ transactions in the Outaouais. Buy or sell in the Plateau, Gatineau, with a free home valuation.", lat: 45.4405, lng: -75.7797, url: "/en/plateau/" }}
     hero={{ overline: "Real estate broker · Plateau, Gatineau", title: "Real estate broker in the Plateau, Gatineau", subtitle: "Buying or selling in the Plateau, on the Hull or the Aylmer side, with a broker who works in the neighbourhood.", image: heroImg }}
     trustSpecialty="Active broker in the Plateau"
-    lifestyle={{ image: heroImg, imageAlt: "The Plateau, Gatineau", title: "Where is the Plateau in Gatineau?", subtitle: "The Plateau runs west from Boulevard Saint-Raymond to Chemin Vanier, between Gatineau Park to the north and Boulevard des Allumettières to the south. Boulevard de l'Europe is the dividing line: addresses east of it are in the Hull sector, addresses west of it are in the Aylmer sector." }}
+    lifestyle={{ image: lifestyleImg, imageAlt: "The Plateau, Gatineau", title: "Where is the Plateau in Gatineau?", subtitle: "The Plateau runs west from Boulevard Saint-Raymond to Chemin Vanier, between Gatineau Park to the north and Boulevard des Allumettières to the south. Boulevard de l'Europe is the dividing line: addresses east of it are in the Hull sector, addresses west of it are in the Aylmer sector." }}
     reasons={[
       "Developed mostly since the late 1990s (Boulevard du Plateau was officially named in 1997)",
       "Mostly recent single-family homes, plus townhouses and condos",

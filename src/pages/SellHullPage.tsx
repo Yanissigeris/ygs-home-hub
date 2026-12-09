@@ -105,7 +105,6 @@ const SellHullPage = () => (
         { label: "Évaluation gratuite", href: "/evaluation-maison-hull/" },
         { label: "Parler à Yanis", href: "/contact-yanis/", variant: "outline" },
       ]}
-      trustLine="Gratuit et sans engagement."
     />
   </>
 );

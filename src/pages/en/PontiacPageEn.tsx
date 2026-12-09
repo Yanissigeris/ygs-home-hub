@@ -141,7 +141,7 @@ const PontiacPageEn = () => {
       {/* SECTION 3 — Communities */}
       <ContentBlock background="alt">
         <h2 className="mb-3">The communities of the Municipality of Pontiac</h2>
-        <p className="text-[0.9rem] text-muted-foreground mb-8">The Municipality of Pontiac encompasses several distinct communities, each with its own character. Here are the main ones I serve.</p>
+        <p className="text-[0.875rem] text-muted-foreground mb-8">The Municipality of Pontiac encompasses several distinct communities, each with its own character. Here are the main ones I serve.</p>
         <div className="grid sm:grid-cols-3 gap-6">
           {[
             { name: "Luskville", text: "About 21 km from Old Aylmer by road, Luskville suits buyers who want to stay within reasonable distance of urban services. Luskville sits against the hills of Gatineau Park, with properties often on large wooded lots. The Luskville Falls trail starts right from the village.", tag: "Close to Gatineau · Nature · Trails" },
@@ -199,7 +199,7 @@ const PontiacPageEn = () => {
             ].map((p) => (
               <div key={p} className="flex items-start gap-3">
                 <CheckCircle2 size={16} className="shrink-0 text-[var(--ink-soft)] mt-0.5" />
-                <span className="text-[0.9rem] text-muted-foreground">{p}</span>
+                <span className="text-[0.875rem] text-muted-foreground">{p}</span>
               </div>
             ))}
           </div>
@@ -244,7 +244,6 @@ const PontiacPageEn = () => {
           { label: "Free Home Valuation →", href: "/en/home-valuation/" },
           { label: "Talk to Yanis", href: "/en/contact/", variant: "outline" },
         ]}
-        trustLine="« I give you the numbers and options, you decide. »"
       />
 
       <StickyGuideBanner guideType="buyer_guide" label="Free buyer's guide, get it by email" lang="en" />

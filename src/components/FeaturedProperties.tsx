@@ -215,7 +215,7 @@ const FeaturedProperties = React.forwardRef<HTMLElement, FeaturedPropertiesProps
               to={strings.viewAllHref}
               className="hidden sm:inline-flex items-center gap-2 transition-[gap] hover:gap-3 shrink-0"
               style={{
-                fontSize: ".8rem",
+                fontSize: "0.8125rem",
                 fontWeight: 600,
                 color: "var(--muted)",
                 borderBottom: "2px solid var(--gold)",
@@ -259,7 +259,7 @@ const FeaturedProperties = React.forwardRef<HTMLElement, FeaturedPropertiesProps
 
           {/* Mobile link — centered below */}
           <div className="mt-5 text-center sm:hidden">
-            <Link to={strings.viewAllHref} className="inline-block" style={{ fontSize: ".82rem", fontWeight: 500, color: "var(--gold-text)", minHeight: 44, lineHeight: "44px" }}>
+            <Link to={strings.viewAllHref} className="inline-block" style={{ fontSize: "0.8125rem", fontWeight: 500, color: "var(--gold-text)", minHeight: 44, lineHeight: "44px" }}>
               {strings.viewAll} →
             </Link>
           </div>

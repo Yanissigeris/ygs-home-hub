@@ -108,7 +108,7 @@ const SellerGuidePageEn = () => (
 
     <GuideInlineCTA tone="light" lang="en" guideType="seller_guide" headline="Free Seller Guide" text="Pricing and preparation, explained in a guide sent to your email." ctaLabel="Get the Seller Guide" />
 
-    <CTASection dark title="Ready to take stock?" text="Request your free valuation or talk directly to Yanis." buttons={[{ label: "Free Home Valuation", href: "/en/home-valuation/" }, { label: "Talk to Yanis", href: "/en/contact/", variant: "outline" }]} trustLine="I give you the numbers and the options. You decide." />
+    <CTASection dark title="Ready to take stock?" text="Request your free valuation or talk directly to Yanis." buttons={[{ label: "Free Home Valuation", href: "/en/home-valuation/" }, { label: "Talk to Yanis", href: "/en/contact/", variant: "outline" }]} />
 
     <StickyGuideBanner lang="en" guideType="seller_guide" label="Free Seller Guide, get it by email" />
   </>

@@ -61,7 +61,7 @@ const SellPlexPageEn = () => (
     <GuideInlineCTA lang="en" guideType="investor_guide" headline="Free Investor Guide for plex owners" text="Plex returns and taxes, explained in a guide sent to your email." ctaLabel="Get the Investor Guide" />
     <FAQSection items={faq} />
 
-    <CTASection dark title="Ready to look at your options?" text="Request an analysis of your plex: its value based on its income, with my recommendation." buttons={[{ label: "Free Home Valuation", href: "/en/home-valuation/" }, { label: "Free Plex Analysis", href: "/en/plex-analysis/", variant: "outline" }]} trustLine="I give you the numbers and the options. You decide." />
+    <CTASection dark title="Ready to look at your options?" text="Request an analysis of your plex: its value based on its income, with my recommendation." buttons={[{ label: "Free Home Valuation", href: "/en/home-valuation/" }, { label: "Free Plex Analysis", href: "/en/plex-analysis/", variant: "outline" }]} />
     <StickyGuideBanner lang="en" guideType="investor_guide" label="Free Investor Guide, get it by email" />
   </>
 );

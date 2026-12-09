@@ -5,10 +5,15 @@ import { Link } from "react-router-dom";
 import { trackCTAClick, trackContactTap } from "@/lib/analytics";
 import { useLanguage } from "@/contexts/LanguageContext";
 
-const TrustQuote = ({ text }: { text: string }) => {
+// Signature de marque : une seule version par langue, portée par le composant.
+const SIGNATURE = {
+  fr: "Je vous donne les chiffres et les options, vous décidez.",
+  en: "I give you the numbers and the options. You decide.",
+};
+
+const TrustQuote = () => {
   const lang = useLanguage();
-  const clean = text.replace(/^[\s"“« ]+|[\s"”» ]+$/g, "");
-  if (clean.includes(" · ")) return <>{clean}</>;
+  const clean = lang === "en" ? SIGNATURE.en : SIGNATURE.fr;
   return lang === "en" ? <>“{clean}”</> : <>{"« "}{clean}{" »"}</>;
 };
 
@@ -17,12 +22,11 @@ interface CTASectionProps {
   title: string;
   text?: string;
   buttons: { label: string; href: string; variant?: "default" | "outline" | "accent" }[];
-  trustLine?: string;
   dark?: boolean;
 }
 
 const CTASection = React.forwardRef<HTMLElement, CTASectionProps>(
-  ({ overline, title, text, buttons, trustLine, dark }, ref) => (
+  ({ overline, title, text, buttons, dark }, ref) => (
     <section
       ref={ref}
       data-page-cta=""
@@ -62,10 +66,10 @@ const CTASection = React.forwardRef<HTMLElement, CTASectionProps>(
                 style={
                   dark
                     ? isOutline
-                      ? { border: "1.5px solid rgba(255,255,255,.25)", color: "rgba(255,255,255,.85)", borderRadius: 999, padding: ".9rem 1.5rem", fontSize: ".84rem", fontWeight: 600, letterSpacing: ".025em", minHeight: 44, background: "transparent", transition: "all .2s ease" }
+                      ? { border: "1.5px solid rgba(255,255,255,.25)", color: "rgba(255,255,255,.85)", borderRadius: 999, padding: ".9rem 1.5rem", fontSize: "0.8125rem", fontWeight: 600, letterSpacing: ".025em", minHeight: 44, background: "transparent", transition: "all .2s ease" }
                       : { border: "1.5px solid var(--action)", color: "var(--on-action)", borderRadius: 999, padding: ".9rem 1.75rem", fontSize: ".875rem", fontWeight: 600, minHeight: 44, background: "var(--action)" }
                     : isOutline
-                      ? { border: "1.5px solid var(--border)", color: "var(--ink)", borderRadius: 999, padding: ".9rem 1.5rem", fontSize: ".84rem", fontWeight: 600, letterSpacing: ".025em", minHeight: 44, background: "transparent", transition: "all .2s ease" }
+                      ? { border: "1.5px solid var(--border)", color: "var(--ink)", borderRadius: 999, padding: ".9rem 1.5rem", fontSize: "0.8125rem", fontWeight: 600, letterSpacing: ".025em", minHeight: 44, background: "transparent", transition: "all .2s ease" }
                       : { border: "1.5px solid var(--action)", color: "var(--on-action)", borderRadius: 999, padding: ".9rem 1.75rem", fontSize: ".875rem", fontWeight: 600, minHeight: 44, background: "var(--action)" }
                 }
                 onMouseEnter={(e) => {
@@ -92,7 +96,7 @@ const CTASection = React.forwardRef<HTMLElement, CTASectionProps>(
             <a
               href="tel:+18192103044"
               className="inline-flex min-h-[44px] items-center gap-1.5 px-3"
-              style={{ color: "rgba(255,255,255,.75)", fontSize: ".84rem" }}
+              style={{ color: "rgba(255,255,255,.75)", fontSize: "0.8125rem" }}
               onClick={() => trackContactTap({ channel: "phone", location: "inline", destination: "+18192103044" })}
             >
               <Phone size={14} strokeWidth={1.75} aria-hidden="true" />
@@ -101,10 +105,10 @@ const CTASection = React.forwardRef<HTMLElement, CTASectionProps>(
           </div>
         )}
 
-        {trustLine && (
+        {(
           <div className="mt-8 sm:mt-12 pt-8 sm:pt-10" style={{ borderTop: dark ? "1px solid rgba(255,255,255,.07)" : "1px solid var(--border)" }}>
             <p style={{ fontFamily: "var(--serif)", fontSize: "clamp(1rem, 3vw, 1.15rem)", fontWeight: 500, color: dark ? "rgba(255,255,255,.55)" : "hsl(var(--muted-foreground))" }}>
-              <TrustQuote text={trustLine} />
+              <TrustQuote />
             </p>
           </div>
         )}

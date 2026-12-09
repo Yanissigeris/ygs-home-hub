@@ -1,7 +1,7 @@
 import { type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import ContentBlock from "@/components/ContentBlock";
-import yanisPortrait from "@/assets/yanis-portrait-nobg.webp";
+import yanisPortrait from "@/assets/yanis-portrait-nobg-sm.webp";
 
 type Lang = "fr" | "en";
 

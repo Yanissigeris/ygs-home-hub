@@ -10,7 +10,7 @@ import FAQSection from "@/components/FAQSection";
 import RelatedPages from "@/components/RelatedPages";
 import InlineCTA from "@/components/InlineCTA";
 import { Home, Users, MapPin, Coffee } from "lucide-react";
-import heroImg from "@/assets/plateau-aylmer-lifestyle.webp";
+import heroImg from "@/assets/hero-vivre-aylmer-plage.webp";
 
 const highlights = [
   { icon: MapPin, title: "Parc de la Gatineau", text: "Des sentiers tout près, pour la randonnée l'été et le ski de fond l'hiver." },
@@ -86,7 +86,6 @@ const LivingAylmerPage = () => (
         { label: "Réserver une consultation", href: "/consultation-acheteur/" },
         { label: "Voir le quartier", href: "/aylmer/", variant: "outline" },
       ]}
-      trustLine="Je vous donne les options, vous décidez."
     />
   
     <StickyGuideBanner guideType="buyer_guide" label="Guide acheteur gratuit, recevez-le par courriel" />

@@ -83,10 +83,13 @@ function htmlOptimizePlugin() {
             ? `var bd=document.createElement('link');bd.rel='preload';bd.as='image';bd.type='image/avif';bd.media='(min-width: 768px)';bd.href='/${heroBgDesktopAvifKey}';bd.setAttribute('fetchpriority','high');document.head.appendChild(bd);`
             : "";
           const conditionalPreload = `<script>(function(){var p=location.pathname;if(p==='/'||p==='/en'||p==='/en/'||p==='/outaouais'||p==='/en/outaouais'){${portraitLink}${portraitMobileLink}${bgMobileLink}${bgDesktopLink}}})();</script>`;
-          html = html.replace(
-            "<meta charset",
-            `${conditionalPreload}\n    <meta charset`
-          );
+          // Après la balise viewport : avant elle, un téléphone évalue les
+          // media queries sur la largeur par défaut de 980 px et précharge
+          // aussi les images d'ordinateur.
+          const viewportTag = html.match(/<meta name="viewport"[^>]*>/);
+          html = viewportTag
+            ? html.replace(viewportTag[0], () => `${viewportTag[0]}\n    ${conditionalPreload}`)
+            : html.replace("<meta charset", `${conditionalPreload}\n    <meta charset`);
         }
 
         // 2) Make CSS non-render-blocking: preload + async swap

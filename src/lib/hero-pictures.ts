@@ -135,9 +135,9 @@ import HeroVendreGatineauWebp from "@/assets/hero-vendre-louveteaux.webp?w=768;1
 import HomeInteriorUrl from "@/assets/home-interior.webp";
 import HomeInteriorAvif from "@/assets/home-interior.webp?w=768;1280;1920;2560&format=avif&quality=60&as=srcset";
 import HomeInteriorWebp from "@/assets/home-interior.webp?w=768;1280;1920;2560&format=webp&quality=82&as=srcset";
-import PlateauAylmerLifestyleUrl from "@/assets/plateau-aylmer-lifestyle.webp";
-import PlateauAylmerLifestyleAvif from "@/assets/plateau-aylmer-lifestyle.webp?w=768;1280;1920;2560&format=avif&quality=60&as=srcset";
-import PlateauAylmerLifestyleWebp from "@/assets/plateau-aylmer-lifestyle.webp?w=768;1280;1920;2560&format=webp&quality=82&as=srcset";
+import HeroVivreAylmerPlageUrl from "@/assets/hero-vivre-aylmer-plage.webp";
+import HeroVivreAylmerPlageAvif from "@/assets/hero-vivre-aylmer-plage.webp?w=768;1280;1920;2560&format=avif&quality=60&as=srcset";
+import HeroVivreAylmerPlageWebp from "@/assets/hero-vivre-aylmer-plage.webp?w=768;1280;1920;2560&format=webp&quality=82&as=srcset";
 
 import HeroCoteDazurUrl from "@/assets/hero-cote-dazur.webp";
 import HeroCoteDazurAvif from "@/assets/hero-cote-dazur.webp?w=768;1280;1920;2560&format=avif&quality=75&as=srcset";
@@ -211,7 +211,7 @@ export const HERO_PICTURES: Record<string, HeroPicture> = {
   [HeroTestimonialsUrl]: { avif: HeroTestimonialsAvif, webp: HeroTestimonialsWebp, sizes: SHARP_SIZES },
   [HeroVendreGatineauUrl]: { avif: HeroVendreGatineauAvif, webp: HeroVendreGatineauWebp, sizes: SHARP_SIZES, position: "40% 45%" },
   [HomeInteriorUrl]: { avif: HomeInteriorAvif, webp: HomeInteriorWebp, sizes: SHARP_SIZES },
-  [PlateauAylmerLifestyleUrl]: { avif: PlateauAylmerLifestyleAvif, webp: PlateauAylmerLifestyleWebp, sizes: SHARP_SIZES },
+  [HeroVivreAylmerPlageUrl]: { avif: HeroVivreAylmerPlageAvif, webp: HeroVivreAylmerPlageWebp, sizes: SHARP_SIZES },
   [HeroCoteDazurUrl]: { avif: HeroCoteDazurAvif, webp: HeroCoteDazurWebp, sizes: SHARP_SIZES, lightVeil: true },
   [HeroLimbourUrl]: { avif: HeroLimbourAvif, webp: HeroLimbourWebp, sizes: SHARP_SIZES },
   [HeroMassonAngersGenUrl]: { avif: HeroMassonAngersGenAvif, webp: HeroMassonAngersGenWebp, sizes: SHARP_SIZES },

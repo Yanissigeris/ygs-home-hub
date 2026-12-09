@@ -76,7 +76,7 @@ const BuyerPageEn = () => (
     <FunnelNextStep overline="Next step" title="Where to start?" subtitle="Choose the step that fits your situation." steps={nextSteps} />
     <FAQSection items={faq} />
 
-    <CTASection dark title="Let's talk about your buying project" text="Budget and neighbourhoods: we sort it all out before the first showings." buttons={[{ label: "Book my consultation", href: "/en/buyer-consultation/" }, { label: "Compare neighbourhoods", href: "/en/neighborhoods/", variant: "outline" }]} trustLine="I give you the numbers and the options. You decide." />
+    <CTASection dark title="Let's talk about your buying project" text="Budget and neighbourhoods: we sort it all out before the first showings." buttons={[{ label: "Book my consultation", href: "/en/buyer-consultation/" }, { label: "Compare neighbourhoods", href: "/en/neighborhoods/", variant: "outline" }]} />
   </>
 );
 

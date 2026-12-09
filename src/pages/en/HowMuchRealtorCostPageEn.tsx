@@ -119,7 +119,6 @@ const HowMuchRealtorCostPageEn = () => (
         { label: "Free Home Valuation", href: "/en/home-valuation/" },
         { label: "Talk to Yanis", href: "/en/contact/", variant: "outline" },
       ]}
-      trustLine="Clear answers, no commitment."
     />
   </>
 );

@@ -60,7 +60,7 @@ const RelocationPageEn = () => (
     <GuideInlineCTA lang="en" guideType="relocation_guide" headline="Free Relocation Guide" text="What you need to know to settle in Gatineau: neighbourhoods, prices, process and schools." ctaLabel="Get the guide" />
     <FAQSection items={faq} />
 
-    <CTASection dark title="Let's talk about your relocation" text="We clarify your budget and the areas to target during a first call, no commitment." buttons={[{ label: "Talk to Yanis", href: "/en/contact/" }, { label: "Relocation Guide", href: "/en/relocation-guide/", variant: "outline" }]} trustLine="I give you the numbers and the options. You decide." />
+    <CTASection dark title="Let's talk about your relocation" text="We clarify your budget and the areas to target during a first call, no commitment." buttons={[{ label: "Talk to Yanis", href: "/en/contact/" }, { label: "Relocation Guide", href: "/en/relocation-guide/", variant: "outline" }]} />
     <StickyGuideBanner lang="en" guideType="relocation_guide" label="Free Relocation Guide, get it by email" />
   </>
 );

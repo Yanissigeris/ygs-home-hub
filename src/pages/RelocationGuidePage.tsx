@@ -107,7 +107,6 @@ const RelocationGuidePage = () => (
         { label: "Parler à Yanis", href: "/contact-yanis/" },
         { label: "Voir les secteurs", href: "/quartiers-a-considerer-a-gatineau/", variant: "outline" },
       ]}
-      trustLine="Je vous donne les chiffres et les options, vous décidez."
     />
   </>
 );

@@ -42,12 +42,12 @@ const InstagramGrid = () => {
               <circle cx="12" cy="12" r="5" />
               <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none" />
             </svg>
-            <span className="text-[.85rem] font-semibold" style={{ color: "rgba(255,255,255,.7)" }}>@{HANDLE}</span>
+            <span className="text-[0.875rem] font-semibold" style={{ color: "rgba(255,255,255,.7)" }}>@{HANDLE}</span>
             <a
               href={PROFILE_URL}
               target="_blank"
               rel="me noopener"
-              className="ml-4 inline-flex items-center gap-1.5 px-5 py-2 text-[.78rem] font-semibold tracking-[.04em] rounded-none transition-[opacity,transform] duration-200 hover:opacity-90 hover:-translate-y-px"
+              className="ml-4 inline-flex items-center gap-1.5 px-5 py-2 text-[0.8125rem] font-semibold tracking-[.04em] rounded-none transition-[opacity,transform] duration-200 hover:opacity-90 hover:-translate-y-px"
               style={{ background: "transparent", border: "1.5px solid var(--gold-bright)", color: "var(--gold-bright)" }}
               aria-label={lang === "en" ? "Follow on Instagram" : "Suivre sur Instagram"}
             >

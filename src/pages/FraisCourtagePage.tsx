@@ -128,7 +128,6 @@ const FraisCourtagePage = () => (
         { label: "Évaluation gratuite", href: "/evaluation-gratuite-gatineau/" },
         { label: "Parler à Yanis", href: "/contact-yanis/", variant: "outline" },
       ]}
-      trustLine="Clarté et transparence, dès le premier appel."
     />
   </>
 );

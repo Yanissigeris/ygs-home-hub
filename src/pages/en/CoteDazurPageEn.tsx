@@ -1,6 +1,7 @@
 import NeighborhoodTemplate from "@/components/NeighborhoodTemplate";
 import { Users, Home, MapPin, Coffee } from "lucide-react";
 import heroImg from "@/assets/hero-cote-dazur.webp";
+import lifestyleImg from "@/assets/hero-cote-dazur.webp?w=1400&format=webp&quality=82&as=url";
 
 const CoteDazurPageEn = () => (
   <NeighborhoodTemplate
@@ -11,7 +12,7 @@ const CoteDazurPageEn = () => (
     jsonLd={{ name: "Côte-d'Azur", description: "Real estate broker in Côte-d'Azur, Gatineau. Mature family neighbourhood, mid-range to high-end homes.", lat: 45.4855, lng: -75.7290, url: "/en/cote-dazur/" }}
     hero={{ overline: "Neighbourhood Guide · Côte-d'Azur", title: "Buy, Sell or Live in Côte-d'Azur", subtitle: "Mature family neighbourhood in the Gatineau sector, around Parc Saint-Exupéry. Tree-lined streets and spacious homes.", image: heroImg }}
     trustSpecialty="Côte-d'Azur specialist"
-    lifestyle={{ image: heroImg, imageAlt: "Côte-d'Azur neighbourhood, Gatineau", title: "Why Côte-d'Azur is appreciated", subtitle: "Côte-d'Azur is a neighbourhood of choice for Gatineau residents. Families love it for its greenery and tall mature trees. Homes range from mid-range to high-end, and many are remarkably large." }}
+    lifestyle={{ image: lifestyleImg, imageAlt: "Côte-d'Azur neighbourhood, Gatineau", title: "Why Côte-d'Azur is appreciated", subtitle: "Côte-d'Azur is a neighbourhood of choice for Gatineau residents. Families love it for its greenery and tall mature trees. Homes range from mid-range to high-end, and many are remarkably large." }}
     reasons={[
       "Established residential neighbourhood with mature trees and peaceful streets",
       "Mid-range to high-end homes, many of them remarkably large",

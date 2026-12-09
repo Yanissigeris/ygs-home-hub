@@ -172,7 +172,7 @@ const GuideRequestForm = ({
             </p>
             <div className="mt-6 space-y-2.5">
               {t.bullets.map((b) => (
-                <div key={b.text} className="flex items-center gap-2.5 text-[0.85rem] text-muted-foreground/80">
+                <div key={b.text} className="flex items-center gap-2.5 text-[0.875rem] text-muted-foreground/80">
                   <b.icon size={15} className="text-[var(--ink-soft)] shrink-0" aria-hidden="true" />
                   <span>{b.text}</span>
                 </div>

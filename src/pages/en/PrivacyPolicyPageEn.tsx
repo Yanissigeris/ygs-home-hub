@@ -26,10 +26,10 @@ const PrivacyPolicyPageEn = () => (
         <h1 className="font-serif" style={{ fontSize: "clamp(1.8rem, 4vw, 2.6rem)", fontWeight: 600, color: "var(--ink)", marginBottom: ".5rem" }}>
           Privacy Policy
         </h1>
-        <p style={{ fontSize: ".85rem", color: "hsl(var(--muted-foreground))" }} className="mb-4">Last updated: November 2026</p>
+        <p style={{ fontSize: "0.875rem", color: "hsl(var(--muted-foreground))" }} className="mb-4">Last updated: November 2026</p>
         <div style={{ width: 48, height: 2, background: "var(--ink)", marginBottom: "2.5rem" }} />
 
-        <div style={{ fontSize: ".95rem", lineHeight: 1.9, color: "var(--ink)" }} className="space-y-0">
+        <div style={{ fontSize: "0.9375rem", lineHeight: 1.9, color: "var(--ink)" }} className="space-y-0">
           <Section title="1. Data Controller">
             <p><strong>Yanis Gauthier-Sigeris</strong><br />YANIS GAUTHIER-SIGERIS INC.<br />Residential Real Estate Broker<br />819-210-3044<br />yanis@martywaite.com</p>
           </Section>

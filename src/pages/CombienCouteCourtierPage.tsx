@@ -119,7 +119,6 @@ const CombienCouteCourtierPage = () => (
         { label: "Évaluation gratuite", href: "/evaluation-gratuite-gatineau/" },
         { label: "Parler à Yanis", href: "/contact-yanis/", variant: "outline" },
       ]}
-      trustLine="Réponses claires, sans engagement."
     />
   </>
 );

@@ -12,7 +12,7 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { Lock, Send, Loader2, Star } from "lucide-react";
 import { cn } from "@/lib/utils";
-import yanisPhoto from "@/assets/yanis-hero-cutout.webp";
+import yanisPhoto from "@/assets/yanis-hero-cutout.webp?w=224&format=webp&quality=82&as=url";
 
 // Défini hors du formulaire : un composant créé dans le rendu serait remonté
 // à chaque frappe, et son animation d'entrée rejouerait sans arrêt.
@@ -291,7 +291,7 @@ const ValuationForm = ({
 
   // Glass variant input classes
   const glassInput =
-    "mt-1 bg-white/[0.08] border-white/[0.18] text-primary-foreground placeholder:text-primary-foreground/50 focus-visible:ring-accent/30 focus-visible:border-accent/40 h-11";
+    "mt-1 bg-white/[0.08] border-white/[0.18] text-primary-foreground placeholder:text-primary-foreground/50 focus-visible:ring-accent focus-visible:border-accent h-11";
   const glassLabel = "text-primary-foreground text-[0.8125rem]";
   const errClass = cn(
     "mt-1 text-[0.75rem] leading-snug",

@@ -118,7 +118,7 @@ const StickyMobileCTA = ({ forceIntent }: { forceIntent?: AvatarIntent } = {}) =
             background: "var(--action)",
             borderRadius: 999,
             padding: ".85rem 1rem",
-            fontSize: ".85rem",
+            fontSize: "0.875rem",
             fontWeight: 600,
             minHeight: "48px",
           }}
@@ -139,7 +139,7 @@ const StickyMobileCTA = ({ forceIntent }: { forceIntent?: AvatarIntent } = {}) =
             color: "rgba(255,255,255,.85)",
             borderRadius: 999,
             padding: ".85rem .75rem",
-            fontSize: ".82rem",
+            fontSize: "0.8125rem",
             minHeight: "48px",
             fontWeight: 500,
           }}

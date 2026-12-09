@@ -210,7 +210,6 @@ const BuckinghamPageEn = () => (
         { label: "Free Home Valuation →", href: "/en/home-valuation/" },
         { label: "Book a consultation →", href: "/en/buyer-consultation/", variant: "outline" },
       ]}
-      trustLine="I give you the numbers and the options, you decide."
     />
 
     <StickyGuideBanner lang="en" guideType="buyer_guide" label="Free Buyer Guide, get it by email" />

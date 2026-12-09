@@ -59,7 +59,7 @@ const TestimonialsPage = () => (
     {/* Google review link */}
     <section className="section-padding pt-0" style={{ background: lastCategoryBg }}>
       <div className="section-container text-center">
-        <a href="https://maps.app.goo.gl/BkkH6Zrw7Yj3XdpA9" target="_blank" rel="noopener noreferrer" className="text-[.78rem] transition-colors" style={{ color: "hsl(var(--muted-foreground))" }} onMouseEnter={(e) => e.currentTarget.style.color = "var(--gold)"} onMouseLeave={(e) => e.currentTarget.style.color = "hsl(var(--muted-foreground))"}>
+        <a href="https://maps.app.goo.gl/BkkH6Zrw7Yj3XdpA9" target="_blank" rel="noopener noreferrer" className="text-[0.8125rem] transition-colors" style={{ color: "hsl(var(--muted-foreground))" }} onMouseEnter={(e) => e.currentTarget.style.color = "var(--gold)"} onMouseLeave={(e) => e.currentTarget.style.color = "hsl(var(--muted-foreground))"}>
           Laisser un avis Google →
         </a>
       </div>
@@ -74,7 +74,6 @@ const TestimonialsPage = () => (
         { label: "Parler à Yanis", href: "/contact-yanis" },
         { label: "Évaluation gratuite", href: "/evaluation-gratuite-gatineau", variant: "outline" },
       ]}
-      trustLine="Je vous donne les chiffres et les options, vous décidez."
     />
   </>
 );

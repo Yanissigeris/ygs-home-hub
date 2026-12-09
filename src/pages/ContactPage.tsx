@@ -30,7 +30,7 @@ import {
 } from "@/components/ui/select";
 import { MapPin, Phone, Mail, Award, Clock, Heart, Home, TrendingUp, Users } from "lucide-react";
 import yanisPhoto from "@/assets/yanis-photo.webp";
-import logoYgsVertical from "@/assets/logo-ygs-vertical-blue.webp";
+import logoYgsVertical from "@/assets/logo-ygs-vertical-blue.webp?w=400&format=webp&as=url";
 
 const services = [
   { icon: Home, title: "Vente résidentielle", text: "Stratégie, positionnement prix et mise en marché", href: "/vendre-ma-maison-gatineau/" },
@@ -181,17 +181,17 @@ const ContactPage = () => {
             <div className="grid gap-5 sm:grid-cols-2">
               <div>
                 <Label htmlFor="nom">Nom</Label>
-                <Input id="nom" name="nom" className="mt-1.5" required />
+                <Input id="nom" name="nom" className="mt-1.5" required autoComplete="name" />
               </div>
               <div>
                 <Label htmlFor="courriel">Courriel</Label>
-                <Input id="courriel" name="courriel" type="email" className="mt-1.5" required aria-describedby="courriel-help" />
+                <Input id="courriel" name="courriel" type="email" className="mt-1.5" required autoComplete="email" aria-describedby="courriel-help" />
                 <p id="courriel-help" className="mt-1 text-[0.75rem] text-muted-foreground/80">Format : vous@exemple.com</p>
               </div>
             </div>
             <div>
               <Label htmlFor="tel">Téléphone</Label>
-              <Input id="tel" name="tel" type="tel" className="mt-1.5" aria-describedby="tel-help" />
+              <Input id="tel" name="tel" type="tel" className="mt-1.5" autoComplete="tel" aria-describedby="tel-help" />
               <p id="tel-help" className="mt-1 text-[0.75rem] text-muted-foreground/80">Optionnel, format : 819-000-0000</p>
             </div>
             <div>
@@ -251,7 +251,6 @@ const ContactPage = () => {
           { label: "Évaluation gratuite", href: "/evaluation-gratuite-gatineau" },
           { label: "Voir les services", href: "/vendre-ma-maison-gatineau", variant: "outline" },
         ]}
-        trustLine="Je vous donne les chiffres et les options, vous décidez."
       />
     </>
   );

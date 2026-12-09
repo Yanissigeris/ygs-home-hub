@@ -24,7 +24,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { MapPin, Phone, Mail, Award, Clock, Heart, Home, TrendingUp, Users } from "lucide-react";
 import heroImg from "@/assets/hero-contact.webp";
 import yanisPhoto from "@/assets/yanis-photo.webp";
-import logoYgsVertical from "@/assets/logo-ygs-vertical-blue.webp";
+import logoYgsVertical from "@/assets/logo-ygs-vertical-blue.webp?w=400&format=webp&as=url";
 
 const services = [
   { icon: Home, title: "Residential sales", text: "Strategy, price positioning and marketing", href: "/en/sell/" },
@@ -117,8 +117,8 @@ const ContactPageEn = () => {
         {submitted ? <SuccessMessage title="Thank you, message sent." text="I'll get back to you shortly." /> : (
           <form onSubmit={handleSubmit} className="mt-10 space-y-5">
             <div><Label htmlFor="objective">I want to…</Label><Select name="objective"><SelectTrigger id="objective" className="mt-1.5"><SelectValue placeholder="Select" /></SelectTrigger><SelectContent><SelectItem value="sell">Sell</SelectItem><SelectItem value="buy">Buy</SelectItem><SelectItem value="invest">Invest</SelectItem><SelectItem value="info">Get information</SelectItem></SelectContent></Select></div>
-            <div className="grid gap-5 sm:grid-cols-2"><div><Label htmlFor="name">Name</Label><Input id="name" name="name" className="mt-1.5" required /></div><div><Label htmlFor="email">Email</Label><Input id="email" name="email" type="email" className="mt-1.5" required aria-describedby="email-help" /><p id="email-help" className="mt-1 text-[0.75rem] text-muted-foreground/80">Format: you@example.com</p></div></div>
-            <div><Label htmlFor="phone">Phone</Label><Input id="phone" name="phone" type="tel" className="mt-1.5" aria-describedby="phone-help" /><p id="phone-help" className="mt-1 text-[0.75rem] text-muted-foreground/80">Optional, format: 819-000-0000</p></div>
+            <div className="grid gap-5 sm:grid-cols-2"><div><Label htmlFor="name">Name</Label><Input id="name" name="name" className="mt-1.5" required autoComplete="name" /></div><div><Label htmlFor="email">Email</Label><Input id="email" name="email" type="email" className="mt-1.5" required autoComplete="email" aria-describedby="email-help" /><p id="email-help" className="mt-1 text-[0.75rem] text-muted-foreground/80">Format: you@example.com</p></div></div>
+            <div><Label htmlFor="phone">Phone</Label><Input id="phone" name="phone" type="tel" className="mt-1.5" autoComplete="tel" aria-describedby="phone-help" /><p id="phone-help" className="mt-1 text-[0.75rem] text-muted-foreground/80">Optional, format: 819-000-0000</p></div>
             <div><Label htmlFor="message">Message (optional)</Label><Textarea id="message" name="message" rows={4} className="mt-1.5" placeholder="Briefly describe your project…" aria-describedby="message-help" /><p id="message-help" className="mt-1 text-[0.75rem] text-muted-foreground/80">A few sentences are enough to point you in the right direction.</p></div>
             <Button type="submit" size="xl" className="w-full" disabled={submitting}>{submitting ? "Sending…" : "Send my request"}</Button>
             <p className="text-center text-[0.8125rem] text-muted-foreground/80">I give you the numbers and the options, you decide with full clarity.</p>
@@ -152,7 +152,7 @@ const ContactPageEn = () => {
         ]}
       />
 
-      <CTASection dark overline="First step" title="Start with the right first step" text="Valuation, buyer consultation or plex analysis, we start where you are." buttons={[{ label: "Free Home Valuation", href: "/en/home-valuation" }, { label: "See services", href: "/en/sell", variant: "outline" }]} trustLine="I give you the numbers and the options, you decide with full clarity." />
+      <CTASection dark overline="First step" title="Start with the right first step" text="Valuation, buyer consultation or plex analysis, we start where you are." buttons={[{ label: "Free Home Valuation", href: "/en/home-valuation" }, { label: "See services", href: "/en/sell", variant: "outline" }]} />
     </>
   );
 };

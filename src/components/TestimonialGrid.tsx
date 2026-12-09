@@ -244,7 +244,7 @@ const TestimonialGrid = React.forwardRef<HTMLElement, TestimonialGridProps>(
 
           {reviewsPageHref && reviewsPageLabel && (
             <div className="mt-6 text-center">
-              <Link to={reviewsPageHref} className="inline-block transition-colors" style={{ fontSize: ".82rem", fontWeight: 500, color: "hsl(var(--muted-foreground))", borderBottom: "1px solid hsl(var(--border))", paddingBottom: 2, minHeight: 44, lineHeight: "44px" }}>
+              <Link to={reviewsPageHref} className="inline-block transition-colors" style={{ fontSize: "0.8125rem", fontWeight: 500, color: "hsl(var(--muted-foreground))", borderBottom: "1px solid hsl(var(--border))", paddingBottom: 2, minHeight: 44, lineHeight: "44px" }}>
                 {reviewsPageLabel} →
               </Link>
             </div>

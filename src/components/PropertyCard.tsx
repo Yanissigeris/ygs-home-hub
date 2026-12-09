@@ -97,7 +97,7 @@ const PropertyCard = ({ property }: PropertyCardProps) => {
           className={isRent ? "block w-fit bg-[var(--ink)] text-[#F7F4EE] px-2 py-0.5 rounded-sm" : "block py-0.5"}
           style={{
             fontFamily: "var(--sans)",
-            fontSize: "12.5px",
+            fontSize: "13px",
             fontWeight: 600,
             color: isRent ? "#F7F4EE" : "#4A5475",
             marginBottom: ".5rem",

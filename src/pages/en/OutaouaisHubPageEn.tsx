@@ -179,7 +179,6 @@ const OutaouaisHubPageEn = () => (
         { label: "Free Home Valuation", href: "/en/home-valuation/" },
         { label: "Book a Consultation", href: "/en/contact/", variant: "outline" },
       ]}
-      trustLine="I give you the numbers and options, you decide."
     />
   </div>
 );

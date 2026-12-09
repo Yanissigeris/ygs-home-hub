@@ -99,7 +99,6 @@ const MilitaryGuidePage = () => (
         { label: "Parler à Yanis", href: "/contact-yanis/" },
         { label: "Évaluation gratuite", href: "/evaluation-gratuite-gatineau/", variant: "outline" },
       ]}
-      trustLine="Je m'adapte à votre rythme. Vous décidez quand vous êtes prêt."
     />
   
     <StickyGuideBanner guideType="relocation_guide" label="Guide relocalisation militaire gratuit, recevez-le par courriel" />

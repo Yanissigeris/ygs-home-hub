@@ -49,7 +49,7 @@ const FAQPageEn = () => (
     <FAQSection title="Plex Investment" items={plexFaq} />
     <FAQSection title="Military and Relocation" items={militaryFaq} background="alt" />
     <LinkedCardGrid overline="Resources" title="Guides and Tools" items={resources} columns={3} background="white" />
-    <CTASection dark title="Have a specific question?" text="Contact me directly, I'll give you a clear and personalized answer." buttons={[{ label: "Talk to Yanis", href: "/en/contact/" }, { label: "Free Home Valuation", href: "/en/home-valuation/", variant: "outline" }]} trustLine="I give you the options, you decide with full clarity." />
+    <CTASection dark title="Have a specific question?" text="Contact me directly, I'll give you a clear and personalized answer." buttons={[{ label: "Talk to Yanis", href: "/en/contact/" }, { label: "Free Home Valuation", href: "/en/home-valuation/", variant: "outline" }]} />
   </>
 );
 export default FAQPageEn;

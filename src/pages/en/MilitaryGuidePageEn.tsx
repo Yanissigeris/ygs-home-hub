@@ -66,7 +66,7 @@ const MilitaryGuidePageEn = () => (
 
     <RelatedPages overline="Also worth reading" title="Related pages for military members" pages={related} background="alt" />
 
-    <CTASection dark title="Let's plan your military relocation" text="Book a free call. We adapt the plan to your posting and your timeline." buttons={[{ label: "Talk to Yanis", href: "/en/contact/" }, { label: "Free Home Valuation", href: "/en/home-valuation/", variant: "outline" }]} trustLine="I adapt to your pace. You decide when you're ready." />
+    <CTASection dark title="Let's plan your military relocation" text="Book a free call. We adapt the plan to your posting and your timeline." buttons={[{ label: "Talk to Yanis", href: "/en/contact/" }, { label: "Free Home Valuation", href: "/en/home-valuation/", variant: "outline" }]} />
 
     <StickyGuideBanner lang="en" guideType="relocation_guide" label="Free Military Guide, get it by email" />
   </>

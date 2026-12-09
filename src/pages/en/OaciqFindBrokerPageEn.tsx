@@ -105,7 +105,6 @@ const OaciqFindBrokerPageEn = () => (
         { label: "Free Home Valuation", href: "/en/home-valuation/" },
         { label: "Talk to Yanis", href: "/en/contact/", variant: "outline" },
       ]}
-      trustLine="Valid OACIQ licence · Platinum Club · RE/MAX Hall of Fame"
     />
   </>
 );

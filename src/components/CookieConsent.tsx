@@ -134,7 +134,7 @@ const PreferencesModal = ({ open, onClose, onSave, lang }: {
           <div className="flex items-start justify-between gap-4">
             <div>
               <p className="text-[.875rem] font-semibold">{t.necessary}</p>
-              <p className="text-[.78rem] mt-1" style={{ color: "hsl(var(--muted-foreground))" }}>{t.necessaryDesc}</p>
+              <p className="text-[0.8125rem] mt-1" style={{ color: "hsl(var(--muted-foreground))" }}>{t.necessaryDesc}</p>
             </div>
             <div className="flex flex-col items-end gap-1">
               <Toggle checked disabled id="toggle-necessary" onChange={() => {}} />
@@ -146,7 +146,7 @@ const PreferencesModal = ({ open, onClose, onSave, lang }: {
           <div className="flex items-start justify-between gap-4">
             <div>
               <label htmlFor="toggle-analytics" className="text-[.875rem] font-semibold cursor-pointer">{t.analyticsLabel}</label>
-              <p className="text-[.78rem] mt-1" style={{ color: "hsl(var(--muted-foreground))" }}>{t.analyticsDesc}</p>
+              <p className="text-[0.8125rem] mt-1" style={{ color: "hsl(var(--muted-foreground))" }}>{t.analyticsDesc}</p>
             </div>
             <Toggle checked={analytics} onChange={setAnalytics} id="toggle-analytics" />
           </div>
@@ -155,7 +155,7 @@ const PreferencesModal = ({ open, onClose, onSave, lang }: {
           <div className="flex items-start justify-between gap-4">
             <div>
               <label htmlFor="toggle-marketing" className="text-[.875rem] font-semibold cursor-pointer">{t.marketingLabel}</label>
-              <p className="text-[.78rem] mt-1" style={{ color: "hsl(var(--muted-foreground))" }}>{t.marketingDesc}</p>
+              <p className="text-[0.8125rem] mt-1" style={{ color: "hsl(var(--muted-foreground))" }}>{t.marketingDesc}</p>
             </div>
             <Toggle checked={marketing} onChange={setMarketing} id="toggle-marketing" />
           </div>
@@ -163,7 +163,7 @@ const PreferencesModal = ({ open, onClose, onSave, lang }: {
 
         <button
           onClick={() => onSave({ analytics, marketing })}
-          className="mt-6 w-full rounded-full py-3 text-[.88rem] font-semibold text-white transition-opacity hover:opacity-90"
+          className="mt-6 w-full rounded-full py-3 text-[0.875rem] font-semibold text-white transition-opacity hover:opacity-90"
           style={{ background: "var(--ink)" }}
         >
           {t.save}
@@ -294,7 +294,9 @@ const CookieConsent = () => {
             /* Pas d'ombre propre : quand la barre d'action se pose dessus, les deux forment un seul panneau */
             boxShadow: "none",
             transform: visible ? "translateY(0)" : "translateY(100%)",
-            transition: "transform .35s cubic-bezier(.22,.61,.36,1)",
+            /* Fermé : retiré de l'ordre de tabulation et des lecteurs d'écran */
+            visibility: visible ? "visible" : "hidden",
+            transition: `transform .35s cubic-bezier(.22,.61,.36,1), visibility 0s linear ${visible ? "0s" : ".35s"}`,
           }}
         >
           <span style={{ flex: 1, lineHeight: 1.3, fontSize: "12px" }}>
@@ -365,7 +367,9 @@ const CookieConsent = () => {
             borderTop: "1px solid rgba(255,255,255,.12)",
             boxShadow: "0 -4px 30px rgba(0,0,0,.2)",
             transform: visible ? "translateY(0)" : "translateY(100%)",
-            transition: "transform .4s cubic-bezier(.22,.61,.36,1)",
+            /* Fermé : retiré de l'ordre de tabulation et des lecteurs d'écran */
+            visibility: visible ? "visible" : "hidden",
+            transition: `transform .4s cubic-bezier(.22,.61,.36,1), visibility 0s linear ${visible ? "0s" : ".4s"}`,
             paddingBottom: "calc(1.25rem + env(safe-area-inset-bottom, 0px))",
           }}
           role="dialog"
@@ -377,7 +381,7 @@ const CookieConsent = () => {
               <p className="flex items-center gap-2 font-serif text-[1rem] font-semibold text-white mb-1">
                 <Cookie size={18} strokeWidth={1.75} aria-hidden="true" /> {t.title}
               </p>
-              <p className="text-[.78rem] leading-[1.6]" style={{ color: "rgba(255,255,255,.6)" }}>
+              <p className="text-[0.8125rem] leading-[1.6]" style={{ color: "rgba(255,255,255,.6)" }}>
                 {t.body}{" "}
                 <Link to={t.privacyHref} className="underline transition-colors" style={{ color: "var(--gold-bright)", fontSize: ".75rem" }}>
                   {t.learnMore}
@@ -389,7 +393,7 @@ const CookieConsent = () => {
             <div className="flex flex-wrap gap-2 md:gap-3 shrink-0">
               <button
                 onClick={handleRefuse}
-                className="flex-1 md:flex-none rounded-full px-5 py-2.5 text-[.78rem] font-medium transition-colors"
+                className="flex-1 md:flex-none rounded-full px-5 py-2.5 text-[0.8125rem] font-medium transition-colors"
                 style={{ background: "transparent", border: "1px solid rgba(255,255,255,.25)", color: "rgba(255,255,255,.7)", minHeight: 44 }}
                 onMouseEnter={(e) => { e.currentTarget.style.borderColor = "rgba(255,255,255,.5)"; e.currentTarget.style.color = "#fff"; }}
                 onMouseLeave={(e) => { e.currentTarget.style.borderColor = "rgba(255,255,255,.25)"; e.currentTarget.style.color = "rgba(255,255,255,.7)"; }}
@@ -398,7 +402,7 @@ const CookieConsent = () => {
               </button>
               <button
                 onClick={() => setShowPrefs(true)}
-                className="flex-1 md:flex-none rounded-full px-5 py-2.5 text-[.78rem] font-medium transition-colors"
+                className="flex-1 md:flex-none rounded-full px-5 py-2.5 text-[0.8125rem] font-medium transition-colors"
                 style={{ background: "transparent", border: "1px solid rgba(255,255,255,.25)", color: "rgba(255,255,255,.7)", minHeight: 44 }}
                 onMouseEnter={(e) => { e.currentTarget.style.borderColor = "rgba(255,255,255,.5)"; e.currentTarget.style.color = "#fff"; }}
                 onMouseLeave={(e) => { e.currentTarget.style.borderColor = "rgba(255,255,255,.25)"; e.currentTarget.style.color = "rgba(255,255,255,.7)"; }}
@@ -407,7 +411,7 @@ const CookieConsent = () => {
               </button>
               <button
                 onClick={handleAccept}
-                className="flex-[2] md:flex-none rounded-full px-6 py-2.5 text-[.78rem] font-semibold text-[var(--on-action)] transition-opacity hover:opacity-90"
+                className="flex-[2] md:flex-none rounded-full px-6 py-2.5 text-[0.8125rem] font-semibold text-[var(--on-action)] transition-opacity hover:opacity-90"
                 style={{ background: "var(--action)", border: "none", minHeight: 44 }}
               >
                 {t.accept}

@@ -45,7 +45,7 @@ const LivingHullPageEn = () => (
     <FAQSection title="Questions about living in Hull" items={faq} />
     <RelatedPages overline="Also worth reading" title="Also read" pages={related} background="alt" />
     <GuideInlineCTA tone="light" lang="en" guideType="investor_guide" headline="Free Investor Guide: plex in Hull" text="Returns, taxes and strategy, everything in a guide sent to your email." ctaLabel="Get the Investor Guide" />
-    <CTASection dark title="Ready to discover Hull?" text="Let's talk about your criteria. I'll show you the options in the area that fit your needs." buttons={[{ label: "Book a consultation", href: "/en/buyer-consultation/" }, { label: "See the neighbourhood", href: "/en/hull/", variant: "outline" }]} trustLine="I give you the options, you decide with full clarity." />
+    <CTASection dark title="Ready to discover Hull?" text="Let's talk about your criteria. I'll show you the options in the area that fit your needs." buttons={[{ label: "Book a consultation", href: "/en/buyer-consultation/" }, { label: "See the neighbourhood", href: "/en/hull/", variant: "outline" }]} />
     <StickyGuideBanner lang="en" guideType="investor_guide" label="Free Investor Guide, get it by email" />
   </>
 );

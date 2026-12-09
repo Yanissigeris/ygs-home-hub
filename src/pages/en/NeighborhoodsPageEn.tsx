@@ -63,7 +63,7 @@ const NeighborhoodsPageEn = () => (
     <LinkedCardGrid overline="Lifestyle" title="Neighbourhood lifestyle guides" items={lifestyleGuides} columns={3} background="alt" />
     <GuideInlineCTA lang="en" guideType="buyer_guide" headline="Free Buyer Guide: find the right neighbourhood" text="Everything you need to know to buy in Gatineau, process, budget and neighbourhoods." ctaLabel="Get the Buyer Guide" />
     <FAQSection title="Questions about neighbourhoods" items={faq} />
-    <CTASection dark title="Need help choosing?" text="Let's talk about your criteria, I'll suggest the neighbourhoods that fit your situation." buttons={[{ label: "Book a consultation", href: "/en/buyer-consultation/" }, { label: "Free Home Valuation", href: "/en/home-valuation/", variant: "outline" }]} trustLine="I give you the options, you decide with full clarity." />
+    <CTASection dark title="Need help choosing?" text="Let's talk about your criteria, I'll suggest the neighbourhoods that fit your situation." buttons={[{ label: "Book a consultation", href: "/en/buyer-consultation/" }, { label: "Free Home Valuation", href: "/en/home-valuation/", variant: "outline" }]} />
     <StickyGuideBanner lang="en" guideType="buyer_guide" label="Free Buyer Guide, get it by email" />
   </>
 );

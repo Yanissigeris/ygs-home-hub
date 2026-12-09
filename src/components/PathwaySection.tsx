@@ -150,7 +150,7 @@ const PathwaySection = React.forwardRef<HTMLElement, PathwaySectionProps>(
           borderRadius: 999,
           background: "var(--action)",
           color: "var(--on-action)",
-          fontSize: ".95rem",
+          fontSize: "0.9375rem",
           fontWeight: 600,
         }}
       >
@@ -204,7 +204,7 @@ const PathwaySection = React.forwardRef<HTMLElement, PathwaySectionProps>(
                 <h3 style={{ ...display, color: "var(--cream)", fontSize: "clamp(1.85rem, 2.9vw, 2.6rem)", lineHeight: 1.02, letterSpacing: "-0.04em", maxWidth: 440 }}>
                   {sell.title}
                 </h3>
-                <p className="mt-5" style={{ fontSize: "1.03rem", lineHeight: 1.6, color: "rgba(245,241,234,0.74)", maxWidth: 400 }}>
+                <p className="mt-5" style={{ fontSize: "1rem", lineHeight: 1.6, color: "rgba(245,241,234,0.74)", maxWidth: 400 }}>
                   {sell.text}
                 </p>
               </div>

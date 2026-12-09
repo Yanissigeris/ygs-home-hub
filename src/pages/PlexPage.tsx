@@ -174,7 +174,6 @@ const PlexPage = () => (
         { label: "Analyse plex gratuite", href: "/analyse-plex-gatineau/" },
         { label: "Évaluation gratuite", href: "/evaluation-gratuite-gatineau/", variant: "outline" },
       ]}
-      trustLine="Je vous donne les chiffres et les options, vous décidez."
     />
   </>
 );

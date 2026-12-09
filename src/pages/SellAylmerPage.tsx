@@ -105,7 +105,6 @@ const SellAylmerPage = () => (
         { label: "Évaluation gratuite", href: "/evaluation-maison-aylmer/" },
         { label: "Parler à Yanis", href: "/contact-yanis/", variant: "outline" },
       ]}
-      trustLine="Gratuit et sans engagement."
     />
   </>
 );

@@ -1,6 +1,7 @@
 import NeighborhoodTemplate from "@/components/NeighborhoodTemplate";
 import { Users, Home, TreePine, Mountain } from "lucide-react";
 import heroImg from "@/assets/hero-val-des-monts-gen.webp";
+import lifestyleImg from "@/assets/hero-val-des-monts-gen.webp?w=1400&format=webp&quality=82&as=url";
 
 const ValDesMontsPageEn = () => (
   <NeighborhoodTemplate
@@ -11,7 +12,7 @@ const ValDesMontsPageEn = () => (
     jsonLd={{ name: "Val-des-Monts", description: "Real estate broker in Val-des-Monts. Lakes, cottages and recreational properties.", lat: 45.5000, lng: -75.6500, url: "/en/val-des-monts/" }}
     hero={{ overline: "Neighbourhood Guide · Val-des-Monts", title: "Buy, Sell or Live in Val-des-Monts", subtitle: "Lakes, wooded lots and cottages in an Outaouais cottage-country municipality. 125 lakes according to the municipality, and Perkins village about 30 km from downtown Ottawa by road.", image: heroImg }}
     trustSpecialty="Val-des-Monts specialist"
-    lifestyle={{ image: heroImg, imageAlt: "Lake in Val-des-Monts", title: "Why buyers choose Val-des-Monts", subtitle: "To me, Val-des-Monts is the place to live close to services while still feeling away from it all. There are several beautiful lakes, and cottages in every range, from a small, simple cottage to a large high-end one. Around the lakes it's a small community, and people really value it. You'll also meet quite a few owners from Ontario." }}
+    lifestyle={{ image: lifestyleImg, imageAlt: "Lake in Val-des-Monts", title: "Why buyers choose Val-des-Monts", subtitle: "To me, Val-des-Monts is the place to live close to services while still feeling away from it all. There are several beautiful lakes, and cottages in every range, from a small, simple cottage to a large high-end one. Around the lakes it's a small community, and people really value it. You'll also meet quite a few owners from Ontario." }}
     reasons={[
       "125 lakes according to the municipality, many properties with private lake access",
       "Median single-family price of $530,000 in Q3 2026 in QPAREB's Gatineau periphery area, which includes Val-des-Monts",

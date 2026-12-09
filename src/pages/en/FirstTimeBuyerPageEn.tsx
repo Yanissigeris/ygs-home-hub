@@ -68,7 +68,7 @@ const FirstTimeBuyerPageEn = () => (
 
     <FAQSection items={faq} />
 
-    <CTASection dark title="Ready to take the first step?" text="Book a free consultation. We clarify your budget and the next steps." buttons={[{ label: "Book a consultation", href: "/en/buyer-consultation/" }, { label: "Compare neighbourhoods", href: "/en/neighborhoods/", variant: "outline" }]} trustLine="I work at your pace. You decide when you're ready." />
+    <CTASection dark title="Ready to take the first step?" text="Book a free consultation. We clarify your budget and the next steps." buttons={[{ label: "Book a consultation", href: "/en/buyer-consultation/" }, { label: "Compare neighbourhoods", href: "/en/neighborhoods/", variant: "outline" }]} />
 
     <StickyGuideBanner lang="en" guideType="buyer_guide" label="Free Buyer Guide, get it by email" />
   </>
