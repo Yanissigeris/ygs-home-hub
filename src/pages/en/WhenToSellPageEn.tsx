@@ -10,7 +10,7 @@ import InlineCTA from "@/components/InlineCTA";
 import GuideInlineCTA from "@/components/GuideInlineCTA";
 import StickyGuideBanner from "@/components/StickyGuideBanner";
 import { Clock, TrendingUp, Home, AlertTriangle, Award, Shield } from "lucide-react";
-import heroImg from "@/assets/home-interior.webp";
+import heroImg from "@/assets/hero-quand-vendre-interieur.webp";
 
 const factors = [
   { icon: TrendingUp, title: "The local market", text: "Market conditions in Gatineau vary by neighbourhood and season." },

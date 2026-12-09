@@ -132,9 +132,9 @@ import HeroTestimonialsWebp from "@/assets/hero-testimonials.webp?w=768;1280;192
 import HeroVendreGatineauUrl from "@/assets/hero-vendre-louveteaux.webp";
 import HeroVendreGatineauAvif from "@/assets/hero-vendre-louveteaux.webp?w=768;1280;1920;2560&format=avif&quality=75&as=srcset";
 import HeroVendreGatineauWebp from "@/assets/hero-vendre-louveteaux.webp?w=768;1280;1920;2560&format=webp&quality=90&as=srcset";
-import HomeInteriorUrl from "@/assets/home-interior.webp";
-import HomeInteriorAvif from "@/assets/home-interior.webp?w=768;1280;1920;2560&format=avif&quality=60&as=srcset";
-import HomeInteriorWebp from "@/assets/home-interior.webp?w=768;1280;1920;2560&format=webp&quality=82&as=srcset";
+import HeroQuandVendreInterieurUrl from "@/assets/hero-quand-vendre-interieur.webp";
+import HeroQuandVendreInterieurAvif from "@/assets/hero-quand-vendre-interieur.webp?w=768;1280;1920;2560&format=avif&quality=60&as=srcset";
+import HeroQuandVendreInterieurWebp from "@/assets/hero-quand-vendre-interieur.webp?w=768;1280;1920;2560&format=webp&quality=82&as=srcset";
 import HeroVivreAylmerPlageUrl from "@/assets/hero-vivre-aylmer-plage.webp";
 import HeroVivreAylmerPlageAvif from "@/assets/hero-vivre-aylmer-plage.webp?w=768;1280;1920;2560&format=avif&quality=60&as=srcset";
 import HeroVivreAylmerPlageWebp from "@/assets/hero-vivre-aylmer-plage.webp?w=768;1280;1920;2560&format=webp&quality=82&as=srcset";
@@ -145,9 +145,9 @@ import HeroCoteDazurWebp from "@/assets/hero-cote-dazur.webp?w=768;1280;1920;256
 import HeroLimbourUrl from "@/assets/hero-limbour.webp";
 import HeroLimbourAvif from "@/assets/hero-limbour.webp?w=768;1280;1920;2560&format=avif&quality=60&as=srcset";
 import HeroLimbourWebp from "@/assets/hero-limbour.webp?w=768;1280;1920;2560&format=webp&quality=82&as=srcset";
-import HeroMassonAngersGenUrl from "@/assets/hero-masson-angers-gen.webp";
-import HeroMassonAngersGenAvif from "@/assets/hero-masson-angers-gen.webp?w=768;1280;1920;2560&format=avif&quality=60&as=srcset";
-import HeroMassonAngersGenWebp from "@/assets/hero-masson-angers-gen.webp?w=768;1280;1920;2560&format=webp&quality=82&as=srcset";
+import HeroMassonAngersLievreUrl from "@/assets/hero-masson-angers-lievre.webp";
+import HeroMassonAngersLievreAvif from "@/assets/hero-masson-angers-lievre.webp?w=768;1280;1920;2560&format=avif&quality=60&as=srcset";
+import HeroMassonAngersLievreWebp from "@/assets/hero-masson-angers-lievre.webp?w=768;1280;1920;2560&format=webp&quality=82&as=srcset";
 import HeroOutaouaisGenUrl from "@/assets/hero-outaouais-photo.webp";
 import HeroOutaouaisGenAvif from "@/assets/hero-outaouais-photo.webp?w=768;1280;1920;2560&format=avif&quality=75&as=srcset";
 import HeroOutaouaisGenWebp from "@/assets/hero-outaouais-photo.webp?w=768;1280;1920;2560&format=webp&quality=90&as=srcset";
@@ -210,11 +210,11 @@ export const HERO_PICTURES: Record<string, HeroPicture> = {
   [HeroSellerUrl]: { avif: HeroSellerAvif, webp: HeroSellerWebp, sizes: SHARP_SIZES },
   [HeroTestimonialsUrl]: { avif: HeroTestimonialsAvif, webp: HeroTestimonialsWebp, sizes: SHARP_SIZES },
   [HeroVendreGatineauUrl]: { avif: HeroVendreGatineauAvif, webp: HeroVendreGatineauWebp, sizes: SHARP_SIZES, position: "40% 45%" },
-  [HomeInteriorUrl]: { avif: HomeInteriorAvif, webp: HomeInteriorWebp, sizes: SHARP_SIZES },
+  [HeroQuandVendreInterieurUrl]: { avif: HeroQuandVendreInterieurAvif, webp: HeroQuandVendreInterieurWebp, sizes: SHARP_SIZES },
   [HeroVivreAylmerPlageUrl]: { avif: HeroVivreAylmerPlageAvif, webp: HeroVivreAylmerPlageWebp, sizes: SHARP_SIZES },
   [HeroCoteDazurUrl]: { avif: HeroCoteDazurAvif, webp: HeroCoteDazurWebp, sizes: SHARP_SIZES, lightVeil: true },
   [HeroLimbourUrl]: { avif: HeroLimbourAvif, webp: HeroLimbourWebp, sizes: SHARP_SIZES },
-  [HeroMassonAngersGenUrl]: { avif: HeroMassonAngersGenAvif, webp: HeroMassonAngersGenWebp, sizes: SHARP_SIZES },
+  [HeroMassonAngersLievreUrl]: { avif: HeroMassonAngersLievreAvif, webp: HeroMassonAngersLievreWebp, sizes: SHARP_SIZES },
   [HeroOutaouaisGenUrl]: { avif: HeroOutaouaisGenAvif, webp: HeroOutaouaisGenWebp, sizes: SHARP_SIZES },
   [HeroValDesMontsGenUrl]: { avif: HeroValDesMontsGenAvif, webp: HeroValDesMontsGenWebp, sizes: SHARP_SIZES },
 };

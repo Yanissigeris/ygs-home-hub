@@ -10,7 +10,7 @@ import SectionHeading from "@/components/SectionHeading";
 import CardGrid from "@/components/CardGrid";
 import InlineCTA from "@/components/InlineCTA";
 import { Clock, TrendingUp, Home, AlertTriangle, Award, Shield } from "lucide-react";
-import heroImg from "@/assets/home-interior.webp";
+import heroImg from "@/assets/hero-quand-vendre-interieur.webp";
 
 const factors = [
   { icon: TrendingUp, title: "Le marché local", text: "Les conditions du marché à Gatineau varient d'un secteur à l'autre et d'une saison à l'autre." },
