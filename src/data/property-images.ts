@@ -14,7 +14,6 @@ import p21600052 from "@/assets/property-21600052.webp?w=400;440;560;640;760;900
 import p19326119 from "@/assets/property-19326119.webp?w=400;440;560;640;760;900&format=avif;webp&as=picture";
 import p16828271 from "@/assets/property-16828271.webp?w=400;440;560;640;760;900&format=avif;webp&as=picture";
 import p22872864 from "@/assets/property-22872864.webp?w=400;440;560;640;760;900&format=avif;webp&as=picture";
-import p18249217 from "@/assets/property-18249217.webp?w=400;440;560;640;760;900&format=avif;webp&as=picture";
 // Photo source 640×480 (terrain) — paliers limités à la résolution native.
 import p22864394 from "@/assets/property-22864394.webp?w=400;440;560;640;760;900&format=avif;webp&as=picture";
 import p14821222 from "@/assets/property-14821222.webp?w=400;440;560;640;760;900&format=avif;webp&as=picture";
@@ -56,7 +55,6 @@ export const propertyImages: Record<string, PropertyImageSet> = {
   "19326119": toSet(p19326119 as PictureImport),
   "16828271": toSet(p16828271 as PictureImport),
   "21358006": toSet(p22872864 as PictureImport),
-  "18249217": toSet(p18249217 as PictureImport),
   "15191323": toSet(p22864394 as PictureImport),
   "14821222": toSet(p14821222 as PictureImport),
   "18600312": toSet(p18600312 as PictureImport),
