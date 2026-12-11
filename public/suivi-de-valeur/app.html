@@ -363,7 +363,7 @@ main .who{margin:48px 0 64px}
       ePre:"Entrez votre prénom.",eNom:"Entrez votre nom.",eCou:"Entrez une adresse courriel valide.",eAdr:"Entrez l'adresse de la propriété.",eC1:"Cochez cette case pour que je puisse vous écrire.",
       fail:"L'envoi n'a pas fonctionné. Réessayez dans un instant ou appelez-moi au 819-210-3044.",
       dh:"Votre demande est bien reçue.",
-      dp:"Je vous réponds dans les plus brefs délais avec votre fourchette de valeur. Votre suivi part de cette analyse, et je vous envoie ensuite le lien de votre page privée.",
+      dp:"Si je vous ai déjà évalué, votre suivi part de cette évaluation. Sinon, je vous réponds dans les plus brefs délais avec votre fourchette de valeur. Dans les deux cas, je vous envoie ensuite le lien de votre page privée.",
       dr:"Votre demande",dt:"Si vous préférez qu'on en parle de vive voix, écrivez-moi ou appelez-moi.",tel:"Appeler",mail:"Écrire",
       legal:"Le Suivi de valeur part de mon analyse et suit le marché de votre secteur. Ce n'est pas une évaluation agréée.",
       id:"Yanis Gauthier-Sigeris, courtier immobilier résidentiel. RE/MAX Direct inc., agence immobilière."
@@ -401,7 +401,7 @@ main .who{margin:48px 0 64px}
       ePre:"Enter your first name.",eNom:"Enter your last name.",eCou:"Enter a valid email address.",eAdr:"Enter the property address.",eC1:"Check this box so I can write to you.",
       fail:"Your request didn't go through. Try again in a moment or call me at 819-210-3044.",
       dh:"I got your request.",
-      dp:"I'll get back to you as soon as possible with your value range. Your tracker starts from that analysis, and I'll then send you the link to your private page.",
+      dp:"If I've already evaluated your home, your tracker starts from that evaluation. Otherwise, I'll get back to you as soon as possible with your value range. Either way, I'll then send you the link to your private page.",
       dr:"Your request",dt:"If you'd rather talk it over, write or call me.",tel:"Call",mail:"Email",
       legal:"The home value tracker starts from my analysis and follows the market in your area. It is not a certified appraisal.",
       id:"Yanis Gauthier-Sigeris, residential real estate broker. RE/MAX Direct inc., real estate agency."
@@ -447,7 +447,7 @@ main .who{margin:48px 0 64px}
       "Fréquence choisie : "+FR.freqs[fi],
       "Consentement aux courriels et aux textos : OUI, coché le "+stamp()+" (heure de Toronto)",
       "Texte du consentement affiché ("+(EN?"version anglaise":"version française")+") : « "+t.c1+" »",
-      "À faire : évaluer la propriété, puis ajouter la personne au Suivi de valeur du Brief avec la date de consentement ci-dessus."].join("\n");
+      "À faire : vérifier dans AVA si la personne a déjà été évaluée (sinon, évaluer la propriété), puis ajouter la personne au Suivi de valeur du Brief avec la date de consentement ci-dessus."].join("\n");
     var btn=$("send");btn.disabled=true;btn.textContent=t.sending;$("fail").hidden=true;
     fetch("/.netlify/functions/send-email",{method:"POST",headers:{"Content-Type":"application/json"},
       body:JSON.stringify({formType:"valuation",lang:EN?"en":"fr",name:v.pre,lastName:v.nom,email:v.cou,phone:v.cel||undefined,address:v.adr,objective:"Suivi de valeur",message:message})})
